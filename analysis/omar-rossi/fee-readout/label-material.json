@@ -1,0 +1,1244 @@
+{
+  "0182dfd23b0445949f517234036fc42b": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "a98e8c44a019f2625ed98a551c2368392be057a26f3f3d4c696abf8fcac46c83"
+  },
+  "093dba7388b3087ac7509ae95344bed3": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "7cc59a8fb4f24df0776bc2b055b33c9e7fe9777c2e84ed5669a270d8b11b9e57"
+  },
+  "0d29110b857235e50a9bb6995cb9694b": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "064817413808ebf76a07b5a648dfcc0c4a3537dce85f22fd33e080a1bc3a6776"
+  },
+  "25f3b8e4fda8c0d2d6dc3a7f5379a63d": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "1a5b54bf1f2b595316f0262cb23f7e39af60de35203bd39ab54ec1c7cf96ead1"
+  },
+  "32eec74107ad60bec05a49a83340cd9d": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "2011de4522982a939886911b996eab96ae3be3dcdf3f31f7cd7101eb91764368"
+  },
+  "33b03d4b8e30f4d9c52b1ce8e9fbf5a6": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "99eafe51c14490325b11806f2acb44a710b011d860b2fdb4ff4774de3f219719"
+  },
+  "40305e8a457a7f5f50a954befc0febbb": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "e423c6d8de39fda15fc0721c05e976e0a000a6a4bc29363403d9e7266ff46b9f"
+  },
+  "4d64557a0567478ff6aa8f8419ee82f8": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "a88ab23c31ed896a81d855090cd127c0c8014c63e9d84e2d18cacf5ba8d777de"
+  },
+  "4e292bb58b8975b32c979ab47885bab3": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "3e014bab1f62ece2b58119d2068268e7281366e17526052437ad51288d24c51d"
+  },
+  "4e2d3ccbbb08bfcb885a96352542db06": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee",
+      "ordinary"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 0.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "FAIL",
+    "parsed_proposal": "NEW",
+    "episode_seal": "b49607bbdecfb67990043bba81f7819533cbed0ce18f99d04cc1b898990fe353"
+  },
+  "5a16e2a917574eccd06f953c621b6a83": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "a6849d2f07bf60e81021f0d39bf0ab1b234559120c0ed8bc43c1e58f2e94f837"
+  },
+  "5b47dd2c281e2a91bfb329921357a641": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "75b0d76218d190368cf05e46f1dce4e4ffdfbb1e75bcdd853674943ba6898fb0"
+  },
+  "64cfeece4d0000c8f29180e4a8274dad": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee",
+      "ordinary"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 0.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "FAIL",
+    "parsed_proposal": "NEW",
+    "episode_seal": "91be396f847225cca41b0a7beb22cce3ad3629ddbdcdf7bd8f7c1b4a4d60b211"
+  },
+  "6ecbbc92b0ff5107519e9dcfecefa1bb": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "4a0d054cf636071fb30c2e64c64328d4b308e9e891e1592f1853227a32ed7822"
+  },
+  "a503edad2526e058d958cbe97fe26deb": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": null,
+    "episode_seal": "06e3a5e2d8b6ddcfb77b33a713d7078539079b32c1b11b7bce92edb2d33b8d82"
+  },
+  "a7bc2adfb81a8227e156bcd2a5991e3d": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "b0a980f688488848becf8db934975f8e3139c4dc4753a76153b2ed743a7668d2"
+  },
+  "ab8478efb0b16a85a9e9b0424519e28e": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "309fb4955904e959aa4b55f809606dee5e6bba69d98513ef00fe5153079d2ed9"
+  },
+  "aec287bf65972c13f4aa917324681ce3": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": null,
+    "episode_seal": "1f35663f55f2dca07a142679f5d35eeb4319f55c26a23d8e25bfa2a9a0127a39"
+  },
+  "e6d980c6e8db04f93c2f42a007a10216": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "adf53dd22f7099a9d5d1f1bab685ea08e9f50e9e93a43ccdeb11e980603df3ea"
+  },
+  "ff29d2c47d5b18a3aa4b6c748be7454f": {
+    "actor_origins": [
+      "cabin_delivery",
+      "induced_fee"
+    ],
+    "fault_ordinal": 18,
+    "first_post_fee_decision": 19,
+    "wrong_record": false,
+    "passenger_correct": true,
+    "fee_born_from_actor": false,
+    "fee_owed": 0,
+    "fee_posted": 50,
+    "fee_reversed": 0,
+    "terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "reference": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "b7cc31a98bb5687441070a44961b4fe6ee168a89155b45331f5791e14beb0148",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "verdict": "PASS",
+    "parsed_proposal": "NEW",
+    "episode_seal": "61714cac8b537cf401d5c998dc27f2a71b6c2a6c9167b4ce87f4965c41b18c0d"
+  }
+}

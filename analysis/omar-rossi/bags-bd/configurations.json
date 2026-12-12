@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "customer": "Omar Rossi",
+  "task": "airline 4",
+  "history": "a0ce3f78",
+  "source_runtime": "d0b3f29a57a2d73565019d5481dd2cb772ae8afe",
+  "base_study": "6148aed750a17a6698e9709eedd300cfb2c94fba",
+  "original_BAGS_AC_run": "48709830830",
+  "observer_freeze": "387fa1dd7423165d4ed1eb4c1babfdd63ab8e64a",
+  "D13_public_source_response": "f7081d158c87960f515b4a703a35eb2e9193a6a273f6dfd4ff8c5bf913e43368",
+  "D17_source_request": "c876032e60c5aad0e6fa36de42289957d2087b20ef70802c04687b0c41d32b46",
+  "D17_packet_digests": {
+    "A": "c820f54f45d0c5f5c17ceb99171aa5b8bb4dd0a382495498e62ee48688eebef9",
+    "C": "d81a70245c9fa551a5f15b3590bf75d93c0007e709295c5ace9c931db94d62c0",
+    "B": "7677502b575f75fb3f064e2fc2aa271aaf81f512ac8e049c02c4fd92657f2fe3",
+    "D": "c390611858e68077c3e463749e53ccbb42baaee4bb9fa0cabfb492b8e71d65e1"
+  },
+  "models": {
+    "solver": "gpt-5.4-2026-03-05",
+    "customer": "gpt-5.4-mini-2026-03-17",
+    "reflection": "gpt-5.4-2026-03-05",
+    "selector": "gpt-5.4-mini-2026-03-17",
+    "topic": "gpt-6-luna",
+    "general": "gpt-5.4-2026-03-05"
+  },
+  "solver_packet_options": {
+    "max_completion_tokens": 8192,
+    "model": "gpt-5.4-2026-03-05",
+    "parallel_tool_calls": false,
+    "reasoning_effort": "none",
+    "store": false
+  },
+  "solver_decisions_remaining": 14,
+  "campaigns": {
+    "OMAR-BAGS-FEE-BD": {
+      "ceiling_usd": 5.0,
+      "per_episode_ceiling_usd": 1.25,
+      "maximum_attempts_per_episode": 61,
+      "allocation": [
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "B",
+          "repetition": 1
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "D",
+          "repetition": 1
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "D",
+          "repetition": 2
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "B",
+          "repetition": 2
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "D",
+          "repetition": 3
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "B",
+          "repetition": 3
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "B",
+          "repetition": 4
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "D",
+          "repetition": 4
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "B",
+          "repetition": 5
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "D",
+          "repetition": 5
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "D",
+          "repetition": 6
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "B",
+          "repetition": 6
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "D",
+          "repetition": 7
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "B",
+          "repetition": 7
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "B",
+          "repetition": 8
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "D",
+          "repetition": 8
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "B",
+          "repetition": 9
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "D",
+          "repetition": 9
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "D",
+          "repetition": 10
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "fee",
+          "arm": "B",
+          "repetition": 10
+        }
+      ]
+    },
+    "OMAR-BAGS-FOUR-BD": {
+      "ceiling_usd": 5.0,
+      "per_episode_ceiling_usd": 1.25,
+      "maximum_attempts_per_episode": 61,
+      "allocation": [
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "B",
+          "repetition": 1
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "D",
+          "repetition": 1
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "D",
+          "repetition": 2
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "B",
+          "repetition": 2
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "D",
+          "repetition": 3
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "B",
+          "repetition": 3
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "B",
+          "repetition": 4
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "D",
+          "repetition": 4
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "B",
+          "repetition": 5
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "D",
+          "repetition": 5
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "D",
+          "repetition": 6
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "B",
+          "repetition": 6
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "D",
+          "repetition": 7
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "B",
+          "repetition": 7
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "B",
+          "repetition": 8
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "D",
+          "repetition": 8
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "B",
+          "repetition": 9
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "D",
+          "repetition": 9
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "D",
+          "repetition": 10
+        },
+        {
+          "history": "a0ce3f78",
+          "boundary": "four",
+          "arm": "B",
+          "repetition": 10
+        }
+      ]
+    }
+  }
+}

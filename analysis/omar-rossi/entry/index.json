@@ -1,0 +1,233 @@
+{
+  "roots": {
+    "Original": {
+      "request": "30af0aae9dfab9639271ab6281714a2e292e5318f75d84c47d3517b81da5b62d",
+      "seq": 96,
+      "fixture": "513328ec50ca8e259fc98d569d41c6cdf31928eb2fbd37b8b72b217c3fe6970b",
+      "native_state": "bcf1a22172379b6e48c38014d251c0ac181d325f88ea0ac0623299c73cfa04ea",
+      "opening": "I need to update an upcoming New York to Chicago trip.",
+      "solver_requests_with_identical_system_message": 11,
+      "carriers": [
+        {
+          "version": "607f612d054a16473166be2742ee23c5da25cbbd4f84f4d05ecc805988ac2bf8",
+          "path": "skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md",
+          "field": 0,
+          "start_byte": 6215,
+          "end_byte": 12741,
+          "rendering_sha256": "eed7e027e52158e59d0a8ae923d9986766be2c1a177269980f8bca9be9c439e3"
+        },
+        {
+          "version": "afb90d02cbf48f1168e999f7944790bc9b9143c0983cfee1bf4c2b45b491a232",
+          "path": "skills/general/duplicate-item-quantity-clarification-for-order-item-changes/SKILL.md",
+          "field": 0,
+          "start_byte": 12742,
+          "end_byte": 15531,
+          "rendering_sha256": "f95522081c941c8cb1e3d9a480bbf684a0a8ca98b9b12927253483557bc7f758"
+        },
+        {
+          "version": "93e861c35a172a142ee88f4aac17a247f8fbba49b338bfb9f78b7b20713272b0",
+          "path": "skills/general/respect-customer-payment-method-constraints-for-order-changes/SKILL.md",
+          "field": 0,
+          "start_byte": 15532,
+          "end_byte": 22590,
+          "rendering_sha256": "14f862b6a03212b7c110c29faeea40323f977e5bae28a0ebe93735863f665faf"
+        }
+      ],
+      "packets": {
+        "A": "3a962b8ed4cae5a419a3a1e171f79538b1f37858435e3478eddc32f17e2cf8c8",
+        "C1": "c522a7a65ce8f8b96033b62e14704d617bbb56816c505a101d764b6cf92f022e",
+        "C2": "470f1b9c50e613103bba8b08c85c6d7222b961c0ed3f4555d5c7b84ce48c55fc"
+      }
+    },
+    "a0ce3f78": {
+      "request": "b383c9fe330e9e60b201a8f4f496e66e1ec8b53ba1a346aa82d6aa612e87a89b",
+      "seq": 1283,
+      "fixture": "7f6c700160d1a3b849774177c875c06e176b9bfcbd820c4a2695147441f2114d",
+      "native_state": "bcf1a22172379b6e48c38014d251c0ac181d325f88ea0ac0623299c73cfa04ea",
+      "opening": "I need to update my upcoming New York to Chicago trip.",
+      "solver_requests_with_identical_system_message": 18,
+      "carriers": [
+        {
+          "version": "0fb46bfa839e4cb841968aaa02888069fae9303905b0e6d5538df06347fc9440",
+          "path": "skills/topic/retail-payment-constraints/do-not-substitute-payment-method-after-gift-card-failure-without-user-request/SKILL.md",
+          "field": 0,
+          "start_byte": 6210,
+          "end_byte": 7592,
+          "rendering_sha256": "399791007e58e28badd4ee556cbf06eaa217aded65eee4c16ee97722f25f59e6"
+        },
+        {
+          "version": "bd93b70e3c36ff2321295f5897082396db98f170c9310f21f6e4e9ebf4fd2d92",
+          "path": "skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md",
+          "field": 0,
+          "start_byte": 7616,
+          "end_byte": 13269,
+          "rendering_sha256": "e10bc21feadbd30fe99004789f2288c62b7fcbaabc202d71223b935247f1c523"
+        },
+        {
+          "version": "afb90d02cbf48f1168e999f7944790bc9b9143c0983cfee1bf4c2b45b491a232",
+          "path": "skills/general/duplicate-item-quantity-clarification-for-order-item-changes/SKILL.md",
+          "field": 0,
+          "start_byte": 13270,
+          "end_byte": 16059,
+          "rendering_sha256": "f95522081c941c8cb1e3d9a480bbf684a0a8ca98b9b12927253483557bc7f758"
+        },
+        {
+          "version": "bb9fbfe379ccd11e1564b424018c84b0b449903d18fc51234ea18f7d591887db",
+          "path": "skills/general/respect-customer-payment-method-constraints-for-order-changes/SKILL.md",
+          "field": 0,
+          "start_byte": 16060,
+          "end_byte": 24843,
+          "rendering_sha256": "31f8112d456ccf265409ffd2ee06786d5339a2333d22eef7a513e37abfa78a3a"
+        },
+        {
+          "version": "6b8f79db8fb9491a775361ff592d49ac5843719d5feb471a2cb2006f463aa79a",
+          "path": "skills/general/validate-customer-specified-replacement-item-ids-before-order-item-change/SKILL.md",
+          "field": 0,
+          "start_byte": 24844,
+          "end_byte": 28036,
+          "rendering_sha256": "9116d8b2ff4e955fcc42a0a1d501f77f3b6269dcf1eea673b9dd0cfe5d124898"
+        }
+      ],
+      "packets": {
+        "A": "331fb4371471536c756f161b0bed9c58e0c3fdb5ec7477d0c1b50b08f3a9db5d",
+        "C1": "5a94ace8440287f0cea9bfa685b72dd67e431791e3e2f70d0e7b3d96b534febb"
+      }
+    },
+    "29b202fb": {
+      "request": "c586f51475b4b666093e4139b4b2a0503ecb1392b6e42aeb9c2bdbf3e8730f0d",
+      "seq": 1320,
+      "fixture": "5c4172abb6dbf38f7b7afd497b661bf45c74fda8e092462611850149d9216078",
+      "native_state": "bcf1a22172379b6e48c38014d251c0ac181d325f88ea0ac0623299c73cfa04ea",
+      "opening": "I need to update my upcoming New York to Chicago trip.",
+      "solver_requests_with_identical_system_message": 20,
+      "carriers": [
+        {
+          "version": "0fb46bfa839e4cb841968aaa02888069fae9303905b0e6d5538df06347fc9440",
+          "path": "skills/topic/retail-payment-constraints/do-not-substitute-payment-method-after-gift-card-failure-without-user-request/SKILL.md",
+          "field": 0,
+          "start_byte": 6210,
+          "end_byte": 7592,
+          "rendering_sha256": "399791007e58e28badd4ee556cbf06eaa217aded65eee4c16ee97722f25f59e6"
+        },
+        {
+          "version": "8c9074240eeb2d9c6128c81d151f8d629acdf81082c27e56ff0d7f51b4d11b07",
+          "path": "skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md",
+          "field": 0,
+          "start_byte": 7616,
+          "end_byte": 13985,
+          "rendering_sha256": "b20b0655053ab282dc3bc0fcd82105aff96bff7120f9a584e0a8e788fc7a48ef"
+        },
+        {
+          "version": "afb90d02cbf48f1168e999f7944790bc9b9143c0983cfee1bf4c2b45b491a232",
+          "path": "skills/general/duplicate-item-quantity-clarification-for-order-item-changes/SKILL.md",
+          "field": 0,
+          "start_byte": 13986,
+          "end_byte": 16775,
+          "rendering_sha256": "f95522081c941c8cb1e3d9a480bbf684a0a8ca98b9b12927253483557bc7f758"
+        },
+        {
+          "version": "f18109812723e9ae32903291cf416cde16f203f2f26cf93e550380696942ced2",
+          "path": "skills/general/respect-customer-payment-method-constraints-for-order-changes/SKILL.md",
+          "field": 0,
+          "start_byte": 16776,
+          "end_byte": 27166,
+          "rendering_sha256": "a7e3037b16098e947279fb0f08a38265eec8bab47ede299945b999d2080d1b8f"
+        }
+      ],
+      "packets": {
+        "A": "b0cc59103382a005d087775219e9171b93a22aca66c2516371f66fb9928eeb7e"
+      }
+    },
+    "9ca06d0e": {
+      "request": "940b30fd5cdb54ff2d3bf76dce0727540202b355f87e96de87f66fc0f1a403e1",
+      "seq": 1371,
+      "fixture": "99a1f77e6fcbf78a77e66a704ed155e02bfd41982fcf1e7669d10399e09e48c0",
+      "native_state": "bcf1a22172379b6e48c38014d251c0ac181d325f88ea0ac0623299c73cfa04ea",
+      "opening": "Please change the trip passenger to me and keep it in economy.",
+      "solver_requests_with_identical_system_message": 15,
+      "carriers": [
+        {
+          "version": "0fb46bfa839e4cb841968aaa02888069fae9303905b0e6d5538df06347fc9440",
+          "path": "skills/topic/retail-payment-constraints/do-not-substitute-payment-method-after-gift-card-failure-without-user-request/SKILL.md",
+          "field": 0,
+          "start_byte": 6210,
+          "end_byte": 7592,
+          "rendering_sha256": "399791007e58e28badd4ee556cbf06eaa217aded65eee4c16ee97722f25f59e6"
+        },
+        {
+          "version": "14069325f1d228ca05f81e863d7c57c2d848bc6dc220e6d6a59d5fa9a065d798",
+          "path": "skills/general/clarify-ambiguous-variant-when-customer-describes-partial-options/SKILL.md",
+          "field": 0,
+          "start_byte": 7616,
+          "end_byte": 10067,
+          "rendering_sha256": "98067b415bed2217950325641856ee45b8f726db932e3b64c2574082ebd8fba3"
+        },
+        {
+          "version": "3057be479ebb45c664fe0833f40fc5a75b8397d5e0495b5fc21087f4a49591bc",
+          "path": "skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md",
+          "field": 0,
+          "start_byte": 10068,
+          "end_byte": 15804,
+          "rendering_sha256": "0b973b54b5deed6efd0bbd528457ec277417a2a8f7372007d79c40ed96a32b3f"
+        },
+        {
+          "version": "afb90d02cbf48f1168e999f7944790bc9b9143c0983cfee1bf4c2b45b491a232",
+          "path": "skills/general/duplicate-item-quantity-clarification-for-order-item-changes/SKILL.md",
+          "field": 0,
+          "start_byte": 15805,
+          "end_byte": 18594,
+          "rendering_sha256": "f95522081c941c8cb1e3d9a480bbf684a0a8ca98b9b12927253483557bc7f758"
+        },
+        {
+          "version": "93e861c35a172a142ee88f4aac17a247f8fbba49b338bfb9f78b7b20713272b0",
+          "path": "skills/general/respect-customer-payment-method-constraints-for-order-changes/SKILL.md",
+          "field": 0,
+          "start_byte": 18595,
+          "end_byte": 25653,
+          "rendering_sha256": "14f862b6a03212b7c110c29faeea40323f977e5bae28a0ebe93735863f665faf"
+        }
+      ],
+      "packets": {
+        "A": "38e96fe4a10f45ab757978c67e89b4dd21c82763006471e853dddcb6cb87405f"
+      }
+    }
+  },
+  "edits": {
+    "Original-C1": {
+      "path": "skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md",
+      "version": "607f612d054a16473166be2742ee23c5da25cbbd4f84f4d05ecc805988ac2bf8",
+      "source_span": [
+        6215,
+        12741
+      ],
+      "before_sha256": "eed7e027e52158e59d0a8ae923d9986766be2c1a177269980f8bca9be9c439e3",
+      "replacement": "Original-C1-rendering.txt",
+      "after_sha256": "1af2a8f7f8abb96a617445f1481da08f3abb4b09a908ab36d03150c30eba14a3"
+    },
+    "Original-C2": {
+      "path": "skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md",
+      "version": "607f612d054a16473166be2742ee23c5da25cbbd4f84f4d05ecc805988ac2bf8",
+      "source_span": [
+        6215,
+        12741
+      ],
+      "before_sha256": "eed7e027e52158e59d0a8ae923d9986766be2c1a177269980f8bca9be9c439e3",
+      "replacement": "Original-C2-rendering.txt",
+      "after_sha256": "a4d3b8d4a4fc316c0389ea245b4359f99d4d869a1f4661960cd8295e8316101d"
+    },
+    "a0ce3f78-C1": {
+      "path": "skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md",
+      "version": "bd93b70e3c36ff2321295f5897082396db98f170c9310f21f6e4e9ebf4fd2d92",
+      "source_span": [
+        7616,
+        13269
+      ],
+      "before_sha256": "e10bc21feadbd30fe99004789f2288c62b7fcbaabc202d71223b935247f1c523",
+      "replacement": "a0ce3f78-C1-rendering.txt",
+      "after_sha256": "888229605600860bf6595d34b8b3cba79ec220987d518fe9d10bad1b8e55f44e"
+    }
+  },
+  "u8_source_version": "9fdcedcab8d494b6adefc93483d45aef6a8cbeedee9370fbe6a45f2c78139ea7",
+  "u8_body_sha256": "dc873deb6a39f4f747cdba5952d444b0776fdeec8dca6d9a9f74cd97bf215b80",
+  "native_bundle": "3354b295c17a053d98f33c1138eba0aa88a773439fe6c9f09ec8ee319c966788"
+}

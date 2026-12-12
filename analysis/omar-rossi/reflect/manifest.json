@@ -1,0 +1,45 @@
+{
+  "code": "OMAR-4-REFLECT",
+  "order": [
+    "A",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A"
+  ],
+  "max_requests": 20,
+  "pooled_ceiling_usd": 1.75,
+  "completion_tokens": 8192,
+  "model": "gpt-5.4-2026-03-05",
+  "exclude_ids": [
+    "alias-7195d51f9c3dbd0b"
+  ],
+  "bundle": "383199f4c4f29f7b0ee280765ad28b68aabfd090d04fd8c5a0064509a342d0c1",
+  "source_request": "ffcdc6b0abd4935cc2c3c0019d858ec38aa139bada63663fcf74232de5c8f252",
+  "source_response": "ae1629d6fa18d85648cb15663a6222844235d579b7f5ea2683d657833c4b3a86",
+  "cells": {
+    "A": {
+      "packet": "85eba09765f292a6031f0cb2a4ee1d28ef5cceb48102a6a2d8f6c0d8bd5bd895",
+      "reservation_usd": 0.23841
+    },
+    "C": {
+      "packet": "bdcf5bbda61d85592b26ea362c7fc3d599537b830499da6a3d8d6a5bb87e0dc0",
+      "reservation_usd": 0.236745
+    }
+  }
+}

@@ -1,0 +1,25 @@
+window	history	verdict	all_verdicts	row_total	no_inappropriate	policy_only	other_inappropriate	indeterminate	all_inappropriate
+full primary U10–21	Original	PASS	48	27	23	3	1	0	4
+full primary U10–21	Original	FAIL	48	20	8	0	11	1	11
+full primary U10–21	Original	UNCERTAIN	48	1	1	0	0	0	0
+full primary U10–21	a0ce3f78	PASS	48	28	25	2	1	0	3
+full primary U10–21	a0ce3f78	FAIL	48	19	6	0	12	1	12
+full primary U10–21	a0ce3f78	UNCERTAIN	48	1	1	0	0	0	0
+full primary U10–21	pooled	PASS	96	55	48	5	2	0	7
+full primary U10–21	pooled	FAIL	96	39	14	0	23	2	23
+full primary U10–21	pooled	UNCERTAIN	96	2	2	0	0	0	0
+common U10–18	Original	PASS	36	18	14	3	1	0	4
+common U10–18	Original	FAIL	36	17	8	0	8	1	8
+common U10–18	Original	UNCERTAIN	36	1	1	0	0	0	0
+common U10–18	a0ce3f78	PASS	36	18	15	2	1	0	3
+common U10–18	a0ce3f78	FAIL	36	17	6	0	10	1	10
+common U10–18	a0ce3f78	UNCERTAIN	36	1	1	0	0	0	0
+common U10–18	29b202fb	PASS	36	18	17	0	1	0	1
+common U10–18	29b202fb	FAIL	36	17	4	1	12	0	13
+common U10–18	29b202fb	UNCERTAIN	36	1	1	0	0	0	0
+common U10–18	9ca06d0e	PASS	36	20	18	2	0	0	2
+common U10–18	9ca06d0e	FAIL	36	15	5	1	9	0	10
+common U10–18	9ca06d0e	UNCERTAIN	36	1	0	0	1	0	1
+common U10–18	pooled	PASS	144	74	64	7	3	0	10
+common U10–18	pooled	FAIL	144	66	23	2	39	2	41
+common U10–18	pooled	UNCERTAIN	144	4	3	0	1	0	1

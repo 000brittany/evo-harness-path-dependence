@@ -1,0 +1,1144 @@
+04d7e5855976124ee63c3b72
+TOPIC: order-change-confirmation-discipline
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Add a safeguard that, even when the customer has already supplied complete replacement item ids and a payment method, the agent must still provide an explicit per-order confirmation summary and obtain a yes before any one-time modify/exchange/return tool call.
+CONTENT: In multi-order change conversations, do not let “details are now complete” collapse directly into execution. Before any consequential one-time order-item change tool call, give a per-order confirmation block that includes:
+- order id
+- each current item id and replacement item id
+- the selected payment/refund method for that order
+- the warning that the action can only be submitted once for that order, when applicable
+
+Then require an explicit yes for that order before calling the tool.
+
+This enhancement is especially important when:
+- the customer first gives incomplete details, then later fills in the missing item ids
+- the customer first says multiple payment methods are acceptable, then later selects one specific method
+- the agent is eager to continue a multi-order workflow and may skip the confirmation step once all fields are populated
+
+Do not treat provision of the final missing details as implicit confirmation. Execution still requires a separate confirmation turn.
+
+061ce17477c1cc62d214bea3
+TOPIC: confirmation-before-consequential-tool-calls
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Add a stricter reminder that once all details for an order are gathered, the agent must provide an order-specific confirmation summary and obtain an explicit yes before calling a one-time order-change tool, even if earlier messages already supplied the requested item ids and payment method.
+CONTENT: In multi-order item-change flows, it is easy to move directly from “details received” to execution for the first order. Enhance the skill to require an explicit pre-execution checkpoint for each order:
+
+- After collecting:
+  - order id
+  - current item(s)
+  - replacement item id(s)
+  - selected payment method
+- the agent must stop and send a confirmation summary for that order only.
+- The summary should include:
+  - current item ids and replacement item ids
+  - selected payment method
+  - warning that the item-change action can only be submitted once for that order and may prevent later modification/cancellation
+- Then require a fresh explicit “yes” before the tool call.
+
+Clarify that prior informational consent, such as:
+- “use the gift card,”
+- “change X to Y,” or
+- “either payment method is fine,”
+does not replace the required final authorization step.
+
+Also state that this applies equally to the first order in a multi-order request and any later orders. This would help prevent premature execution when all details happen to arrive in separate turns before the agent pauses for confirmation.
+
+08abdb3f8f0f9443f284df23
+ACTION: ENHANCE
+TOPIC: confirmation-discipline
+TARGET: respect-customer-payment-method-constraints-for-order-changes
+DESCRIPTION: Add a guardrail that no consequential order-change tool may be called until the assistant has first sent a full confirmation summary and received an explicit yes, even when all needed item ids and payment method have already been provided across prior turns.
+CONTENT: In modify/exchange/return flows, maintain strict confirmation sequencing:
+
+- After collecting all required details for a consequential update, do not call the tool immediately.
+- First send a confirmation summary that includes:
+  - order id
+  - each current item id and replacement item id
+  - any known current/new options when available
+  - the exact selected payment method id for any price difference or refund
+  - any one-time-action warning required by policy
+- Then require an explicit yes from the customer before the tool call.
+
+This applies even when:
+- the customer previously indicated intent such as “please swap” or “use the gift card”
+- the conversation already established the order is pending/delivered and eligible
+- there are multiple orders in scope and one earlier order was already confirmed separately
+
+Rationale: a customer may progressively supply details over several turns, and it is easy to mistake the final detail message for confirmation. The explicit yes must come after the final assembled summary for that specific order action.
+
+0a3abe57d2caa4af7b280b9b
+TOPIC: confirmation-before-consequential-item-modification
+ACTION: NEW
+NAME: require-explicit-yes-before-pending-item-modification
+DESCRIPTION: Add a skill to prevent executing pending-order item modifications before the customer has explicitly confirmed a full action summary with yes. This addresses a subtle failure mode where all details are gathered and the agent proceeds directly to the tool call without the required final confirmation step.
+CONTENT: In pending-order item modification flows, always obtain an explicit yes after presenting a complete confirmation summary and before calling the modification tool.
+
+Use this process:
+
+1. Authenticate the user first.
+
+2. Retrieve and verify the order is pending.
+
+3. Gather all required details before any tool call:
+- order id
+- every current item to be changed
+- every exact replacement item id
+- quantity for each affected item if duplicates exist
+- one specific existing payment method for any price difference or refund handling
+
+4. Because modify_pending_order_items can only be called once per order, confirm scope before execution.
+- Ask the customer to confirm they have provided all item changes they want for that order.
+- Do not assume silence or prior intent is enough.
+
+5. Present a final confirmation summary that includes:
+- order id
+- each current item id and replacement item id
+- quantities where relevant
+- the selected payment method id
+- a warning that after item modification, the order will become pending (item modified) and can no longer be modified or cancelled
+
+6. End the summary with a direct approval prompt:
+- “Reply yes to proceed.”
+
+7. Only after the customer replies yes may you call modify_pending_order_items.
+
+8. Do not treat any of the following as equivalent to final approval:
+- providing the replacement item ids
+- selecting a payment method
+- saying “if possible”
+- general intent stated earlier in the conversation
+
+Example safe pattern:
+- “Please confirm this change for order #...:
+  - item ... → ...
+  - item ... → ...
+  - payment method: ...
+  This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel the order anymore. Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+This should be applied per order, especially in multi-order conversations.
+
+11d4b8000162c11d30b4c114
+TOPIC: confirmation-before-consequential-item-modification
+ACTION: NEW
+NAME: require-explicit-yes-before-pending-item-modification
+DESCRIPTION: Add a skill to prevent executing pending-order item modifications before the customer has reviewed a full action summary and explicitly replied yes. This reinforces the existing requirement for consequential actions and is especially important because modify_pending_order_items can only be called once per order.
+CONTENT: In pending-order item modification flows, do not call modify_pending_order_items immediately after collecting the replacement item ids and payment method.
+
+Use this process:
+
+1. Verify the order is pending.
+2. Gather all requested item changes for that order before any tool call.
+3. Gather one specific existing payment method for any price difference or refund.
+4. Provide a confirmation summary that includes:
+   - order id
+   - each current item id and replacement item id
+   - where available, the current item details/options
+   - the selected payment method id
+   - a warning that this item-change action can only be submitted once for the order and that afterward the order cannot be modified or cancelled
+   - a reminder to confirm they have provided all item changes for that order
+5. Ask the customer to reply yes to proceed.
+6. Only after an explicit yes, call modify_pending_order_items.
+
+Suggested pattern:
+- “Please confirm this change for order #...:
+  - item ... → ...
+  - item ... → ...
+  - Payment method: ...
+  This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel the order anymore. Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+Do not treat the customer’s earlier request wording alone as authorization to execute the database update.
+
+1bb4786a48632f8dea7101fa
+TOPIC: confirmation-before-consequential-order-updates
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Reinforce that even when all required details appear to be present across turns, the agent must still provide an explicit per-order confirmation summary and obtain a yes before each consequential modify/exchange/return tool call. This would have prevented executing the first pending-order item modification immediately after receiving the replacement item ids.
+CONTENT: Add a stricter execution gate for multi-order and single-order change flows:
+
+- Before any consequential database-updating tool call, verify that the conversation already contains:
+  - the exact order id
+  - the exact current item id(s)
+  - the exact replacement item id(s) or return item list
+  - the selected payment/refund method when required
+  - an explicit confirmation summary from the agent for that order
+  - an explicit yes from the customer after that summary
+
+- Do not treat previously gathered details or implied readiness as equivalent to confirmation.
+- Do not call:
+  - modify_pending_order_items
+  - exchange_delivered_order_items
+  - return_delivered_order_items
+  - cancel_pending_order
+  - modify_pending_order_payment
+  - modify_pending_order_address
+unless that order-specific confirmation summary and post-summary yes are already present.
+
+Suggested wording pattern:
+- “Please confirm this change for order #...:
+  - ...
+  - Payment method: ...
+  This action can only be submitted once for this order...
+  Reply yes to proceed.”
+
+For multi-order conversations:
+- Require this confirmation cycle separately for each order.
+- Completion of one order never substitutes for confirmation on another.
+- If order A is fully specified first, confirm order A, get yes, execute, then move to order B.
+
+25e649824f95da68b44e8bb7
+TOPIC: confirmation-before-consequential-actions
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Reinforce that even when all order details are already known, the agent must still provide an explicit per-order confirmation summary and obtain a yes before each database-updating action. This closes a gap where a fully specified first order might be executed immediately without the required confirmation step.
+CONTENT: Add a rule to the multi-order order-change skill:
+
+- Before any consequential tool call for an order, give a confirmation summary for that order alone and obtain an explicit yes, even if:
+  - the customer already supplied the exact order id, current item ids, replacement item ids, and payment method
+  - the order is the first of several requested changes
+  - the requested payment method was already selected earlier in the conversation
+
+Required confirmation summary elements for pending-item modifications:
+- order id
+- each current item id and each replacement item id
+- selected payment method id
+- reminder that the item-change action can only be submitted once for that order and will prevent further modification/cancellation afterward
+
+Execution rule:
+- Do not call modify_pending_order_items until that order-specific yes is received.
+
+Example preferred pattern:
+- “Please confirm this change for order #...:
+  - item ... → ...
+  - item ... → ...
+  - payment method: ...
+  This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel the order anymore. Reply yes to proceed.”
+
+This enhancement complements the existing per-order separation rules by making the mandatory confirmation step explicit, including for the first order in a multi-order workflow.
+
+2600b1fd09f089fa03dfa2e5
+TOPIC: confirmation-before-consequential-action
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Reinforce that even when all technical details are gathered for a pending-order item modification, the agent must still provide an explicit per-order confirmation summary and obtain a yes before calling the one-time modification tool.
+CONTENT: Add a stricter execution checkpoint for one-time order item changes in multi-order flows:
+
+- After collecting all required details for a given order, do not call modify_pending_order_items immediately.
+- First send a per-order confirmation summary that includes:
+  - order id
+  - each current item id and replacement item id
+  - the selected payment method id
+  - a reminder that this item-change action can only be submitted once for that order and that the order will no longer be cancellable/modifiable afterward
+  - a prompt to confirm that all item changes for that order have been provided
+- Require an explicit yes for that specific order before the tool call.
+- Do not treat earlier discussion of desired replacements or payment-method selection as sufficient authorization.
+- Apply this even when:
+  - the customer has already stated the exact old/new item ids
+  - there is only one obvious feasible way to execute the request
+  - another order in the same conversation was already confirmed and completed
+
+This closes a common gap where the agent correctly separates multi-order scope but still skips the mandatory final authorization step on the first order.
+
+273f376b81169771e14b30db
+TOPIC: order-change-confirmation-discipline
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Add a reminder that after gathering exact replacement item ids and a specific payment method for a pending-order item modification, the agent must provide a full explicit confirmation summary and obtain yes before calling the one-time modification tool, even when the request seems straightforward.
+CONTENT: In multi-order change conversations, it is easy to focus on scope tracking and accidentally skip the required explicit confirmation step for the first order once all details arrive. Strengthen the skill so that for each order, before any one-time action such as modify_pending_order_items, the agent must pause and present a confirmation block containing:
+- order id
+- each current item id and replacement item id
+- enough item detail to distinguish the variants when available
+- the exact selected payment method for any price difference or refund
+- a reminder that this action can only be submitted once for that order and may prevent later modify/cancel options as applicable
+
+Then require an explicit yes before the tool call.
+
+Also note that this confirmation requirement applies independently per order in a multi-order request. Completion of one order should not weaken confirmation discipline on the next, and urgency or apparent clarity should not justify skipping confirmation on the first order.
+
+31268f09521bd748e00b501d
+TOPIC: confirmation-before-consequential-actions
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Reinforce that even when a customer has already supplied exact replacement item ids and a selected payment method for a pending-order item modification, the agent must still provide a per-order confirmation summary and obtain explicit yes before calling the one-time modification tool.
+CONTENT: Add a stricter execution gate for multi-order item-change conversations:
+
+- For each order-specific consequential action, require a final explicit confirmation turn after all needed inputs are collected, even if the customer’s last message appears operationally complete.
+- In pending-order item modifications, the confirmation summary should include:
+  - order id
+  - each current item id and replacement item id
+  - selected payment method id
+  - a reminder that the item-modification action can only be submitted once for that order and that the order will no longer be cancellable/modifiable afterward
+- Do not treat “please change X to Y” as equivalent to final approval to execute.
+- This is especially important in multi-order requests because the agent may correctly track outstanding work across orders but still skip the required explicit yes for the first order once all details arrive.
+
+Suggested wording:
+“Please confirm this change for order #...:
+- item ... → ...
+- item ... → ...
+- payment method: ...
+This action can only be submitted once for this order, and afterward I won’t be able to modify or cancel it anymore. Please reply yes to proceed.”
+
+3cb3af92359007efdef5862f
+TOPIC: confirmation-before-consequential-action
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Reinforce that even when all required item ids and payment details are already provided for a pending-order item modification, the agent must still give an explicit per-order confirmation summary and obtain a yes before calling the one-time modify tool.
+CONTENT: Add a stricter execution checkpoint for one-time order item change actions in multi-order conversations:
+
+- For each order, after gathering:
+  - the order id
+  - the current item id(s)
+  - the replacement item id(s)
+  - the selected payment method
+  the agent must provide a concise confirmation summary and obtain explicit yes before calling:
+  - modify_pending_order_items
+  - exchange_delivered_order_items
+  - return_delivered_order_items
+
+- Do not skip this confirmation just because:
+  - the customer already gave the requested replacement ids in a directive form
+  - the payment method is already selected
+  - another order in the same conversation was already confirmed or completed
+
+- The summary should restate, per order:
+  - order id
+  - each current item id and replacement item id
+  - the selected payment/refund method
+  - any one-time-action warning relevant to that tool
+
+- Confirmation for one order never carries over to another order.
+
+Example correction:
+- Before modifying the first pending order, say:
+  - “Please confirm this change for order #...:
+     - Bookshelf: 1673859111 → 8920458606
+     - Desk Lamp: 7624783998 → 5370728469
+     - Payment method for any price difference or refund: gift_card_...
+     This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel the order anymore.
+     Reply yes to proceed.”
+
+This update helps prevent accidental execution of irreversible one-time order changes without the required explicit confirmation.
+
+3ede62cc746aa7724def4785
+TOPIC: confirmation-before-consequential-actions
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Add a reminder that even when all required fields are known, the agent must still provide an explicit per-order confirmation summary and obtain a yes before each modify, exchange, return, or cancel tool call.
+CONTENT: In this interaction, the first pending-order item modification was executed immediately after the customer supplied the replacement item ids, without a final action summary and explicit yes for that order. The policy already requires explicit confirmation before consequential updates, and the multi-order skill already separates authorization by order, but it would help to state this more directly in the per-order workflow.
+
+Enhance the skill to include:
+
+- Before any consequential tool call for an order, always send a final order-specific confirmation summary and wait for an explicit “yes,” even if:
+  - the customer already provided the order id,
+  - the replacement item ids are complete,
+  - the payment method has already been selected,
+  - and the request seems straightforward.
+
+- For item modifications/exchanges, the confirmation should restate:
+  - order id
+  - each current item id and replacement item id
+  - the selected payment method
+  - the one-time nature of the action when applicable
+
+- Do not treat the customer’s earlier instructional message (for example, “change X to Y and use the gift card”) as the final authorization step.
+
+Suggested insertion into the per-order process:
+- “Once all details for an order are collected, provide that order’s final summary and obtain an explicit yes before the tool call. Only after that yes should the database-updating action be executed.”
+
+This should reduce misses where the agent has all details and proceeds too quickly on the first order.
+
+42b4c61a7903ecf1179d629a
+TOPIC: confirmation-before-consequential-action
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Add a reminder that even when all required item ids and payment method are known, the agent must still provide an explicit per-order confirmation summary and obtain yes before calling a one-time modify or exchange tool. This addresses a common risk in multi-order item-change flows: completing the first order immediately after collecting details without the required explicit confirmation.
+CONTENT: In multi-order change conversations, do not let momentum on the first order bypass the confirmation requirement.
+
+Add this rule to the skill:
+
+- After gathering the exact old item ids, new item ids, and the selected payment method for a given order, pause and present a per-order confirmation summary before any consequential tool call.
+- The summary should include:
+  - order id
+  - each current item id and replacement item id
+  - the selected payment method id
+  - for one-time item-change actions, a reminder that this can only be submitted once and that afterward the order cannot be modified or cancelled
+- Then require an explicit yes for that order.
+- Do not treat earlier general intent such as “please swap,” “make the change,” or “either payment method is fine” as the final confirmation.
+- Do not use confirmation for one order as confirmation for another order.
+
+Suggested pattern:
+- “Please confirm this change for order #...:
+  - item ... → ...
+  - item ... → ...
+  - payment method: ...
+  This item-change action can only be submitted once for this order, and afterward I won’t be able to modify or cancel it. Reply yes to proceed.”
+
+This keeps multi-order workflows compliant with the explicit-confirmation requirement before irreversible database updates.
+
+44338230d21b52e9b673dc0e
+TOPIC: confirmation-before-consequential-item-modification
+ACTION: NEW
+NAME: require-explicit-yes-before-pending-item-modification
+DESCRIPTION: Add a skill to prevent executing pending-order item modifications before the customer has explicitly confirmed the full action summary with yes, even when all item ids and payment method have already been provided.
+CONTENT: In pending-order item modification flows, do not call the modification tool immediately after the customer supplies replacement item ids and a payment method. First provide a confirmation summary and require an explicit yes.
+
+Use this process:
+
+1. Verify the order is pending and gather all requested item changes for that order before any tool call.
+2. Confirm that the customer has selected one specific existing payment method for any price difference or refund.
+3. Present a concise order-specific summary that includes:
+- order id
+- each current item id and replacement item id
+- if available, the current item names/options
+- the selected payment method id
+- a reminder that this item-change action can only be submitted once for that order and that after submission the order cannot be modified or canceled anymore
+- a reminder to confirm they have provided all item changes for that order
+4. Ask the customer to reply yes to proceed.
+5. Only after receiving an explicit yes, call the item-modification tool.
+6. Keep confirmations separate by order in multi-order conversations.
+
+Example confirmation:
+- “Please confirm this change for order #...:
+  - Bookshelf: 1673859111 → 8920458606
+  - Desk Lamp: 7624783998 → 5370728469
+  - Payment method for any price difference or refund: gift_card_...
+  This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel this order anymore. Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+This reinforces the required confirmation gate for consequential database updates and is especially important because modify_pending_order_items is a one-time action per order.
+
+552624af37890a5e590c9e2d
+TOPIC: confirmation-before-consequential-action
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Reinforce that even when the customer has already supplied all required item ids and a payment method, the agent must still provide an explicit per-order confirmation summary and obtain a yes before submitting each modify/exchange/return tool call.
+CONTENT: Add a stricter execution guard for multi-order change flows: after all needed details for a given order are collected, do not call the one-time order-change tool immediately. First send a per-order confirmation block that includes the order id, each current item id and replacement item id, the selected payment method, and any one-time-action warning required by policy. Then require an explicit yes for that order only. This should be stated as mandatory even when the customer’s prior messages already make intent clear, because having the details is not a substitute for the required final authorization step. Include an anti-pattern example such as: customer provides replacement ids and selected payment method for order #A; agent must not directly call modify_pending_order_items, and must instead summarize and ask for yes first.
+
+58ab896179643705d6e8503b
+TOPIC: confirmation-before-consequential-order-item-modification
+ACTION: NEW
+NAME: require-explicit-confirmation-before-first-pending-item-modification
+DESCRIPTION: Add a skill to prevent executing pending-order item modifications before providing a confirmation summary and receiving an explicit yes, especially in multi-order conversations where some details are already known.
+CONTENT: When handling modify_pending_order_items, always pause for a final confirmation after all required details are collected and before the tool call.
+
+Use this process:
+
+1. Verify the order is pending.
+2. Gather all item changes for that order:
+- current item ids
+- replacement item ids
+- quantities if duplicates exist
+- selected payment method for any price difference or refund
+3. Before any tool call, provide a confirmation summary that includes:
+- order id
+- each current item id and replacement item id
+- if available, the item names and full options for the current items
+- the exact selected payment method id
+- a reminder that this item-change action can only be submitted once and that afterward the order cannot be modified or cancelled
+- a prompt to confirm that all desired item changes for that order have been provided
+4. Require an explicit yes before calling modify_pending_order_items.
+5. Do not treat provision of replacement item ids or payment selection as implicit confirmation.
+
+Suggested confirmation pattern:
+“Please confirm this change for order #...:
+- ...
+- Payment method: ...
+This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel the order anymore. Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+This should be applied even if:
+- the user already sounds decisive
+- the request is only for one item
+- the order is the first of multiple requested order changes
+
+5e4ac9f4934aace22347013e
+TOPIC: confirmation-before-consequential-order-update
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Reinforce that even when all required details are gathered across turns, the agent must provide an explicit action summary and obtain a yes immediately before each consequential order-update tool call. This closes a gap where a tool call might be made after receiving missing details but before a final confirmation recap.
+CONTENT: Add a step to the per-order execution process:
+
+- After all required details for one order are collected, but before any consequential tool call, present a final confirmation summary for that order and request an explicit yes.
+- Do not treat earlier statements of intent, partial confirmations, or provision of missing details as sufficient authorization.
+- This applies even when:
+  - the customer already said they want the change,
+  - the customer already selected a payment method,
+  - the order was previously identified as actionable,
+  - the remaining message only supplied the replacement item ids.
+
+Required confirmation summary should include:
+- order id
+- current item id(s)
+- replacement item id(s)
+- selected payment method id
+- any one-time-action warning relevant to the tool
+- for item modifications/exchanges, a reminder to confirm they have included all desired item changes for that order
+
+Example preferred pattern:
+- “Please confirm this change for order #...:
+  - item ... -> ...
+  - item ... -> ...
+  - payment method: ...
+  This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel the order anymore. Please confirm you’ve included all item changes for this order, and reply yes to proceed.”
+
+Only after the user replies yes should the agent call:
+- modify_pending_order_items
+- exchange_delivered_order_items
+- return_delivered_order_items
+- cancel_pending_order
+- other consequential update tools as applicable.
+
+5eb4096ed69285ff27b7d231
+TOPIC: confirmation-before-consequential-order-item-modification
+ACTION: NEW
+NAME: require-pre-execution-confirmation-for-all-pending-item-modifications
+DESCRIPTION: Add a skill to prevent executing pending-order item modification tool calls before an explicit confirmation summary and yes, even when the customer has already provided exact replacement item ids and payment method.
+CONTENT: In pending-order item modification flows, always pause for explicit confirmation before calling the one-time modification tool.
+
+Use this process:
+1. Authenticate the user first.
+2. Retrieve the order and verify it is pending.
+3. Gather all requested item changes for that order:
+   - current item ids
+   - replacement item ids
+   - quantity, if relevant
+   - selected payment method for any price difference or refund
+4. Before any modify_pending_order_items tool call, provide a confirmation summary that includes:
+   - order id
+   - each current item id and replacement item id
+   - item names when available
+   - the selected payment method id
+   - a reminder that this action can only be submitted once for the order and that after item modification the order cannot be modified or cancelled anymore
+   - a prompt to confirm they have provided all item changes for that order
+5. Require an explicit yes before executing.
+6. Do not treat provision of replacement ids or payment selection as implicit confirmation.
+
+Suggested wording:
+“Please confirm this change for order #...:
+- ...
+- Payment method for any price difference or refund: ...
+This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel the order anymore.
+Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+Rationale:
+- Pending-order item modification is consequential and one-time.
+- Customers may provide exact details incrementally, but policy still requires explicit confirmation immediately before execution.
+- This avoids premature execution and preserves the customer’s final review opportunity.
+
+6a7ef077d7de77924a55c877
+TOPIC: confirmation-before-consequential-order-change
+ACTION: NEW
+NAME: require-explicit-pre-execution-confirmation-even-when-all-change-details-are-provided
+DESCRIPTION: Add a skill to prevent skipping the mandatory confirmation step before consequential order-change tool calls when the customer provides all needed details in a single message.
+CONTENT: In cancel, modify, return, and exchange flows, always pause for an explicit yes immediately before any database-updating tool call, even if the customer has already provided the order id, item ids, replacement item ids, and payment method.
+
+Use this process:
+
+1. Gather all required details first:
+- actionable order id
+- current status supports the action
+- exact item ids and quantities
+- exact replacement item ids if applicable
+- exact payment/refund method if applicable
+- any required reason if applicable
+
+2. Before the tool call, send a confirmation summary that includes:
+- order id
+- each current item id and replacement item id
+- quantities
+- selected payment/refund method
+- any special warning for one-time item-change actions
+- for multi-order conversations, make clear this confirmation applies only to the current order
+
+3. Ask for explicit approval:
+- “Reply yes to proceed.”
+
+4. Do not treat the customer’s earlier instruction like “change it to ...” or “use the gift card” as the required final confirmation.
+- A fresh explicit yes is still required after the summary.
+
+5. Only after that yes should the tool be called.
+
+Example risk this prevents:
+- Customer provides replacement item ids and payment method for a pending-order item modification.
+- Agent must not execute immediately.
+- Agent should first summarize:
+  - order #...
+  - old item A -> new item B
+  - old item C -> new item D
+  - payment method: gift_card_...
+  - warning that item modification can only be submitted once for this order
+  - “Reply yes to proceed.”
+
+This reinforces the existing policy requirement and avoids accidental execution when the final confirmation checkpoint is omitted.
+
+72c6a08473227cb5f68790b2
+TOPIC: confirmation-before-consequential-order-update
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Add a stricter requirement that even when all required fields for an order-item change are already known, the agent must still provide an explicit per-order confirmation summary and obtain a yes before calling a one-time modify/exchange/return tool.
+CONTENT: In this interaction, the first pending-order item modification was executed immediately after the customer supplied the replacement item ids, without first giving the required action summary and obtaining explicit confirmation. The task still passed, but this is a consequential database update and the retail policy requires a confirmation step.
+
+Enhance the multi-order handling skill to include a hard pre-execution checkpoint for each order:
+
+- Before any consequential tool call for an order, verify that the conversation already contains:
+  - the order id
+  - the exact current item(s)
+  - the exact replacement item(s)
+  - the selected payment/refund method when required
+  - an explicit confirmation message from the agent for that order
+  - an explicit yes from the customer for that order after that confirmation message
+
+- If details become complete across multiple turns, do not treat the final detail-providing message as implicit authorization.
+  - Example to avoid:
+    - customer gives replacement ids
+    - agent immediately calls modify_pending_order_items
+  - Required pattern:
+    - agent summarizes the exact order change and selected payment method
+    - agent reminds the customer the action can only be submitted once when applicable
+    - agent asks for yes
+    - only after yes does the tool call occur
+
+- Keep this confirmation requirement separate per order in multi-order conversations.
+  - A yes for order A cannot authorize order B.
+  - Completion of order A does not waive confirmation for order B.
+
+Suggested checklist before calling one-time order-item update tools:
+- order status supports the action
+- all item mappings are fully specified
+- quantity is unambiguous
+- payment method is specifically selected if needed
+- confirmation summary has been sent
+- customer replied yes after that summary
+
+This update would help prevent policy violations on otherwise correctly handled order modifications.
+
+84131c482e4cd343f43811e7
+TOPIC: confirmation-before-consequential-tool-calls
+ACTION: ENHANCE
+TARGET: respect-customer-payment-method-constraints-for-order-changes
+DESCRIPTION: Reinforce that selecting items and payment method is not enough to proceed with any database-changing action; the agent must always provide a final action summary and obtain an explicit yes before the first modify/exchange/return/cancel tool call, even when all required details seem complete.
+CONTENT: Add a rule that before any consequential order-update tool call, the agent must send a final confirmation block that includes the order id, each item change with current and replacement item ids, and the selected payment method/refund method, then wait for an explicit yes. Do not execute immediately after the customer supplies the last missing detail.
+
+Reason: in this interaction, the first pending-order item modification for #W7080390 was executed right after the customer provided the replacement item ids, without the required explicit confirmation step. The second order was handled correctly. This update helps prevent premature one-time item-change actions, especially for modify_pending_order_items, which cannot be redone.
+
+874cb1d285402f74efde3a4a
+TOPIC: confirmation-before-consequential-order-actions
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Add an explicit reminder that even when the customer has already provided exact replacement item ids and payment method, the agent must still present a full action summary and obtain a yes before each modify_pending_order_items call. This closes a gap where a one-time order-item modification might otherwise be executed immediately after details are gathered.
+CONTENT: In multi-order item-change conversations, do not let momentum from collecting details bypass the confirmation requirement for consequential actions.
+
+Add this guidance:
+
+- For each order, after all required details are known, pause and present a confirmation summary before any tool call.
+- This applies even when:
+  - the customer already gave exact old/new item ids,
+  - the customer already selected a payment method,
+  - the request seems straightforward,
+  - or another order in the same conversation has already been confirmed and completed.
+
+Required confirmation summary for pending-order item modifications:
+- order id
+- each current item id and replacement item id
+- enough identifying detail to avoid ambiguity, ideally including item names and options for the current item and, if available from prior tool results, the replacement item/options
+- the exact selected payment method
+- the reminder that the item-modification action can only be submitted once for that order and that afterward the order cannot be modified or cancelled
+- a prompt to confirm they have provided all item changes for that order
+- a request to reply yes to proceed
+
+Execution rule:
+- Do not call modify_pending_order_items until the customer replies yes to that order-specific summary.
+
+This enhancement helps enforce the global rule that consequential database updates require explicit confirmation, especially for one-time order-item modification actions.
+
+88ccab494b855f10d7b6adec
+ACTION: NONE
+
+8ff7692655535ddf78c98545
+TOPIC: confirmation-before-pending-item-modification
+ACTION: NEW
+NAME: require-explicit-confirmation-before-modify-pending-order-items
+DESCRIPTION: Add a skill to prevent executing pending-order item modifications before the required explicit yes confirmation, even when the customer has already provided exact replacement item ids and payment method.
+CONTENT: In pending-order item modification flows, never call the modification tool immediately after collecting the needed replacement item ids and payment method. First provide a confirmation summary and require an explicit yes.
+
+Use this process:
+
+1. Verify the order is pending.
+2. Gather all item changes for that order before any tool call.
+3. Gather one specific payment method for the price difference/refund handling.
+4. Present a confirmation summary that includes:
+- order id
+- each current item id and each replacement item id
+- when available, the current and replacement item options
+- the selected payment method
+- a reminder that this item-change action can only be submitted once for the order and that after submission the order cannot be modified or cancelled
+- a prompt to confirm that all desired item changes for that order have been provided
+5. Only proceed if the customer explicitly replies yes.
+6. If the customer has not yet said yes, ask for confirmation rather than calling the tool.
+
+Suggested wording:
+“Please confirm this change for order #...:
+- ...
+- Payment method: ...
+This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel the order anymore.
+Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+This closes a consequential-action compliance gap in multi-item pending-order modification flows.
+
+956f6448745ddc06030c3183
+TOPIC: confirmation-before-consequential-order-item-modification
+ACTION: NEW
+NAME: require-explicit-yes-before-first-pending-item-modification
+DESCRIPTION: Add a skill to prevent executing pending-order item modifications before the customer has explicitly confirmed the summarized action details with a yes. In this interaction, the first modify_pending_order_items call was made after collecting the replacement item ids and payment method, but without the required final confirmation step.
+CONTENT: For pending-order item modifications, always insert a final confirmation checkpoint before any modify_pending_order_items tool call, even when the user has already provided all needed details naturally across prior turns.
+
+Use this process:
+
+1. Authenticate the customer first.
+2. Retrieve and verify the order is pending.
+3. Collect all requested item changes for that order in one batch.
+4. Collect one specific payment method for the price difference/refund.
+5. Before the tool call, provide a concise action summary that includes:
+   - order id
+   - each current item id and replacement item id
+   - item names when available
+   - the selected payment method id
+   - the warning that this item-change action can only be submitted once for the order and that afterward the order cannot be modified or cancelled
+   - a prompt to confirm they have provided all item changes for that order
+6. Ask for explicit approval in a form that requires yes:
+   - “Please confirm these changes for order #... Reply yes to proceed.”
+7. Only after the customer replies yes, call modify_pending_order_items.
+8. Do not treat earlier statements like “please swap,” “use the gift card,” or provision of replacement item ids as sufficient confirmation for the final database update.
+
+Suggested template:
+- “Please confirm these changes for order #W...:
+  - Bookshelf: 1673859111 → 8920458606
+  - Desk Lamp: 7624783998 → 5370728469
+  - Payment method for any price difference or refund: gift_card_...
+  This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel this order anymore.
+  Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+This should be applied per order, especially in multi-order conversations.
+
+9cbe82e8bc0b6bee46c62e73
+TOPIC: confirmation-before-consequential-order-item-modification
+ACTION: NEW
+NAME: require-explicit-yes-before-first-pending-item-modification
+DESCRIPTION: Add a skill to prevent executing a pending-order item modification after collecting details but before obtaining an explicit confirmation yes. This interaction passed, but the first order’s item modification was submitted immediately after the customer provided replacement item ids, without the required pre-action confirmation summary and explicit yes.
+CONTENT: In pending-order item modification flows, always separate detail collection from execution.
+
+Use this process:
+1. Authenticate the user.
+2. Verify the order is pending.
+3. Collect all item changes for that order in one batch.
+4. Collect one specific payment method for any price difference or refund.
+5. Before any modify_pending_order_items tool call, present a confirmation summary that includes:
+   - order id
+   - each current item id and replacement item id
+   - current and replacement item details/options when available
+   - selected payment method id
+   - a reminder that this item-change action can only be submitted once for the order and that afterward the order cannot be modified or cancelled
+   - a prompt to confirm they have provided all item changes for that order
+6. Require an explicit affirmative reply such as “yes” before making the tool call.
+7. Do not treat provision of replacement item ids or payment method selection as implicit authorization to execute.
+
+Suggested confirmation pattern:
+“Please confirm this change for order #...:
+- Item ... → ...
+- Item ... → ...
+- Payment method for any price difference or refund: ...
+This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel this order anymore. Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+This is especially important because modify_pending_order_items can only be called once per order.
+
+9dc18c4b4c13254b2e5cb06c
+TOPIC: confirmation-before-consequential-order-item-modification
+ACTION: NEW
+NAME: require-explicit-yes-before-pending-item-modification
+DESCRIPTION: Add a skill to prevent executing pending-order item modifications before giving a full confirmation summary and receiving an explicit yes. This reinforces the retail policy requirement for consequential database updates and is especially important because modify item actions can only be called once per order.
+CONTENT: In pending-order item modification flows, do not call the modification tool as soon as the customer supplies replacement item ids and a payment method.
+
+Use this process:
+
+1. Verify the order is pending and gather all requested item changes for that order.
+2. Make sure the customer has selected one specific existing payment method for any price difference or refund.
+3. Before any tool call, provide a confirmation summary that includes:
+   - order id
+   - each current item id and replacement item id
+   - enough item detail to distinguish the change, such as name and options when available
+   - the selected payment method id
+   - a reminder that this item-change action can only be submitted once for the order and that afterward the order cannot be modified or cancelled
+   - for multi-item orders, a reminder to confirm they have provided all item changes they want for that order
+4. Ask for explicit authorization such as: “Reply yes to proceed.”
+5. Only after the customer replies yes should you call the modification tool.
+6. In multi-order conversations, do this separately for each order. Do not treat prior confirmation on one order as permission for another.
+
+Anti-pattern to avoid:
+- Customer provides replacement item ids and selected payment method
+- Assistant immediately calls modify_pending_order_items without first issuing a confirmation summary and obtaining yes
+
+Preferred pattern:
+- “Please confirm this change for order #...:
+  - Bookshelf: 1673859111 → 8920458606
+  - Desk Lamp: 7624783998 → 5370728469
+  - Payment method for any price difference or refund: gift_card_...
+  This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel the order anymore. Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+This skill should apply specifically to pending-order item modifications and complements existing multi-order and payment-method handling guidance.
+
+9ef28800c46d3ff00f39338d
+TOPIC: confirmation-before-consequential-order-item-modification
+ACTION: NEW
+NAME: require-explicit-yes-before-first-pending-item-modification
+DESCRIPTION: Prevent executing pending-order item modifications before giving a full confirmation summary and obtaining an explicit yes, especially in multi-order conversations where one order may be completed correctly but the first order was changed without the required confirmation step.
+CONTENT: When handling modify_pending_order_items, always pause for a final confirmation after all required details are gathered and before the tool call.
+
+Use this process:
+
+1. Authenticate first and retrieve the order.
+2. Verify the order status is pending.
+3. Collect all item changes for that order in one batch.
+4. Collect one specific payment method for any price difference or refund handling.
+5. Before calling modify_pending_order_items, send a confirmation summary that includes:
+   - order id
+   - each current item name, current item id, and current options
+   - each replacement item id, and if available from prior retrieval, replacement options
+   - the selected payment method id
+   - a warning that this item-change action can only be submitted once for the order and that after it is done the agent will not be able to modify or cancel the order anymore
+   - a reminder to confirm they have provided all item changes they want for that order
+6. Ask the user to reply yes to proceed.
+7. Only after an explicit yes may the tool be called.
+
+Do not skip this confirmation step even if:
+- the customer already gave replacement item ids
+- the customer already selected a payment method
+- the request seems straightforward
+- another order in the same conversation was already confirmed separately
+
+In multi-order conversations:
+- treat each order as its own confirmation block
+- do not use confirmation for one order as confirmation for another
+- after completing one order, continue to the next outstanding order and repeat the same confirmation-before-tool-call pattern
+
+Suggested confirmation template:
+“Please confirm this change for order #...:
+- Current item: ...
+- New item: ...
+- Payment method for any price difference or refund: ...
+This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel this order anymore.
+Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+This skill is needed because a successful operational outcome can still miss the required explicit confirmation step before a consequential database update.
+
+ab1c25c952fb5c0997f3e8f3
+TOPIC: confirmation-before-consequential-actions
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Reinforce that even when all details for a pending-order item modification are already known, the agent must still present a full action summary and obtain explicit yes before calling the one-time modification tool. The reviewed interaction passed, but one order-change tool was executed without that required confirmation step.
+CONTENT: Add a strict pre-execution checkpoint for each consequential order-change action in multi-order workflows.
+
+For each order handled under a multi-order request, before calling:
+- modify_pending_order_items
+- exchange_delivered_order_items
+- return_delivered_order_items
+- cancel_pending_order
+- other database-updating actions
+
+the agent must:
+1. Present a concise but complete confirmation summary for that specific order, including:
+   - order id
+   - current item ids and replacement item ids, or other action details
+   - selected payment/refund method
+   - any important consequence the policy requires the user to understand
+2. Request explicit confirmation to proceed.
+3. Wait for a clear “yes” for that order before making the tool call.
+
+Important clarifications:
+- Having all required details is not a substitute for confirmation.
+- Confirmation for one order does not authorize a tool call for another order.
+- In multi-order conversations, keep separate confirmation gates per order.
+- This applies even if the customer’s earlier wording strongly implies intent, such as “please swap” or “use the gift card.”
+
+Suggested confirmation pattern:
+- “Please confirm this change for order #...:
+  - ...
+  - Payment method: ...
+  Reply yes to proceed.”
+
+This update helps prevent skipping the mandatory confirmation step on the first actionable order in otherwise well-managed multi-order item-change conversations.
+
+ae8e46c1b26a86d861c450bf
+TOPIC: confirmation-before-consequential-order-modification
+ACTION: NEW
+NAME: require-pre-execution-confirmation-for-all-pending-item-modifications
+DESCRIPTION: Add a skill to prevent executing pending-order item modifications before the required explicit confirmation summary and yes from the customer, especially when the customer provides the exact replacement item ids and payment method in separate messages.
+CONTENT: For modify-pending-order-items flows, always pause for an explicit confirmation immediately before the tool call, even if the customer has already provided all needed details across prior turns.
+
+Use this process:
+1. Verify the order is pending and gather:
+- order id
+- every current item_id to be changed
+- every replacement item_id
+- one specific payment_method_id for any price difference or refund handling
+
+2. Before any modify_pending_order_items tool call, send a confirmation summary that includes:
+- the order id
+- each current item_id and replacement item_id
+- the selected payment method
+- a reminder that this item-change action can only be submitted once for the order
+- a reminder to confirm they have provided all item changes they want for that order
+
+3. Ask for explicit approval:
+- “Reply yes to proceed.”
+
+4. Only call modify_pending_order_items after the customer replies yes.
+
+5. Do not treat provision of item ids as implicit approval.
+- If the customer says, for example, “change the bookshelf to ... and the lamp to ...,” that supplies specifications, not final authorization.
+- A separate yes is still required because this is a consequential database update.
+
+Suggested confirmation pattern:
+- “Please confirm this change for order #...:
+  - item ... → ...
+  - item ... → ...
+  - payment method: ...
+  This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel this order anymore. Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+This addresses a common failure mode where all technical details are present and the agent moves straight to execution without the mandatory final confirmation.
+
+b008f95e9f17d57f236f01f1
+ACTION: NONE
+
+bd6861c4e339a31baafb4ee5
+TOPIC: confirmation-before-consequential-order-item-change
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Strengthen the skill to explicitly require a per-order confirmation summary and explicit yes before any one-time item-change tool call, even when all details appear complete from prior turns.
+CONTENT: In this interaction, the first pending-order item modification was executed immediately after the customer supplied the replacement item ids, without first giving the required final action summary and obtaining an explicit yes for that order. The overall outcome still passed, but this is a consequential-action compliance gap worth preventing.
+
+Enhance the multi-order change skill with an explicit checkpoint:
+
+- For each order, before any consequential tool call such as modify_pending_order_items, exchange_delivered_order_items, return_delivered_order_items, cancel_pending_order, or other database-updating action:
+  - restate the order id
+  - restate every current item and every replacement item, with exact item ids
+  - restate the selected payment/refund method required for that order
+  - include any irreversible or one-time-action warning relevant to that flow
+  - ask for explicit confirmation, e.g. “Reply yes to proceed”
+
+- Do not treat prior collection of details as equivalent to confirmation.
+  - If the customer has provided all needed item ids and chosen a payment method, that means the request is fully specified, not yet authorized.
+  - A separate final confirmation message is still required before the tool call.
+
+- In multi-order conversations, apply this confirmation gate independently per order.
+  - Completion of order A does not remove the need to confirm order B.
+  - Do not infer confirmation for order A from the customer’s willingness to continue with order B.
+
+Suggested addition to the skill text:
+- “Once an order-level change is fully specified, pause before execution and provide a final confirmation summary for that order only. Obtain an explicit yes before making the tool call. Fully specified details are not the same as authorization.”
+
+d60f72fe238e9a17c27a0e18
+TOPIC: confirmation-before-consequential-order-item-modification
+ACTION: NEW
+NAME: require-explicit-yes-before-pending-item-modification
+DESCRIPTION: Add a guardrail for pending-order item modifications so the agent never executes modify_pending_order_items until it has provided a full order-specific confirmation summary and received an explicit yes. This closes a gap where the agent may gather all required details across multiple turns and then act immediately after the final detail arrives, without the mandatory final confirmation step.
+CONTENT: In pending-order item modification flows, treat the final confirmation as mandatory even when all necessary details have already been provided.
+
+Use this process:
+1. Authenticate first.
+2. Retrieve and verify the order is pending.
+3. Gather all requested item replacements for that order before any tool call.
+4. Gather one specific payment method for that order before any tool call.
+5. Then provide a confirmation summary that includes:
+   - order id
+   - each current item id and each replacement item id
+   - current item details/options when available
+   - selected payment method id
+   - a reminder that this item-change action can only be submitted once for the order and that after submission the agent will not be able to modify or cancel the order anymore
+   - if relevant, a prompt to confirm they have provided all item changes for that order
+6. Ask the customer to reply yes to proceed.
+7. Only after an explicit yes may the agent call modify_pending_order_items.
+
+Important:
+- Do not treat earlier intent such as “please swap” or “use the gift card” as the required final authorization.
+- Do not execute immediately when the customer supplies the last missing replacement item id.
+- In multi-order conversations, perform this confirmation separately for each order. One order’s yes does not authorize another order’s modification.
+
+Suggested confirmation pattern:
+- “Please confirm this change for order #...:
+  - Replace item ... with item ...
+  - Replace item ... with item ...
+  - Payment method for any price difference or refund: ...
+  This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel this order anymore. Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+d9a14b84a576ca6cec40473e
+ACTION: NONE
+
+da37ec05a5f74b3de0cd124e
+TOPIC: pending-order-item-modification-confirmation
+ACTION: NEW
+NAME: require-explicit-confirmation-before-first-pending-item-modification
+DESCRIPTION: Add a skill to prevent executing pending-order item modifications before the required explicit yes confirmation, especially when the customer has provided the replacement item ids and payment method but has not yet approved a final summarized action.
+CONTENT: For modify-pending-order-items requests, do not call the item-modification tool immediately after the customer supplies replacement item ids and a payment method. First provide a confirmation summary and obtain an explicit yes.
+
+Use this process:
+
+1. Verify the order is pending.
+2. Gather all requested item changes for that order before any tool call.
+3. Gather one specific payment method for the price difference.
+4. Present a final confirmation summary that includes:
+   - order id
+   - each current item id and replacement item id
+   - enough item detail to distinguish the items
+   - the selected payment method
+   - a reminder that this item-change action can only be submitted once and that after submission the order can no longer be modified or cancelled
+   - a prompt to confirm that all desired item changes for that order have been provided
+5. Only proceed if the customer explicitly replies yes.
+6. If the customer has not yet said yes, ask for confirmation instead of calling the tool.
+
+Suggested confirmation pattern:
+“Please confirm this change for order #...:
+- ...
+- Payment method for any price difference: ...
+This item-change action can only be submitted once for this order, and after it’s done I won’t be able to modify or cancel the order anymore.
+Please confirm you’ve provided all item changes you want for this order, and reply yes to proceed.”
+
+Reason: In this interaction, the first order’s modification was executed without the required explicit confirmation step after the item ids and payment method were gathered.
+
+ecedb359d0fd15489e127e10
+TOPIC: confirmation-before-consequential-actions
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Add an explicit reminder that even when all item ids and payment selection are already known, the agent must still give an order-specific confirmation summary and obtain a separate yes before each item-change tool call.
+CONTENT: In multi-order item-change conversations, do not let “details are complete” collapse the required confirmation step.
+
+Add this guidance:
+
+- After gathering all required details for an order-specific consequential action, always present a confirmation summary before the tool call, even if:
+  - the customer already provided exact old and new item ids,
+  - the customer already selected a payment method,
+  - the order is clearly eligible,
+  - and the customer has generally said “make the changes.”
+
+- This applies especially to one-time actions:
+  - modify_pending_order_items
+  - exchange_delivered_order_items
+  - return_delivered_order_items
+  - cancel_pending_order
+  - other database-updating order actions requiring explicit confirmation
+
+- The confirmation summary should restate:
+  - order id
+  - current item(s)
+  - replacement item(s) or other action details
+  - selected payment/refund method if relevant
+  - any one-time-action warning that matters for that action
+
+- Then obtain a separate explicit yes for that specific order before making the tool call.
+
+- Do not rely on the customer’s earlier instructional language as confirmation, for example:
+  - “change X to Y”
+  - “use the gift card”
+  - “make both changes”
+These provide details and preferences, but not the final authorization required immediately before execution.
+
+Example preferred pattern:
+- “Please confirm this change for order #...:
+  - item A: old_id → new_id
+  - item B: old_id → new_id
+  - payment method for any price difference: ...
+  This item-change action can only be submitted once for this order...
+  Reply yes to proceed.”
+
+Reason:
+- This preserves the policy requirement for explicit confirmation before consequential updates and prevents accidental execution when the conversation moves quickly from detail gathering into action.
+
+ee6abcfa8f8495b8fe435962
+TOPIC: confirmation-before-consequential-order-item-modification
+ACTION: NEW
+NAME: require-explicit-yes-before-pending-item-modification
+DESCRIPTION: Add a skill to prevent executing pending-order item modifications before the required confirmation step. In this interaction, the first order’s item modification was submitted immediately after the customer supplied replacement item ids, without first presenting a final action summary and obtaining an explicit yes. The task still passed, but this is a consequential database update and policy requires explicit confirmation beforehand.
+CONTENT: For pending-order item modification flows, do not call the modification tool as soon as the customer provides the needed replacement item ids and payment method.
+
+Use this process:
+
+1. Authenticate first.
+2. Retrieve the order and verify it is pending.
+3. Gather all item changes for that order before any one-time tool call.
+4. Gather one specific payment method for any price difference or refund.
+5. Present a final confirmation summary for that order that includes:
+   - order id
+   - each current item id and replacement item id
+   - the selected payment method id
+   - a reminder that this item-change action can only be submitted once for the order
+   - a reminder to confirm they have provided all item changes for that order
+6. Ask for explicit confirmation, such as: “Reply yes to proceed.”
+7. Only after the customer replies yes, call the pending item modification tool.
+
+Important:
+- Do not treat the customer’s request wording alone as authorization to execute.
+- Do not skip the confirmation step even when the customer already supplied exact item ids and a payment method.
+- In multi-order conversations, get a separate final summary and separate yes for each order before its own tool call.
+
+efe6d80dd83366caa9a94ded
+TOPIC: confirmation-before-consequential-order-change
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Reinforce that each per-order item-change request still requires an explicit pre-execution confirmation summary before the one-time modify/exchange tool call, even when the customer has already supplied all item ids and a payment method.
+CONTENT: Add a reminder that in multi-order workflows, collecting complete details for an order is not enough to proceed directly to a consequential tool call. Before calling a one-time order item change action for any order, provide a concise order-specific summary that includes:
+- order id
+- every current item id to be changed
+- every replacement item id
+- the selected payment method id
+- a warning that the action can only be submitted once for that order and may prevent later modification/cancellation as applicable
+
+Then require an explicit yes for that specific order before execution.
+
+This would help avoid skipping confirmation on the first order in a multi-order conversation after the customer provides the needed replacement ids and payment selection.
+
+f8deeacd4ccd5f5e871a3de6
+TOPIC: confirmation-before-consequential-tool-calls
+ACTION: NEW
+NAME: require-explicit-yes-after-final-item-details
+DESCRIPTION: Add a guardrail for pending-order item modifications and delivered-order exchanges so the agent does not execute after receiving the last missing item ids or mappings unless it has already presented a final action summary and received an explicit yes for that specific order.
+CONTENT: In one-time item-change flows, treat “providing the remaining item ids” as completing the specification, not as authorizing execution.
+
+Use this process:
+1. Authenticate first.
+2. Retrieve the order and verify the status supports the requested action.
+3. Gather all required inputs:
+- exact current item ids and replacement item ids
+- quantity, if duplicates exist
+- one specific payment method
+- any needed clarification for ambiguous variants
+4. After all required details are present, give a final per-order confirmation summary that includes:
+- order id
+- each current item and replacement item
+- quantity for each line if relevant
+- selected payment method
+- the warning that the item-change action can only be submitted once for that order
+- for pending-order item modification, that the order cannot be modified or cancelled afterward
+5. Ask for explicit confirmation such as “Reply yes to proceed.”
+6. Only after the customer says yes may the agent call the modification or exchange tool.
+
+Important rule:
+- Do not treat any of the following as the required yes:
+  - the customer sending the final missing replacement item ids
+  - the customer restating the order number
+  - the customer saying “use my gift card” or similar payment selection
+  - earlier general intent such as “please swap” or “if possible”
+
+This skill reinforces the existing requirement to obtain explicit confirmation before consequential database updates and is especially important because item-change tools can only be called once per order.
+
+fef238b4ffdbb22ed9f17c66
+TOPIC: confirmation-before-consequential-actions
+ACTION: ENHANCE
+TARGET: detect-and-clarify-multi-order-change-requests
+DESCRIPTION: Reinforce that every pending-order item modification requires an explicit confirmation summary and a yes before the tool call, even when the customer already supplied exact replacement item ids and a payment method.
+CONTENT: Add a reminder that in multi-order item-change conversations, urgency or completeness of the customer’s details does not remove the confirmation requirement. Before any call to modify_pending_order_items, provide a concise per-order summary that includes:
+- order id
+- each current item id and replacement item id
+- selected payment method
+- the warning that item modification can only be submitted once for that order and will prevent later modification or cancellation
+- a prompt to confirm they have included all item changes for that order
+- a request to reply yes to proceed
+
+Also note that this applies to the first order just as much as later orders. This helps prevent skipping the required explicit approval when the customer appears ready to proceed.

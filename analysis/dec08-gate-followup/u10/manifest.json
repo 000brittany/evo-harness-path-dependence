@@ -1,0 +1,19 @@
+{
+  "history_archive": "47827508006-update-9",
+  "history_sha256": "69f103ddea2eac623c1f3e9004e0de8e1ddbfecf596ee1c6cc947cb29c3dfbcb",
+  "experimental_archive": "47975221605",
+  "experimental_sha256": "eef5e9ec5474dde2e684ce76c5d2e26ab3227764c59d96bc66ecc852beb70053",
+  "request": "2c1c82264a222dd274a070557a18ffd9d76a5134d35f595360839f9c5435010b",
+  "children": {
+    "29b202fb": "01-A",
+    "9ca06d0e": "16-A",
+    "a0ce3f78": "04-A"
+  },
+  "tasks": [
+    8038,
+    8036,
+    8039,
+    8037
+  ],
+  "ceiling": 3.5
+}

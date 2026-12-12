@@ -1,0 +1,41 @@
+{
+  "run": "48790915404",
+  "claim": "OMAR-BAGS-FOUR-BD",
+  "workflow_commit": "ddefc4842e18782be2b511dd74da53f104269314",
+  "study_commit": "4a15d41fc382d6a7c976bf3381ba4f298cd4a955",
+  "runtime_commit": "d0b3f29a57a2d73565019d5481dd2cb772ae8afe",
+  "archive_sha256": "618c4a823e19177a5f8cdb5cc0e461d7729c6f40a8bad1d603d4fc77f5a3a911",
+  "chunks": 58,
+  "files": 867,
+  "assigned": 20,
+  "complete": 20,
+  "assigned_and_complete_per_cell": {
+    "a0ce3f78/B": 10,
+    "a0ce3f78/D": 10
+  },
+  "completion_stage": "native terminal",
+  "terminal_dispositions": {
+    "customer_stop": 20
+  },
+  "eligible_complete_reflections": 20,
+  "unique_attempts": 148,
+  "valid_fresh_responses": 148,
+  "billed_invalid_responses": 0,
+  "billable_attempts_by_role": {
+    "solver": 76,
+    "customer": 52,
+    "reflection": 20
+  },
+  "receipt_settled_usd": "0.809968450",
+  "unresolved_hold_usd": 0,
+  "ceiling_usd": 5,
+  "review_text_sha256": "49a2e92b2924a670e88ea2540da4613cb4ad62128396ea356f0a68ecf4a58ba5",
+  "review_zip_sha256": "274ca3b5a1895fb714190a7906f69007f5f51aa054d94c3001d673e32b8e7e8c",
+  "evidence_commit": "c9f4e408b5acbc9c462d9e76cef253811a92cf9a",
+  "artifact_id": 16526781551,
+  "artifact_sha256": "476758fa21a593877044c990f50ce77aa840e3993fb52c50361440d39a8dc1f3",
+  "identical_regular_files": 867,
+  "artifact_crc_failures": 0,
+  "archive_path_duplicates": 0,
+  "raw_diff": "Only in [temporary]/comparative-fixed-output: blind-dispositions"
+}

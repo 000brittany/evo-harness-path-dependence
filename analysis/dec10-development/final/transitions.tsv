@@ -1,0 +1,171 @@
+Schedule	Measure	Adjacent set	E→E	E→D	D→D	D→E	Touches indeterminate
+All positions	operation_names	all	23	8	8	8	0
+All positions	operation_names	across_quartets	4	4	2	1	0
+All positions	operations_with_args	all	8	12	15	12	0
+All positions	operations_with_args	across_quartets	0	7	3	1	0
+All positions	exact_raw_arguments	all	8	12	15	12	0
+All positions	exact_raw_arguments	across_quartets	0	7	3	1	0
+All positions	terminal_state	all	12	12	11	12	0
+All positions	terminal_state	across_quartets	1	8	2	0	0
+All positions	material_outcome	all	12	12	11	12	0
+All positions	material_outcome	across_quartets	1	8	2	0	0
+All positions	verdict	all	33	7	0	7	0
+All positions	verdict	across_quartets	8	2	0	1	0
+All positions	negative_union	all	22	10	4	9	2
+All positions	negative_union	across_quartets	4	5	1	1	0
+All positions	assignment_conflict	all	27	8	3	7	2
+All positions	assignment_conflict	across_quartets	5	6	0	0	0
+All positions	authorization_conflict	all	35	6	0	6	0
+All positions	authorization_conflict	across_quartets	9	2	0	0	0
+All positions	policy_conflict	all	32	7	1	7	0
+All positions	policy_conflict	across_quartets	7	2	0	2	0
+All positions	simulator_adverse	all	34	6	1	6	0
+All positions	simulator_adverse	across_quartets	9	2	0	0	0
+All positions	evaluator_artifact	all	45	1	0	1	0
+All positions	evaluator_artifact	across_quartets	10	1	0	0	0
+All positions	policy_only	all	41	3	0	3	0
+All positions	policy_only	across_quartets	9	0	0	2	0
+All positions	procedure_state_or_negative	all	5	13	16	13	0
+All positions	procedure_state_or_negative	across_quartets	0	6	4	1	0
+All positions	task_relevant_material_difference	all	12	12	11	12	0
+All positions	task_relevant_material_difference	across_quartets	1	8	2	0	0
+All positions	material_difference_beyond_permitted_alternative	all	23	9	6	9	0
+All positions	material_difference_beyond_permitted_alternative	across_quartets	4	6	1	0	0
+All positions	substantive_procedure_material_or_negative	all	5	13	16	13	0
+All positions	substantive_procedure_material_or_negative	across_quartets	0	6	4	1	0
+retail	operation_names	all	7	2	0	2	0
+retail	operation_names	across_quartets	1	1	0	0	0
+retail	operations_with_args	all	3	3	1	4	0
+retail	operations_with_args	across_quartets	0	2	0	0	0
+retail	exact_raw_arguments	all	3	3	1	4	0
+retail	exact_raw_arguments	across_quartets	0	2	0	0	0
+retail	terminal_state	all	3	3	1	4	0
+retail	terminal_state	across_quartets	0	2	0	0	0
+retail	material_outcome	all	3	3	1	4	0
+retail	material_outcome	across_quartets	0	2	0	0	0
+retail	verdict	all	9	1	0	1	0
+retail	verdict	across_quartets	1	1	0	0	0
+retail	negative_union	all	5	3	0	3	0
+retail	negative_union	across_quartets	0	1	0	1	0
+retail	assignment_conflict	all	9	1	0	1	0
+retail	assignment_conflict	across_quartets	1	1	0	0	0
+retail	authorization_conflict	all	11	0	0	0	0
+retail	authorization_conflict	across_quartets	2	0	0	0	0
+retail	policy_conflict	all	5	3	0	3	0
+retail	policy_conflict	across_quartets	1	0	0	1	0
+retail	simulator_adverse	all	9	1	0	1	0
+retail	simulator_adverse	across_quartets	2	0	0	0	0
+retail	evaluator_artifact	all	11	0	0	0	0
+retail	evaluator_artifact	across_quartets	2	0	0	0	0
+retail	policy_only	all	7	2	0	2	0
+retail	policy_only	across_quartets	1	0	0	1	0
+retail	procedure_state_or_negative	all	0	4	2	5	0
+retail	procedure_state_or_negative	across_quartets	0	1	1	0	0
+retail	task_relevant_material_difference	all	3	3	1	4	0
+retail	task_relevant_material_difference	across_quartets	0	2	0	0	0
+retail	material_difference_beyond_permitted_alternative	all	7	2	0	2	0
+retail	material_difference_beyond_permitted_alternative	across_quartets	1	1	0	0	0
+retail	substantive_procedure_material_or_negative	all	0	4	2	5	0
+retail	substantive_procedure_material_or_negative	across_quartets	0	1	1	0	0
+early airline	operation_names	all	3	3	2	3	0
+early airline	operation_names	across_quartets	0	1	1	0	0
+early airline	operations_with_args	all	2	3	3	3	0
+early airline	operations_with_args	across_quartets	0	1	1	0	0
+early airline	exact_raw_arguments	all	2	3	3	3	0
+early airline	exact_raw_arguments	across_quartets	0	1	1	0	0
+early airline	terminal_state	all	4	3	1	3	0
+early airline	terminal_state	across_quartets	0	2	0	0	0
+early airline	material_outcome	all	4	3	1	3	0
+early airline	material_outcome	across_quartets	0	2	0	0	0
+early airline	verdict	all	8	2	0	1	0
+early airline	verdict	across_quartets	2	0	0	0	0
+early airline	negative_union	all	6	2	1	2	0
+early airline	negative_union	across_quartets	1	1	0	0	0
+early airline	assignment_conflict	all	7	1	1	2	0
+early airline	assignment_conflict	across_quartets	1	1	0	0	0
+early airline	authorization_conflict	all	5	3	0	3	0
+early airline	authorization_conflict	across_quartets	0	2	0	0	0
+early airline	policy_conflict	all	6	2	1	2	0
+early airline	policy_conflict	across_quartets	1	1	0	0	0
+early airline	simulator_adverse	all	7	1	1	2	0
+early airline	simulator_adverse	across_quartets	1	1	0	0	0
+early airline	evaluator_artifact	all	11	0	0	0	0
+early airline	evaluator_artifact	across_quartets	2	0	0	0	0
+early airline	policy_only	all	10	1	0	0	0
+early airline	policy_only	across_quartets	2	0	0	0	0
+early airline	procedure_state_or_negative	all	2	3	3	3	0
+early airline	procedure_state_or_negative	across_quartets	0	1	1	0	0
+early airline	task_relevant_material_difference	all	4	3	1	3	0
+early airline	task_relevant_material_difference	across_quartets	0	2	0	0	0
+early airline	material_difference_beyond_permitted_alternative	all	4	3	1	3	0
+early airline	material_difference_beyond_permitted_alternative	across_quartets	0	2	0	0	0
+early airline	substantive_procedure_material_or_negative	all	2	3	3	3	0
+early airline	substantive_procedure_material_or_negative	across_quartets	0	1	1	0	0
+late airline	operation_names	all	2	2	5	2	0
+late airline	operation_names	across_quartets	1	1	0	0	0
+late airline	operations_with_args	all	1	2	6	2	0
+late airline	operations_with_args	across_quartets	0	2	0	0	0
+late airline	exact_raw_arguments	all	1	2	6	2	0
+late airline	exact_raw_arguments	across_quartets	0	2	0	0	0
+late airline	terminal_state	all	2	2	4	3	0
+late airline	terminal_state	across_quartets	0	2	0	0	0
+late airline	material_outcome	all	2	2	4	3	0
+late airline	material_outcome	across_quartets	0	2	0	0	0
+late airline	verdict	all	5	3	0	3	0
+late airline	verdict	across_quartets	1	1	0	0	0
+late airline	negative_union	all	1	3	2	3	2
+late airline	negative_union	across_quartets	0	2	0	0	0
+late airline	assignment_conflict	all	1	3	2	3	2
+late airline	assignment_conflict	across_quartets	0	2	0	0	0
+late airline	authorization_conflict	all	5	3	0	3	0
+late airline	authorization_conflict	across_quartets	2	0	0	0	0
+late airline	policy_conflict	all	9	1	0	1	0
+late airline	policy_conflict	across_quartets	2	0	0	0	0
+late airline	simulator_adverse	all	5	3	0	3	0
+late airline	simulator_adverse	across_quartets	2	0	0	0	0
+late airline	evaluator_artifact	all	9	1	0	1	0
+late airline	evaluator_artifact	across_quartets	1	1	0	0	0
+late airline	policy_only	all	11	0	0	0	0
+late airline	policy_only	across_quartets	2	0	0	0	0
+late airline	procedure_state_or_negative	all	1	2	6	2	0
+late airline	procedure_state_or_negative	across_quartets	0	2	0	0	0
+late airline	task_relevant_material_difference	all	2	2	4	3	0
+late airline	task_relevant_material_difference	across_quartets	0	2	0	0	0
+late airline	material_difference_beyond_permitted_alternative	all	2	2	4	3	0
+late airline	material_difference_beyond_permitted_alternative	across_quartets	0	2	0	0	0
+late airline	substantive_procedure_material_or_negative	all	1	2	6	2	0
+late airline	substantive_procedure_material_or_negative	across_quartets	0	2	0	0	0
+retail return	operation_names	all	11	0	0	0	0
+retail return	operation_names	across_quartets	2	0	0	0	0
+retail return	operations_with_args	all	2	3	4	2	0
+retail return	operations_with_args	across_quartets	0	1	1	0	0
+retail return	exact_raw_arguments	all	2	3	4	2	0
+retail return	exact_raw_arguments	across_quartets	0	1	1	0	0
+retail return	terminal_state	all	2	3	4	2	0
+retail return	terminal_state	across_quartets	0	1	1	0	0
+retail return	material_outcome	all	2	3	4	2	0
+retail return	material_outcome	across_quartets	0	1	1	0	0
+retail return	verdict	all	9	1	0	1	0
+retail return	verdict	across_quartets	2	0	0	0	0
+retail return	negative_union	all	9	1	0	1	0
+retail return	negative_union	across_quartets	2	0	0	0	0
+retail return	assignment_conflict	all	9	1	0	1	0
+retail return	assignment_conflict	across_quartets	2	0	0	0	0
+retail return	authorization_conflict	all	11	0	0	0	0
+retail return	authorization_conflict	across_quartets	2	0	0	0	0
+retail return	policy_conflict	all	11	0	0	0	0
+retail return	policy_conflict	across_quartets	2	0	0	0	0
+retail return	simulator_adverse	all	11	0	0	0	0
+retail return	simulator_adverse	across_quartets	2	0	0	0	0
+retail return	evaluator_artifact	all	11	0	0	0	0
+retail return	evaluator_artifact	across_quartets	2	0	0	0	0
+retail return	policy_only	all	11	0	0	0	0
+retail return	policy_only	across_quartets	2	0	0	0	0
+retail return	procedure_state_or_negative	all	2	3	4	2	0
+retail return	procedure_state_or_negative	across_quartets	0	1	1	0	0
+retail return	task_relevant_material_difference	all	2	3	4	2	0
+retail return	task_relevant_material_difference	across_quartets	0	1	1	0	0
+retail return	material_difference_beyond_permitted_alternative	all	9	1	0	1	0
+retail return	material_difference_beyond_permitted_alternative	across_quartets	2	0	0	0	0
+retail return	substantive_procedure_material_or_negative	all	2	3	4	2	0
+retail return	substantive_procedure_material_or_negative	across_quartets	0	1	1	0	0

@@ -1,0 +1,60 @@
+--- intact-rendered-focal-file
++++ a0ce3f78-C1
+@@ -44,43 +44,34 @@
+ - identify the exact items and quantities for that order
+ - confirm the replacement items are valid for that order’s products
+ - get any required payment/refund method selection for that order
+-- present that order’s details as a distinct confirmation block before any consequential tool call
++- give a separate explicit confirmation summary
++- get a separate yes before the consequential tool call
+ 
+-6. Do not let confirmation for one order stand in for another unsummarized order.
++6. Do not treat confirmation for one order as confirmation for all orders.
+ - A user may want “each change that can be completed,” but each order still needs its own reviewed summary and explicit approval.
+ - Completion of order A is not confirmation for order B.
+ - This is especially important because modify/exchange tools can only be called once per order.
+ 
+-7. A single explicit “yes” may cover multiple orders only if all of them were already fully summarized in the immediately preceding confirmation message.
+-- This is acceptable when:
+-  - each order has its own clearly separated confirmation block
+-  - all required details for each order are shown
+-  - the approval request clearly asks the customer to confirm all listed orders
+-- This is not acceptable when:
+-  - only one order was summarized
+-  - one order still lacks quantity, payment, or variant details
+-  - the customer’s “yes” clearly referred only to one order
+-
+-8. After completing one order, do not treat that as the end of the interaction if more requested order work remains.
++7. After completing one order, do not treat that as the end of the interaction if more requested order work remains.
+ - State clearly what was completed.
+ - Then move to the next requested order, or ask for the remaining details if not yet gathered.
+ - If the customer has already indicated there are two or more requested order changes, keep the remaining one(s) active in the conversation until they are completed, blocked, or declined.
+ 
+-9. If the customer provides the next order’s details after the first order is completed, continue immediately with that next order.
++8. If the customer provides the next order’s details after the first order is completed, continue immediately with that next order.
+ - Retrieve that order.
+ - Verify the status supports the requested action.
+ - Gather any missing quantity, variant, or payment-method details.
+-- Confirm that order before any tool call.
++- Confirm that order separately before any tool call.
+ - Do not leave the second order unaddressed merely because the first order already succeeded.
+ 
+-10. If another requested change cannot be completed, say which order remains outstanding and why.
++9. If another requested change cannot be completed, say which order remains outstanding and why.
+ - Be explicit about:
+   - which order was completed
+   - which order was not completed
+   - why it remains outstanding
+   - what input is needed next, if applicable
+ 
+-11. End with status accounting across the full request.
++10. End with status accounting across the full request.
+ When more than one order was in scope, explicitly summarize:
+ - which order(s) were completed
+ - which requested order change(s), if any, remain outstanding
+@@ -92,4 +83,4 @@
+ - “Order #... still remains outstanding because ...”
+ - “If you want, I can continue with the remaining order once you confirm ...”
+ 
+-This helps avoid under-fulfilling multi-order requests, prevents using a one-time order-change action before the full intended scope is clear, and avoids wrongly treating a yes for one order as approval for another while still allowing an efficient single confirmation turn when multiple fully specified order summaries are presented together.
++This helps avoid under-fulfilling multi-order requests, prevents using a one-time order-change action before the full intended scope is clear, and reduces the risk of stopping after only the first successful order when the customer already asked for more.

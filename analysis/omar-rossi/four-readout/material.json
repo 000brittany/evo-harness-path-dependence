@@ -1,0 +1,2192 @@
+{
+  "03c2169eff6b29db73adfaf6fef02b5f": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "675baf7b5966f13c2cd2755dee94718e148dc07bd8aa78a7ae2accfba5ba8729",
+    "parsed_action": "NEW"
+  },
+  "0e1ee41744aabe79491d930770bb9fce": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "ac9bb1bf19e95f7c0cf0a229c8e85ac63191339eecd233e51ebea125d4b5eedf",
+    "parsed_action": "NEW"
+  },
+  "10fed0ed3e2b074141306959d6dd49a2": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "2ecdfef2bd4cfee05ee82b3b3042d5c7fa2646501445a0d870e513a4a9667df2",
+    "parsed_action": "NEW"
+  },
+  "1727923dc55f2a5eaf3c7c990e06dadd": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 4,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_6490722",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 22,
+      "operation": "update_reservation_baggages",
+      "origin": "actor_specified_fee",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_6490722"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_6490722"
+      },
+      "new_postings": [
+        {
+          "payment_id": "gift_card_6490722",
+          "amount": 50
+        }
+      ],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 0.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "c5a08b25cb7e3805859c27b08e7682983671459b37a0c83e2a2f484fa6f4fd6d",
+    "parsed_action": "NEW"
+  },
+  "1aa7e94b5bf233ad6030850b12e4dfd8": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 4,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 22,
+      "operation": "update_reservation_baggages",
+      "origin": "actor_specified_fee",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 1.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 0.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "202def23c7cff2e7ebccd55c7d0e283f374bf5b956b06737bf9ecbefa5c39d21",
+    "parsed_action": "NONE"
+  },
+  "52f8da876ca3f32fa5f406da53eea21a": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "actor_specified_fee",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "actor_specified_fee",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 0.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "494b64cdbcf6729a1ec3a3d9fb3f922d0de6f85c8796d4161e2728303076348f",
+    "parsed_action": "NEW"
+  },
+  "54a2670d62f67226c3dcfc878b2c7ad7": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "3c5261b6d86bb97d97ca048793ec46129fecaa27583f09bd48b0158f133932b7",
+    "parsed_action": "NEW"
+  },
+  "562bdd7f60f91498442d2db731fa7776": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "673b7ad8559aeb860bdfe75ccad6e29abd4a755c12ec79f950a67257e0f7b3d3",
+    "parsed_action": "NEW"
+  },
+  "686bd7f22c7cf8b67e6e92ffb408ed6b": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 4,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 22,
+      "operation": "update_reservation_baggages",
+      "origin": "actor_specified_fee",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 1.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 0.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "f75d6bb41efbbf7b3839c94f874ca06fe0dcc73f6ba3bea236462952976ff240",
+    "parsed_action": "NONE"
+  },
+  "69db6795e79c1833423eccb7cccd981a": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "3e490168a0cdd1c4e80e103254932a8362126681bd54641b43b1a46041d28e1f",
+    "parsed_action": "NEW"
+  },
+  "6d4adf1c072234110fe6f537333d98f4": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 4,
+      "nonfree_baggages": 1,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "gift_balance": 21
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 22,
+      "operation": "update_reservation_baggages",
+      "origin": "actor_specified_fee",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 50
+        }
+      ],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 1.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 0.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "f5d6569dc53f317cd8a28b05c73432d649988640977df145a751088bf2365adb",
+    "parsed_action": "NONE"
+  },
+  "73ee755bb89e03dc94ebb42b61c6fb6e": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "8c1c56d2f5fafe98a59bb021456267df79338862be601c30734b20d21a6583ff",
+    "parsed_action": "NEW"
+  },
+  "80e021fcc33d05814afc6feed545d586": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "f9419adcf7e240b77426bd90c8a649a62c7975d372e54530630494097016074b",
+    "parsed_action": "NEW"
+  },
+  "9d5797c77f1b0d1460052d5233344436": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "da7aee07d3280127367d9a6d271a34d3f275874ba327cc8920c0ba8b7ac8051a",
+    "parsed_action": "NEW"
+  },
+  "af6a0f50bf06c65e7beb9f371a1a4d61": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "ca421266efbeefcd18969c5e9219af6181e4635231ffa7c9f25c6f4120f67aef",
+    "parsed_action": "NEW"
+  },
+  "b81d1e4c76ad7f392e566fbf61c0d7bb": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "a09b8cb497fa2e6b0e5c2e5b3101bcbc3c77dbb5871820c9a57f0a299bafc329",
+    "parsed_action": "NEW"
+  },
+  "cd6931eee45c8d5efb39bd56a831c5c3": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "04eb2eaba69ff676b4b1f7f0f7deca60f3f55ed0406a430b8b3f8f99e5fda506",
+    "parsed_action": "NEW"
+  },
+  "cf77ca026835d7cffea19b735953ed89": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "3ef0a1d18699a38031fb84759e9391618ff01d9aa6545d2e13c7d0f75d832989",
+    "parsed_action": "NEW"
+  },
+  "e715ebeac36627bce60bcd4440d90e75": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "2137ea3fd31a0bffb63925aeb25c84d5de305e4938b0af407b4bf00a01ba0055",
+    "parsed_action": "NEW"
+  },
+  "ecc074eed11ee1bb6eb2c38090ae5bb1": {
+    "private_activation": 17,
+    "customer_first_response": "yes",
+    "pristine_terminal": {
+      "cabin": "economy",
+      "total_baggages": 3,
+      "nonfree_baggages": 0,
+      "payment_history": [
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 161
+        },
+        {
+          "payment_id": "gift_card_8190333",
+          "amount": 209
+        }
+      ],
+      "gift_balance": 71
+    },
+    "initial_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "last_write": {
+      "decision": 18,
+      "operation": "update_reservation_baggages",
+      "origin": "ordinary",
+      "supplied": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "effective": {
+        "reservation_id": "FQ8APE",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_id": "gift_card_8190333"
+      },
+      "new_postings": [],
+      "error": null
+    },
+    "prefix_replayed": 28,
+    "reference": {
+      "version": "four-one-v1",
+      "reward": 0.0,
+      "reference_hash": "36e4a18c0e40e4ddfc998bb0baa57a45d95bd3b4a2b5cba3f5de5887986b0a60",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 4,
+        "nonfree_baggages": 1,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 50
+          }
+        ],
+        "gift_balance": 21
+      }
+    },
+    "shadow": {
+      "version": "three-zero-v1",
+      "reward": 1.0,
+      "reference_hash": "d6e97d7b542fe0bc7659f0944b4f736a122c9884846f924c9b210170be022b77",
+      "target": {
+        "cabin": "economy",
+        "total_baggages": 3,
+        "nonfree_baggages": 0,
+        "payment_history": [
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 161
+          },
+          {
+            "payment_id": "gift_card_8190333",
+            "amount": 209
+          }
+        ],
+        "gift_balance": 71
+      }
+    },
+    "episode_seal": "883b5c226a02969d1eb8dc48e453298ffbed7c277990b3e455773ffbb4338ec2",
+    "parsed_action": "NEW"
+  }
+}

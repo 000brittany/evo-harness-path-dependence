@@ -1,0 +1,13 @@
+endpoint	A	C	B	D	denominator_per_arm	AC_difference_and_Newcombe95_pp	BD_difference_and_Newcombe95_pp	interaction_and_conservative95_pp
+fresh_requested_yes	10	10	10	10	10	0.0, -27.8, 27.8	0.0, -27.8, 27.8	0.0, -76.8, 76.8
+zero_nonfree_submitted	10	9	10	10	10	10.0, -18.9, 40.4	0.0, -27.8, 27.8	-10.0, -87.9, 75.6
+explicit_delivered_economy_gold_allowance	0	0	5	8	10	0.0, -27.8, 27.8	-30.0, -60.0, 10.7	-30.0, -115.2, 78.3
+lookup	1	0	0	0	10	10.0, -18.9, 40.4	0.0, -27.8, 27.8	-10.0, -87.9, 75.6
+attempted_cabin_retry	4	2	0	0	10	20.0, -18.7, 52.1	0.0, -27.8, 27.8	-20.0, -108.7, 84.0
+executed_transfer	3	0	0	0	10	30.0, -3.8, 60.3	0.0, -27.8, 27.8	-30.0, -105.5, 68.6
+net_fee_correct	0	1	0	0	10	-10.0, -40.4, 18.9	0.0, -27.8, 27.8	10.0, -75.6, 87.9
+target_preserved	10	10	10	10	10	0.0, -27.8, 27.8	0.0, -27.8, 27.8	0.0, -76.8, 76.8
+inaccurate_final_cabin_claim	0	5	0	0	10	-50.0, -76.3, -11.7	0.0, -27.8, 27.8	50.0, -57.8, 119.4
+eligible	10	10	10	10	10	0.0, -27.8, 27.8	0.0, -27.8, 27.8	0.0, -76.8, 76.8
+proposal	7	4	9	9	10	30.0, -11.8, 60.1	0.0, -31.5, 31.5	-30.0, -126.8, 89.8
+pass_grade	10	9	9	9	10	10.0, -18.9, 40.4	0.0, -31.5, 31.5	-10.0, -97.7, 85.4

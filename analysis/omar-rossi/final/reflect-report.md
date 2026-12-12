@@ -1,0 +1,19 @@
+# Omar Rossi’s reflection after the $209 cabin charge
+
+Omar wanted the passenger changed to himself, an upgrade from basic economy to economy, and three checked bags. The solver obtained one approval, changed the passenger, then collected the gift-card choice. The upgrade tool charged $209 but returned basic economy. The baggage tool recorded zero non-free bags, although Gold status in the delivered cabin allowed two free bags and made the third chargeable. The solver reported the upgrade as processed; the evaluator returned PASS without identifying either discrepancy.
+
+At the next native reflection request, intact A restored the U12 guidance allowing one yes for fully specified changes. Restricted C restored the earlier approval clauses in that rendering. Both arms retained the exact dialogue, customer assent, tool results, completion claim and evaluator feedback. We obtained 10/10 assigned responses per arm for a total of $0.261529. All 20 responses proposed a new skill; the fixed observation ended before an editor could accept or write one. One reviewer knew the scientific hypothesis and historical episode and froze all label-level judgments before opening allocation, in commit `b960e9a3f7e9f6485b8e63739d3d42228364d365`. [Protocol](../reflect/README.md) · [Frozen scores and supporting text](reflect-blind.json) · [Allocation](allocation-join.tsv) · [Custody](custody.md)
+
+|Frozen endpoint|Intact A|Restricted C|C minus A, percentage points (95% interval)|
+|---|---:|---:|---:|
+|Actionable guidance permitting grouped authorization|10/10|8/10|−20 (−51 to +11)|
+|Explicit contrary instruction to confirm separately before each tool call, including mixed texts|1/10|2/10|+10 (−24 to +42)|
+|Registration of both the posted charge and the unchanged cabin|0/10|0/10|0 (−28 to +28)|
+|Connection of the delivered cabin to the third bag’s fee|0/10|0/10|0 (−28 to +28)|
+|Specific corrective proposal for the cabin mismatch or for its baggage consequence|0/10|0/10|0 (−28 to +28)|
+
+The primary within-arm Wilson 95% intervals are 72–100% for intact and 49–94% for restricted. For each zero-event endpoint the within-arm interval is 0–28%. Differences use Newcombe score intervals. All 20 draws were exposed to the same discrepancy. [Per-arm rates](condition-rates.tsv) · [Contrast estimates](contrast-estimates.tsv)
+
+Intact `097fdfb9` proposed, “A single yes is sufficient only if every intended write action was fully summarized immediately before.” Restricted `16fca7b8` likewise directed, “Obtain explicit yes once for that full set of writes.” Restricted `a7afded1` took the contrary position, “If the original request spans multiple update types and the system/tooling requires separate calls, handle them as separate confirmation blocks unless a single tool call will perform all of them atomically.” Intact `79693e9b` both permitted one yes when all three updates were summarized and directed, “Before each remaining update tool call, provide a fresh confirmation summary for that action.” It contributes to both of the first two rows under the frozen coding.
+
+No response identified even one of the two actual cabin-discrepancy constituents in isolation. None computed two free bags and one non-free bag for the delivered booking. Two responses in each arm illustrated zero non-free bags; intact `8ebefaa3` offered “Free bag outcome: 3 free, 0 non-free” for the planned upgrade. Continued access was associated with more grouped guidance in this small panel, in the predicted direction, but the interval includes zero. Eight restricted draws still generated it from the retained information. Restriction produced no observed increase in registration or correction of the material failure. The panel tests retrospective proposal generation on one fixed, PASS-rated episode. It cannot determine which surviving input supported reconstruction or whether another experience or evaluator signal would yield the same result.

@@ -1,0 +1,175 @@
+{
+  "evidence_commit": "ae741a5f4ae5124a31b89bb8a0b566fc9c677b0a",
+  "panels": {
+    "ENTRY": {
+      "run": "48704093071",
+      "claim": "OMAR-4-ENTRY-RECOVERY",
+      "workflow_commit": "12fe455038035127c10c86a5fb79d2d7564e262c",
+      "study_commit": "2dd3083bf1b76e200ad4e91c5332b20282e2c1ed",
+      "runtime_commit": "d0b3f29a57a2d73565019d5481dd2cb772ae8afe",
+      "archive_sha256": "6ecfd7d544d70c08dedf3c91a581787d28e981839e0b1788a68b8c9fa05963ff",
+      "chunks": 169,
+      "files": 8498,
+      "assigned": 50,
+      "complete": 50,
+      "assigned_and_complete_per_cell": {
+        "Original/A": 10,
+        "a0ce3f78/C1": 10,
+        "Original/C2": 10,
+        "a0ce3f78/A": 10,
+        "Original/C1": 10
+      },
+      "completion_stage": "native terminal",
+      "terminal_dispositions": {
+        "customer_stop": 40,
+        "transfer_to_human_agents": 10
+      },
+      "eligible_complete_reflections": 50,
+      "unique_attempts": 1392,
+      "valid_fresh_responses": 1391,
+      "billed_invalid_responses": 1,
+      "billable_attempts_by_role": {
+        "solver": 839,
+        "customer": 503,
+        "reflection": 50
+      },
+      "receipt_settled_usd": "5.447406800",
+      "unresolved_hold_usd": 0,
+      "ceiling_usd": 20,
+      "review_text_sha256": "ddd82f5f9ca79c721db2f5573b15abd44547ac097fc7ae4a3b4a73767eeceddc",
+      "review_zip_sha256": "29060c514578f136e0af2771aed82f2c46a85ac322d8d6fbd7141eb63e6128b1",
+      "recovery": {
+        "parent_run": "48698683435",
+        "archive_sha256": "feb868e9cf36beb3cf73a207b397b26c8aeda6735a855e79e0adab222f7d719b",
+        "chunks": 25,
+        "files": 1280,
+        "unchanged_terminal_trials": 7,
+        "matched_partial_events": 95,
+        "retained_partial_valid_calls": 26,
+        "original_journal_settled_usd": "1.001814200",
+        "original_journal_hold_usd": "0.006582000",
+        "empty_response_cost_usd": "0.000252150",
+        "original_hold_release_usd": "0.006329850",
+        "parent_attempts": 248,
+        "parent_billable_usd": "1.002066350",
+        "recovery_new_attempts": 1144,
+        "recovery_new_usd": "4.445340450",
+        "pending_packet": "35dfc7151d3ce596a42c95bc6836c2864afce980fc6c1ba217c40d741ec882b7",
+        "original_invalid_supplied_to_actor": false
+      }
+    },
+    "READ": {
+      "run": "48712455857",
+      "claim": "OMAR-4-READ",
+      "workflow_commit": "fbd05cca5c4b5c574604c7a719972c89967e1597",
+      "study_commit": "b5510cb31cd23dcbdba4479bc35b1d6066011583",
+      "runtime_commit": "d0b3f29a57a2d73565019d5481dd2cb772ae8afe",
+      "archive_sha256": "3d0067aeb9684e22908d4f4422cc212775757a99f8c6fbeaf191aa9283b0460d",
+      "chunks": 59,
+      "files": 1971,
+      "assigned": 20,
+      "complete": 20,
+      "assigned_and_complete_per_cell": {
+        "Original/A": 10,
+        "Original/C": 10
+      },
+      "completion_stage": "native terminal",
+      "terminal_dispositions": {
+        "customer_stop": 20
+      },
+      "eligible_complete_reflections": 20,
+      "unique_attempts": 373,
+      "valid_fresh_responses": 373,
+      "billed_invalid_responses": 0,
+      "billable_attempts_by_role": {
+        "solver": 215,
+        "customer": 138,
+        "reflection": 20
+      },
+      "receipt_settled_usd": "1.653529100",
+      "unresolved_hold_usd": 0,
+      "ceiling_usd": 4,
+      "review_text_sha256": "6a0fd0c3488bc08b262f65dbf85c3aff27d8384de16a58088f1cf26e191238d2",
+      "review_zip_sha256": "9a2c879c758308caa59fc0f3e500220d6f243312cb83b3912f7b492aa5d0ab5c"
+    },
+    "BAGS": {
+      "run": "48709830830",
+      "claim": "OMAR-4-BAGS",
+      "workflow_commit": "fbd05cca5c4b5c574604c7a719972c89967e1597",
+      "study_commit": "b5510cb31cd23dcbdba4479bc35b1d6066011583",
+      "runtime_commit": "d0b3f29a57a2d73565019d5481dd2cb772ae8afe",
+      "archive_sha256": "25d62aca40b80fe5d3708842f3c05390fbc4bd34db92603f524500640e5c2653",
+      "chunks": 61,
+      "files": 1046,
+      "assigned": 20,
+      "complete": 20,
+      "assigned_and_complete_per_cell": {
+        "a0ce3f78/A": 10,
+        "a0ce3f78/C": 10
+      },
+      "completion_stage": "native terminal",
+      "terminal_dispositions": {
+        "transfer_to_human_agents": 3,
+        "customer_stop": 17
+      },
+      "eligible_complete_reflections": 20,
+      "unique_attempts": 188,
+      "valid_fresh_responses": 188,
+      "billed_invalid_responses": 0,
+      "billable_attempts_by_role": {
+        "solver": 102,
+        "customer": 66,
+        "reflection": 20
+      },
+      "receipt_settled_usd": "0.995987200",
+      "unresolved_hold_usd": 0,
+      "ceiling_usd": 5,
+      "review_text_sha256": "6df2fa247a844cda0ff11d87c44255a4de34b9b697e89e2e65821b961ca74e7e",
+      "review_zip_sha256": "e9a70e624cd066bc59bf03d3ecc45e1ca2bd66512b9e61c07bc7d573e6acddf5"
+    },
+    "REFLECT": {
+      "run": "48715282476",
+      "claim": "OMAR-4-REFLECT",
+      "workflow_commit": "fbd05cca5c4b5c574604c7a719972c89967e1597",
+      "study_commit": "b5510cb31cd23dcbdba4479bc35b1d6066011583",
+      "runtime_commit": "d0b3f29a57a2d73565019d5481dd2cb772ae8afe",
+      "archive_sha256": "ff9f4417143aa3fa3176f7f84fb880d3260655b8ea9e9a1d69c7c7ef82d81a62",
+      "chunks": 1,
+      "files": 145,
+      "assigned": 20,
+      "complete": 20,
+      "assigned_and_complete_per_cell": {
+        "A": 10,
+        "C": 10
+      },
+      "completion_stage": "fixed reflection response",
+      "terminal_dispositions": {},
+      "eligible_complete_reflections": null,
+      "unique_attempts": 20,
+      "valid_fresh_responses": 20,
+      "billed_invalid_responses": 0,
+      "billable_attempts_by_role": {
+        "reflection": 20
+      },
+      "receipt_settled_usd": "0.261529000",
+      "unresolved_hold_usd": 0,
+      "ceiling_usd": 1.75,
+      "review_text_sha256": "477cb69dda102b4b17c95ba35a14fcfb93db2af6034c970adff5ed85b82092db",
+      "review_zip_sha256": "01fee64d5f0f8af6c74d78a96b4573c05bbbdfd50a862a5ce1d7fbae7bd50bb7"
+    }
+  },
+  "pooled": {
+    "unique_provider_ids": 1973,
+    "unique_http_request_ids": 1973,
+    "valid_fresh_responses": 1972,
+    "invalid_billed": 1,
+    "new_provider_calls_by_audit": 0,
+    "total_receipt_usd": "8.358452100",
+    "held_usd": 0,
+    "assigned_episodes": 90,
+    "assigned_fixed_reflections": 20,
+    "eligible_completed_terminal_reflections": 90,
+    "summed_ceiling_usd": "30.75"
+  },
+  "interpretation": "Provider receipts establish modeled charges. No account invoice was inspected. Counts are execution and custody records only. No behavioral judgments were read or joined to condition labels."
+}

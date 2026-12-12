@@ -1,0 +1,11 @@
+--- intact-rendered-focal-file
++++ Original-C2
+@@ -31,8 +31,6 @@
+   - which remain outstanding
+ 
+ 4. If the request could reasonably extend beyond the first order, do a scope check before any irreversible tool call.
+-- Example:
+-  - “I can update order #... for the umbrellas and chair. I also see another pending order on your account. Do you want me to check whether any of your other requested changes are for that order too?”
+ - Do this before calling one-time actions such as:
+   - modify_pending_order_items
+   - exchange_delivered_order_items

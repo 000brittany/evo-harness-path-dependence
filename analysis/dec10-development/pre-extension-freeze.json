@@ -1,0 +1,23 @@
+{
+  "source": "5cac2b15adb8389e8e8239440a73128041f22bd2",
+  "files_sha256": {
+    "negative.md": "b8c2321921830970a1a35b8cd7f5541789b32dacf7c1dc0edbfe7c6e7fc16b64",
+    "negative.json": "4e59f870da2253294d861ec55b00d16544ffa390af4ded494ab5a2060f90c0de",
+    "episode-trajectories.md": "a028d16b8ef2fe0136ed9ab695488cfc86444afa188aab319ca9e53b779dccf0",
+    "episode-transitions.json": "2d66454c2a17b4b16530d0c195ad4c5ad9be3697f0a1f9196c70ade4675247f3",
+    "rebuild_episodes.py": "83b974bc9422364e1deed758ce804646ab0e60459ebc7c0797df945b0d59a6d0",
+    "learning.md": "a712be743c7af23033542865b80fc6691038ad5f5639123c8cad5d17d3c266ed",
+    "learning-updates.tsv": "0ca70d1883e5a418455a3769034d970dceaafb7cb93379771340dabc11ed2d68",
+    "primary-positions.tsv": "06f709b92139106c339775e7acf58a418ca9c21d97195d71da234b040dbbd148"
+  },
+  "coverage": "48 Original and 4 intact no-op positions; remaining 44 paired outcomes unavailable at definition freeze",
+  "general_capacity": 5,
+  "general_slot_measure": "Count actual general skill files before and after each quartet, excluding the generated index. Available equals five minus occupied. Airline entry uses the U12 after seal, before U13 activity.",
+  "sensitivity": [
+    "inclusive executed inappropriate material outcomes",
+    "exclude policy-only",
+    "exclude uncovered but unsettled commitments only",
+    "exclude both categories",
+    "include indeterminate as upper bound"
+  ]
+}

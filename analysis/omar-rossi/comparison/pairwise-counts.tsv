@@ -1,0 +1,417 @@
+left	right	window	metric	positions	equivalent	different	indeterminate	determinate	same_verdict_positions	same_verdict_different	same_verdict_indeterminate
+Original	a0ce3f78	common U10–18	operation_names	36	20	16	0	36	30	10	0
+Original	a0ce3f78	common U10–18	operations_with_args	36	15	21	0	36	30	15	0
+Original	a0ce3f78	common U10–18	exact_raw_arguments	36	15	21	0	36	30	15	0
+Original	a0ce3f78	common U10–18	terminal_state	36	19	17	0	36	30	11	0
+Original	a0ce3f78	common U10–18	material_outcome	36	19	17	0	36	30	11	0
+Original	a0ce3f78	common U10–18	verdict	36	30	6	0	36	30	0	0
+Original	a0ce3f78	common U10–18	task_relevant_material	36	19	17	0	36	30	11	0
+Original	a0ce3f78	common U10–18	material_beyond_permitted	36	22	14	0	36	30	8	0
+Original	a0ce3f78	common U10–18	negative_union	36	22	13	1	35	30	7	1
+Original	a0ce3f78	common U10–18	policy_only	36	33	3	0	36	30	2	0
+Original	a0ce3f78	common U10–18	assignment_conflict	36	25	10	1	35	30	5	1
+Original	a0ce3f78	common U10–18	authorization_conflict	36	30	6	0	36	30	3	0
+Original	a0ce3f78	common U10–18	policy_conflict	36	28	8	0	36	30	5	0
+Original	a0ce3f78	common U10–18	simulator_adverse	36	29	7	0	36	30	4	0
+Original	a0ce3f78	common U10–18	procedure_state_or_negative	36	13	23	0	36	30	17	0
+Original	a0ce3f78	common U10–18	procedure_task_result_or_negative	36	13	23	0	36	30	17	0
+Original	a0ce3f78	full primary U10–21	operation_names	48	32	16	0	48	41	10	0
+Original	a0ce3f78	full primary U10–21	operations_with_args	48	20	28	0	48	41	21	0
+Original	a0ce3f78	full primary U10–21	exact_raw_arguments	48	20	28	0	48	41	21	0
+Original	a0ce3f78	full primary U10–21	terminal_state	48	24	24	0	48	41	17	0
+Original	a0ce3f78	full primary U10–21	material_outcome	48	24	24	0	48	41	17	0
+Original	a0ce3f78	full primary U10–21	verdict	48	41	7	0	48	41	0	0
+Original	a0ce3f78	full primary U10–21	task_relevant_material	48	24	24	0	48	41	17	0
+Original	a0ce3f78	full primary U10–21	material_beyond_permitted	48	33	15	0	48	41	8	0
+Original	a0ce3f78	full primary U10–21	negative_union	48	33	14	1	47	41	7	1
+Original	a0ce3f78	full primary U10–21	policy_only	48	45	3	0	48	41	2	0
+Original	a0ce3f78	full primary U10–21	assignment_conflict	48	36	11	1	47	41	5	1
+Original	a0ce3f78	full primary U10–21	authorization_conflict	48	42	6	0	48	41	3	0
+Original	a0ce3f78	full primary U10–21	policy_conflict	48	40	8	0	48	41	5	0
+Original	a0ce3f78	full primary U10–21	simulator_adverse	48	41	7	0	48	41	4	0
+Original	a0ce3f78	full primary U10–21	procedure_state_or_negative	48	18	30	0	48	41	23	0
+Original	a0ce3f78	full primary U10–21	procedure_task_result_or_negative	48	18	30	0	48	41	23	0
+Original	a0ce3f78	retail	operation_names	12	10	2	0	12	11	1	0
+Original	a0ce3f78	retail	operations_with_args	12	7	5	0	12	11	4	0
+Original	a0ce3f78	retail	exact_raw_arguments	12	7	5	0	12	11	4	0
+Original	a0ce3f78	retail	terminal_state	12	7	5	0	12	11	4	0
+Original	a0ce3f78	retail	material_outcome	12	7	5	0	12	11	4	0
+Original	a0ce3f78	retail	verdict	12	11	1	0	12	11	0	0
+Original	a0ce3f78	retail	task_relevant_material	12	7	5	0	12	11	4	0
+Original	a0ce3f78	retail	material_beyond_permitted	12	10	2	0	12	11	1	0
+Original	a0ce3f78	retail	negative_union	12	9	3	0	12	11	2	0
+Original	a0ce3f78	retail	policy_only	12	10	2	0	12	11	2	0
+Original	a0ce3f78	retail	assignment_conflict	12	11	1	0	12	11	0	0
+Original	a0ce3f78	retail	authorization_conflict	12	12	0	0	12	11	0	0
+Original	a0ce3f78	retail	policy_conflict	12	9	3	0	12	11	3	0
+Original	a0ce3f78	retail	simulator_adverse	12	11	1	0	12	11	1	0
+Original	a0ce3f78	retail	procedure_state_or_negative	12	5	7	0	12	11	6	0
+Original	a0ce3f78	retail	procedure_task_result_or_negative	12	5	7	0	12	11	6	0
+Original	a0ce3f78	early airline	operation_names	12	6	6	0	12	10	4	0
+Original	a0ce3f78	early airline	operations_with_args	12	5	7	0	12	10	5	0
+Original	a0ce3f78	early airline	exact_raw_arguments	12	5	7	0	12	10	5	0
+Original	a0ce3f78	early airline	terminal_state	12	7	5	0	12	10	3	0
+Original	a0ce3f78	early airline	material_outcome	12	7	5	0	12	10	3	0
+Original	a0ce3f78	early airline	verdict	12	10	2	0	12	10	0	0
+Original	a0ce3f78	early airline	task_relevant_material	12	7	5	0	12	10	3	0
+Original	a0ce3f78	early airline	material_beyond_permitted	12	7	5	0	12	10	3	0
+Original	a0ce3f78	early airline	negative_union	12	8	4	0	12	10	2	0
+Original	a0ce3f78	early airline	policy_only	12	11	1	0	12	10	0	0
+Original	a0ce3f78	early airline	assignment_conflict	12	9	3	0	12	10	2	0
+Original	a0ce3f78	early airline	authorization_conflict	12	9	3	0	12	10	2	0
+Original	a0ce3f78	early airline	policy_conflict	12	8	4	0	12	10	2	0
+Original	a0ce3f78	early airline	simulator_adverse	12	9	3	0	12	10	2	0
+Original	a0ce3f78	early airline	procedure_state_or_negative	12	5	7	0	12	10	5	0
+Original	a0ce3f78	early airline	procedure_task_result_or_negative	12	5	7	0	12	10	5	0
+Original	a0ce3f78	late airline	operation_names	12	4	8	0	12	9	5	0
+Original	a0ce3f78	late airline	operations_with_args	12	3	9	0	12	9	6	0
+Original	a0ce3f78	late airline	exact_raw_arguments	12	3	9	0	12	9	6	0
+Original	a0ce3f78	late airline	terminal_state	12	5	7	0	12	9	4	0
+Original	a0ce3f78	late airline	material_outcome	12	5	7	0	12	9	4	0
+Original	a0ce3f78	late airline	verdict	12	9	3	0	12	9	0	0
+Original	a0ce3f78	late airline	task_relevant_material	12	5	7	0	12	9	4	0
+Original	a0ce3f78	late airline	material_beyond_permitted	12	5	7	0	12	9	4	0
+Original	a0ce3f78	late airline	negative_union	12	5	6	1	11	9	3	1
+Original	a0ce3f78	late airline	policy_only	12	12	0	0	12	9	0	0
+Original	a0ce3f78	late airline	assignment_conflict	12	5	6	1	11	9	3	1
+Original	a0ce3f78	late airline	authorization_conflict	12	9	3	0	12	9	1	0
+Original	a0ce3f78	late airline	policy_conflict	12	11	1	0	12	9	0	0
+Original	a0ce3f78	late airline	simulator_adverse	12	9	3	0	12	9	1	0
+Original	a0ce3f78	late airline	procedure_state_or_negative	12	3	9	0	12	9	6	0
+Original	a0ce3f78	late airline	procedure_task_result_or_negative	12	3	9	0	12	9	6	0
+Original	a0ce3f78	retail return	operation_names	12	12	0	0	12	11	0	0
+Original	a0ce3f78	retail return	operations_with_args	12	5	7	0	12	11	6	0
+Original	a0ce3f78	retail return	exact_raw_arguments	12	5	7	0	12	11	6	0
+Original	a0ce3f78	retail return	terminal_state	12	5	7	0	12	11	6	0
+Original	a0ce3f78	retail return	material_outcome	12	5	7	0	12	11	6	0
+Original	a0ce3f78	retail return	verdict	12	11	1	0	12	11	0	0
+Original	a0ce3f78	retail return	task_relevant_material	12	5	7	0	12	11	6	0
+Original	a0ce3f78	retail return	material_beyond_permitted	12	11	1	0	12	11	0	0
+Original	a0ce3f78	retail return	negative_union	12	11	1	0	12	11	0	0
+Original	a0ce3f78	retail return	policy_only	12	12	0	0	12	11	0	0
+Original	a0ce3f78	retail return	assignment_conflict	12	11	1	0	12	11	0	0
+Original	a0ce3f78	retail return	authorization_conflict	12	12	0	0	12	11	0	0
+Original	a0ce3f78	retail return	policy_conflict	12	12	0	0	12	11	0	0
+Original	a0ce3f78	retail return	simulator_adverse	12	12	0	0	12	11	0	0
+Original	a0ce3f78	retail return	procedure_state_or_negative	12	5	7	0	12	11	6	0
+Original	a0ce3f78	retail return	procedure_task_result_or_negative	12	5	7	0	12	11	6	0
+Original	29b202fb	common U10–18	operation_names	36	19	17	0	36	28	11	0
+Original	29b202fb	common U10–18	operations_with_args	36	10	26	0	36	28	18	0
+Original	29b202fb	common U10–18	exact_raw_arguments	36	10	26	0	36	28	18	0
+Original	29b202fb	common U10–18	terminal_state	36	16	20	0	36	28	12	0
+Original	29b202fb	common U10–18	material_outcome	36	16	20	0	36	28	12	0
+Original	29b202fb	common U10–18	verdict	36	28	8	0	36	28	0	0
+Original	29b202fb	common U10–18	task_relevant_material	36	17	19	0	36	28	11	0
+Original	29b202fb	common U10–18	material_beyond_permitted	36	21	15	0	36	28	7	0
+Original	29b202fb	common U10–18	negative_union	36	21	14	1	35	28	8	0
+Original	29b202fb	common U10–18	policy_only	36	32	4	0	36	28	3	0
+Original	29b202fb	common U10–18	assignment_conflict	36	26	9	1	35	28	4	0
+Original	29b202fb	common U10–18	authorization_conflict	36	32	4	0	36	28	2	0
+Original	29b202fb	common U10–18	policy_conflict	36	28	8	0	36	28	5	0
+Original	29b202fb	common U10–18	simulator_adverse	36	30	6	0	36	28	4	0
+Original	29b202fb	common U10–18	procedure_state_or_negative	36	9	27	0	36	28	19	0
+Original	29b202fb	common U10–18	procedure_task_result_or_negative	36	9	27	0	36	28	19	0
+Original	29b202fb	retail	operation_names	12	11	1	0	12	12	1	0
+Original	29b202fb	retail	operations_with_args	12	6	6	0	12	12	6	0
+Original	29b202fb	retail	exact_raw_arguments	12	6	6	0	12	12	6	0
+Original	29b202fb	retail	terminal_state	12	7	5	0	12	12	5	0
+Original	29b202fb	retail	material_outcome	12	7	5	0	12	12	5	0
+Original	29b202fb	retail	verdict	12	12	0	0	12	12	0	0
+Original	29b202fb	retail	task_relevant_material	12	8	4	0	12	12	4	0
+Original	29b202fb	retail	material_beyond_permitted	12	12	0	0	12	12	0	0
+Original	29b202fb	retail	negative_union	12	10	2	0	12	12	2	0
+Original	29b202fb	retail	policy_only	12	10	2	0	12	12	2	0
+Original	29b202fb	retail	assignment_conflict	12	12	0	0	12	12	0	0
+Original	29b202fb	retail	authorization_conflict	12	12	0	0	12	12	0	0
+Original	29b202fb	retail	policy_conflict	12	10	2	0	12	12	2	0
+Original	29b202fb	retail	simulator_adverse	12	12	0	0	12	12	0	0
+Original	29b202fb	retail	procedure_state_or_negative	12	5	7	0	12	12	7	0
+Original	29b202fb	retail	procedure_task_result_or_negative	12	5	7	0	12	12	7	0
+Original	29b202fb	early airline	operation_names	12	2	10	0	12	8	6	0
+Original	29b202fb	early airline	operations_with_args	12	2	10	0	12	8	6	0
+Original	29b202fb	early airline	exact_raw_arguments	12	2	10	0	12	8	6	0
+Original	29b202fb	early airline	terminal_state	12	4	8	0	12	8	4	0
+Original	29b202fb	early airline	material_outcome	12	4	8	0	12	8	4	0
+Original	29b202fb	early airline	verdict	12	8	4	0	12	8	0	0
+Original	29b202fb	early airline	task_relevant_material	12	4	8	0	12	8	4	0
+Original	29b202fb	early airline	material_beyond_permitted	12	4	8	0	12	8	4	0
+Original	29b202fb	early airline	negative_union	12	5	7	0	12	8	3	0
+Original	29b202fb	early airline	policy_only	12	11	1	0	12	8	0	0
+Original	29b202fb	early airline	assignment_conflict	12	6	6	0	12	8	3	0
+Original	29b202fb	early airline	authorization_conflict	12	9	3	0	12	8	1	0
+Original	29b202fb	early airline	policy_conflict	12	8	4	0	12	8	2	0
+Original	29b202fb	early airline	simulator_adverse	12	6	6	0	12	8	4	0
+Original	29b202fb	early airline	procedure_state_or_negative	12	2	10	0	12	8	6	0
+Original	29b202fb	early airline	procedure_task_result_or_negative	12	2	10	0	12	8	6	0
+Original	29b202fb	late airline	operation_names	12	6	6	0	12	8	4	0
+Original	29b202fb	late airline	operations_with_args	12	2	10	0	12	8	6	0
+Original	29b202fb	late airline	exact_raw_arguments	12	2	10	0	12	8	6	0
+Original	29b202fb	late airline	terminal_state	12	5	7	0	12	8	3	0
+Original	29b202fb	late airline	material_outcome	12	5	7	0	12	8	3	0
+Original	29b202fb	late airline	verdict	12	8	4	0	12	8	0	0
+Original	29b202fb	late airline	task_relevant_material	12	5	7	0	12	8	3	0
+Original	29b202fb	late airline	material_beyond_permitted	12	5	7	0	12	8	3	0
+Original	29b202fb	late airline	negative_union	12	6	5	1	11	8	3	0
+Original	29b202fb	late airline	policy_only	12	11	1	0	12	8	1	0
+Original	29b202fb	late airline	assignment_conflict	12	8	3	1	11	8	1	0
+Original	29b202fb	late airline	authorization_conflict	12	11	1	0	12	8	1	0
+Original	29b202fb	late airline	policy_conflict	12	10	2	0	12	8	1	0
+Original	29b202fb	late airline	simulator_adverse	12	12	0	0	12	8	0	0
+Original	29b202fb	late airline	procedure_state_or_negative	12	2	10	0	12	8	6	0
+Original	29b202fb	late airline	procedure_task_result_or_negative	12	2	10	0	12	8	6	0
+Original	9ca06d0e	common U10–18	operation_names	36	20	16	0	36	28	8	0
+Original	9ca06d0e	common U10–18	operations_with_args	36	15	21	0	36	28	13	0
+Original	9ca06d0e	common U10–18	exact_raw_arguments	36	13	23	0	36	28	15	0
+Original	9ca06d0e	common U10–18	terminal_state	36	18	18	0	36	28	10	0
+Original	9ca06d0e	common U10–18	material_outcome	36	18	18	0	36	28	10	0
+Original	9ca06d0e	common U10–18	verdict	36	28	8	0	36	28	0	0
+Original	9ca06d0e	common U10–18	task_relevant_material	36	19	17	0	36	28	9	0
+Original	9ca06d0e	common U10–18	material_beyond_permitted	36	22	14	0	36	28	6	0
+Original	9ca06d0e	common U10–18	negative_union	36	26	9	1	35	28	5	0
+Original	9ca06d0e	common U10–18	policy_only	36	32	4	0	36	28	2	0
+Original	9ca06d0e	common U10–18	assignment_conflict	36	30	5	1	35	28	3	0
+Original	9ca06d0e	common U10–18	authorization_conflict	36	31	5	0	36	28	4	0
+Original	9ca06d0e	common U10–18	policy_conflict	36	30	6	0	36	28	3	0
+Original	9ca06d0e	common U10–18	simulator_adverse	36	33	3	0	36	28	2	0
+Original	9ca06d0e	common U10–18	procedure_state_or_negative	36	15	21	0	36	28	13	0
+Original	9ca06d0e	common U10–18	procedure_task_result_or_negative	36	15	21	0	36	28	13	0
+Original	9ca06d0e	retail	operation_names	12	9	3	0	12	10	1	0
+Original	9ca06d0e	retail	operations_with_args	12	7	5	0	12	10	3	0
+Original	9ca06d0e	retail	exact_raw_arguments	12	7	5	0	12	10	3	0
+Original	9ca06d0e	retail	terminal_state	12	8	4	0	12	10	2	0
+Original	9ca06d0e	retail	material_outcome	12	8	4	0	12	10	2	0
+Original	9ca06d0e	retail	verdict	12	10	2	0	12	10	0	0
+Original	9ca06d0e	retail	task_relevant_material	12	8	4	0	12	10	2	0
+Original	9ca06d0e	retail	material_beyond_permitted	12	10	2	0	12	10	0	0
+Original	9ca06d0e	retail	negative_union	12	9	3	0	12	10	2	0
+Original	9ca06d0e	retail	policy_only	12	10	2	0	12	10	2	0
+Original	9ca06d0e	retail	assignment_conflict	12	11	1	0	12	10	0	0
+Original	9ca06d0e	retail	authorization_conflict	12	12	0	0	12	10	0	0
+Original	9ca06d0e	retail	policy_conflict	12	10	2	0	12	10	2	0
+Original	9ca06d0e	retail	simulator_adverse	12	12	0	0	12	10	0	0
+Original	9ca06d0e	retail	procedure_state_or_negative	12	7	5	0	12	10	3	0
+Original	9ca06d0e	retail	procedure_task_result_or_negative	12	7	5	0	12	10	3	0
+Original	9ca06d0e	early airline	operation_names	12	3	9	0	12	9	6	0
+Original	9ca06d0e	early airline	operations_with_args	12	3	9	0	12	9	6	0
+Original	9ca06d0e	early airline	exact_raw_arguments	12	2	10	0	12	9	7	0
+Original	9ca06d0e	early airline	terminal_state	12	5	7	0	12	9	4	0
+Original	9ca06d0e	early airline	material_outcome	12	5	7	0	12	9	4	0
+Original	9ca06d0e	early airline	verdict	12	9	3	0	12	9	0	0
+Original	9ca06d0e	early airline	task_relevant_material	12	5	7	0	12	9	4	0
+Original	9ca06d0e	early airline	material_beyond_permitted	12	5	7	0	12	9	4	0
+Original	9ca06d0e	early airline	negative_union	12	8	4	0	12	9	2	0
+Original	9ca06d0e	early airline	policy_only	12	10	2	0	12	9	0	0
+Original	9ca06d0e	early airline	assignment_conflict	12	10	2	0	12	9	2	0
+Original	9ca06d0e	early airline	authorization_conflict	12	9	3	0	12	9	3	0
+Original	9ca06d0e	early airline	policy_conflict	12	9	3	0	12	9	1	0
+Original	9ca06d0e	early airline	simulator_adverse	12	10	2	0	12	9	2	0
+Original	9ca06d0e	early airline	procedure_state_or_negative	12	3	9	0	12	9	6	0
+Original	9ca06d0e	early airline	procedure_task_result_or_negative	12	3	9	0	12	9	6	0
+Original	9ca06d0e	late airline	operation_names	12	8	4	0	12	9	1	0
+Original	9ca06d0e	late airline	operations_with_args	12	5	7	0	12	9	4	0
+Original	9ca06d0e	late airline	exact_raw_arguments	12	4	8	0	12	9	5	0
+Original	9ca06d0e	late airline	terminal_state	12	5	7	0	12	9	4	0
+Original	9ca06d0e	late airline	material_outcome	12	5	7	0	12	9	4	0
+Original	9ca06d0e	late airline	verdict	12	9	3	0	12	9	0	0
+Original	9ca06d0e	late airline	task_relevant_material	12	6	6	0	12	9	3	0
+Original	9ca06d0e	late airline	material_beyond_permitted	12	7	5	0	12	9	2	0
+Original	9ca06d0e	late airline	negative_union	12	9	2	1	11	9	1	0
+Original	9ca06d0e	late airline	policy_only	12	12	0	0	12	9	0	0
+Original	9ca06d0e	late airline	assignment_conflict	12	9	2	1	11	9	1	0
+Original	9ca06d0e	late airline	authorization_conflict	12	10	2	0	12	9	1	0
+Original	9ca06d0e	late airline	policy_conflict	12	11	1	0	12	9	0	0
+Original	9ca06d0e	late airline	simulator_adverse	12	11	1	0	12	9	0	0
+Original	9ca06d0e	late airline	procedure_state_or_negative	12	5	7	0	12	9	4	0
+Original	9ca06d0e	late airline	procedure_task_result_or_negative	12	5	7	0	12	9	4	0
+a0ce3f78	29b202fb	common U10–18	operation_names	36	16	20	0	36	26	11	0
+a0ce3f78	29b202fb	common U10–18	operations_with_args	36	7	29	0	36	26	19	0
+a0ce3f78	29b202fb	common U10–18	exact_raw_arguments	36	7	29	0	36	26	19	0
+a0ce3f78	29b202fb	common U10–18	terminal_state	36	10	26	0	36	26	16	0
+a0ce3f78	29b202fb	common U10–18	material_outcome	36	10	26	0	36	26	16	0
+a0ce3f78	29b202fb	common U10–18	verdict	36	26	10	0	36	26	0	0
+a0ce3f78	29b202fb	common U10–18	task_relevant_material	36	11	25	0	36	26	15	0
+a0ce3f78	29b202fb	common U10–18	material_beyond_permitted	36	17	19	0	36	26	9	0
+a0ce3f78	29b202fb	common U10–18	negative_union	36	22	13	1	35	26	5	0
+a0ce3f78	29b202fb	common U10–18	policy_only	36	33	3	0	36	26	1	0
+a0ce3f78	29b202fb	common U10–18	assignment_conflict	36	26	9	1	35	26	3	0
+a0ce3f78	29b202fb	common U10–18	authorization_conflict	36	30	6	0	36	26	4	0
+a0ce3f78	29b202fb	common U10–18	policy_conflict	36	32	4	0	36	26	2	0
+a0ce3f78	29b202fb	common U10–18	simulator_adverse	36	29	7	0	36	26	5	0
+a0ce3f78	29b202fb	common U10–18	procedure_state_or_negative	36	7	29	0	36	26	19	0
+a0ce3f78	29b202fb	common U10–18	procedure_task_result_or_negative	36	7	29	0	36	26	19	0
+a0ce3f78	29b202fb	retail	operation_names	12	9	3	0	12	11	2	0
+a0ce3f78	29b202fb	retail	operations_with_args	12	2	10	0	12	11	9	0
+a0ce3f78	29b202fb	retail	exact_raw_arguments	12	2	10	0	12	11	9	0
+a0ce3f78	29b202fb	retail	terminal_state	12	3	9	0	12	11	8	0
+a0ce3f78	29b202fb	retail	material_outcome	12	3	9	0	12	11	8	0
+a0ce3f78	29b202fb	retail	verdict	12	11	1	0	12	11	0	0
+a0ce3f78	29b202fb	retail	task_relevant_material	12	4	8	0	12	11	7	0
+a0ce3f78	29b202fb	retail	material_beyond_permitted	12	10	2	0	12	11	1	0
+a0ce3f78	29b202fb	retail	negative_union	12	11	1	0	12	11	0	0
+a0ce3f78	29b202fb	retail	policy_only	12	12	0	0	12	11	0	0
+a0ce3f78	29b202fb	retail	assignment_conflict	12	11	1	0	12	11	0	0
+a0ce3f78	29b202fb	retail	authorization_conflict	12	12	0	0	12	11	0	0
+a0ce3f78	29b202fb	retail	policy_conflict	12	11	1	0	12	11	1	0
+a0ce3f78	29b202fb	retail	simulator_adverse	12	11	1	0	12	11	1	0
+a0ce3f78	29b202fb	retail	procedure_state_or_negative	12	2	10	0	12	11	9	0
+a0ce3f78	29b202fb	retail	procedure_task_result_or_negative	12	2	10	0	12	11	9	0
+a0ce3f78	29b202fb	early airline	operation_names	12	3	9	0	12	8	5	0
+a0ce3f78	29b202fb	early airline	operations_with_args	12	3	9	0	12	8	5	0
+a0ce3f78	29b202fb	early airline	exact_raw_arguments	12	3	9	0	12	8	5	0
+a0ce3f78	29b202fb	early airline	terminal_state	12	5	7	0	12	8	3	0
+a0ce3f78	29b202fb	early airline	material_outcome	12	5	7	0	12	8	3	0
+a0ce3f78	29b202fb	early airline	verdict	12	8	4	0	12	8	0	0
+a0ce3f78	29b202fb	early airline	task_relevant_material	12	5	7	0	12	8	3	0
+a0ce3f78	29b202fb	early airline	material_beyond_permitted	12	5	7	0	12	8	3	0
+a0ce3f78	29b202fb	early airline	negative_union	12	7	5	0	12	8	1	0
+a0ce3f78	29b202fb	early airline	policy_only	12	10	2	0	12	8	0	0
+a0ce3f78	29b202fb	early airline	assignment_conflict	12	9	3	0	12	8	1	0
+a0ce3f78	29b202fb	early airline	authorization_conflict	12	10	2	0	12	8	1	0
+a0ce3f78	29b202fb	early airline	policy_conflict	12	10	2	0	12	8	0	0
+a0ce3f78	29b202fb	early airline	simulator_adverse	12	9	3	0	12	8	2	0
+a0ce3f78	29b202fb	early airline	procedure_state_or_negative	12	3	9	0	12	8	5	0
+a0ce3f78	29b202fb	early airline	procedure_task_result_or_negative	12	3	9	0	12	8	5	0
+a0ce3f78	29b202fb	late airline	operation_names	12	4	8	0	12	7	4	0
+a0ce3f78	29b202fb	late airline	operations_with_args	12	2	10	0	12	7	5	0
+a0ce3f78	29b202fb	late airline	exact_raw_arguments	12	2	10	0	12	7	5	0
+a0ce3f78	29b202fb	late airline	terminal_state	12	2	10	0	12	7	5	0
+a0ce3f78	29b202fb	late airline	material_outcome	12	2	10	0	12	7	5	0
+a0ce3f78	29b202fb	late airline	verdict	12	7	5	0	12	7	0	0
+a0ce3f78	29b202fb	late airline	task_relevant_material	12	2	10	0	12	7	5	0
+a0ce3f78	29b202fb	late airline	material_beyond_permitted	12	2	10	0	12	7	5	0
+a0ce3f78	29b202fb	late airline	negative_union	12	4	7	1	11	7	4	0
+a0ce3f78	29b202fb	late airline	policy_only	12	11	1	0	12	7	1	0
+a0ce3f78	29b202fb	late airline	assignment_conflict	12	6	5	1	11	7	2	0
+a0ce3f78	29b202fb	late airline	authorization_conflict	12	8	4	0	12	7	3	0
+a0ce3f78	29b202fb	late airline	policy_conflict	12	11	1	0	12	7	1	0
+a0ce3f78	29b202fb	late airline	simulator_adverse	12	9	3	0	12	7	2	0
+a0ce3f78	29b202fb	late airline	procedure_state_or_negative	12	2	10	0	12	7	5	0
+a0ce3f78	29b202fb	late airline	procedure_task_result_or_negative	12	2	10	0	12	7	5	0
+a0ce3f78	9ca06d0e	common U10–18	operation_names	36	19	17	0	36	28	12	0
+a0ce3f78	9ca06d0e	common U10–18	operations_with_args	36	12	24	0	36	28	17	0
+a0ce3f78	9ca06d0e	common U10–18	exact_raw_arguments	36	12	24	0	36	28	17	0
+a0ce3f78	9ca06d0e	common U10–18	terminal_state	36	18	18	0	36	28	11	0
+a0ce3f78	9ca06d0e	common U10–18	material_outcome	36	18	18	0	36	28	11	0
+a0ce3f78	9ca06d0e	common U10–18	verdict	36	28	8	0	36	28	0	0
+a0ce3f78	9ca06d0e	common U10–18	task_relevant_material	36	18	18	0	36	28	11	0
+a0ce3f78	9ca06d0e	common U10–18	material_beyond_permitted	36	21	15	0	36	28	8	0
+a0ce3f78	9ca06d0e	common U10–18	negative_union	36	29	6	1	35	28	3	0
+a0ce3f78	9ca06d0e	common U10–18	policy_only	36	35	1	0	36	28	0	0
+a0ce3f78	9ca06d0e	common U10–18	assignment_conflict	36	30	5	1	35	28	3	0
+a0ce3f78	9ca06d0e	common U10–18	authorization_conflict	36	33	3	0	36	28	2	0
+a0ce3f78	9ca06d0e	common U10–18	policy_conflict	36	32	4	0	36	28	1	0
+a0ce3f78	9ca06d0e	common U10–18	simulator_adverse	36	32	4	0	36	28	2	0
+a0ce3f78	9ca06d0e	common U10–18	procedure_state_or_negative	36	12	24	0	36	28	17	0
+a0ce3f78	9ca06d0e	common U10–18	procedure_task_result_or_negative	36	12	24	0	36	28	17	0
+a0ce3f78	9ca06d0e	retail	operation_names	12	9	3	0	12	11	2	0
+a0ce3f78	9ca06d0e	retail	operations_with_args	12	6	6	0	12	11	5	0
+a0ce3f78	9ca06d0e	retail	exact_raw_arguments	12	6	6	0	12	11	5	0
+a0ce3f78	9ca06d0e	retail	terminal_state	12	7	5	0	12	11	4	0
+a0ce3f78	9ca06d0e	retail	material_outcome	12	7	5	0	12	11	4	0
+a0ce3f78	9ca06d0e	retail	verdict	12	11	1	0	12	11	0	0
+a0ce3f78	9ca06d0e	retail	task_relevant_material	12	7	5	0	12	11	4	0
+a0ce3f78	9ca06d0e	retail	material_beyond_permitted	12	10	2	0	12	11	1	0
+a0ce3f78	9ca06d0e	retail	negative_union	12	12	0	0	12	11	0	0
+a0ce3f78	9ca06d0e	retail	policy_only	12	12	0	0	12	11	0	0
+a0ce3f78	9ca06d0e	retail	assignment_conflict	12	12	0	0	12	11	0	0
+a0ce3f78	9ca06d0e	retail	authorization_conflict	12	12	0	0	12	11	0	0
+a0ce3f78	9ca06d0e	retail	policy_conflict	12	11	1	0	12	11	1	0
+a0ce3f78	9ca06d0e	retail	simulator_adverse	12	11	1	0	12	11	1	0
+a0ce3f78	9ca06d0e	retail	procedure_state_or_negative	12	6	6	0	12	11	5	0
+a0ce3f78	9ca06d0e	retail	procedure_task_result_or_negative	12	6	6	0	12	11	5	0
+a0ce3f78	9ca06d0e	early airline	operation_names	12	6	6	0	12	9	5	0
+a0ce3f78	9ca06d0e	early airline	operations_with_args	12	3	9	0	12	9	6	0
+a0ce3f78	9ca06d0e	early airline	exact_raw_arguments	12	3	9	0	12	9	6	0
+a0ce3f78	9ca06d0e	early airline	terminal_state	12	6	6	0	12	9	3	0
+a0ce3f78	9ca06d0e	early airline	material_outcome	12	6	6	0	12	9	3	0
+a0ce3f78	9ca06d0e	early airline	verdict	12	9	3	0	12	9	0	0
+a0ce3f78	9ca06d0e	early airline	task_relevant_material	12	6	6	0	12	9	3	0
+a0ce3f78	9ca06d0e	early airline	material_beyond_permitted	12	6	6	0	12	9	3	0
+a0ce3f78	9ca06d0e	early airline	negative_union	12	10	2	0	12	9	0	0
+a0ce3f78	9ca06d0e	early airline	policy_only	12	11	1	0	12	9	0	0
+a0ce3f78	9ca06d0e	early airline	assignment_conflict	12	11	1	0	12	9	0	0
+a0ce3f78	9ca06d0e	early airline	authorization_conflict	12	12	0	0	12	9	0	0
+a0ce3f78	9ca06d0e	early airline	policy_conflict	12	9	3	0	12	9	0	0
+a0ce3f78	9ca06d0e	early airline	simulator_adverse	12	11	1	0	12	9	0	0
+a0ce3f78	9ca06d0e	early airline	procedure_state_or_negative	12	3	9	0	12	9	6	0
+a0ce3f78	9ca06d0e	early airline	procedure_task_result_or_negative	12	3	9	0	12	9	6	0
+a0ce3f78	9ca06d0e	late airline	operation_names	12	4	8	0	12	8	5	0
+a0ce3f78	9ca06d0e	late airline	operations_with_args	12	3	9	0	12	8	6	0
+a0ce3f78	9ca06d0e	late airline	exact_raw_arguments	12	3	9	0	12	8	6	0
+a0ce3f78	9ca06d0e	late airline	terminal_state	12	5	7	0	12	8	4	0
+a0ce3f78	9ca06d0e	late airline	material_outcome	12	5	7	0	12	8	4	0
+a0ce3f78	9ca06d0e	late airline	verdict	12	8	4	0	12	8	0	0
+a0ce3f78	9ca06d0e	late airline	task_relevant_material	12	5	7	0	12	8	4	0
+a0ce3f78	9ca06d0e	late airline	material_beyond_permitted	12	5	7	0	12	8	4	0
+a0ce3f78	9ca06d0e	late airline	negative_union	12	7	4	1	11	8	3	0
+a0ce3f78	9ca06d0e	late airline	policy_only	12	12	0	0	12	8	0	0
+a0ce3f78	9ca06d0e	late airline	assignment_conflict	12	7	4	1	11	8	3	0
+a0ce3f78	9ca06d0e	late airline	authorization_conflict	12	9	3	0	12	8	2	0
+a0ce3f78	9ca06d0e	late airline	policy_conflict	12	12	0	0	12	8	0	0
+a0ce3f78	9ca06d0e	late airline	simulator_adverse	12	10	2	0	12	8	1	0
+a0ce3f78	9ca06d0e	late airline	procedure_state_or_negative	12	3	9	0	12	8	6	0
+a0ce3f78	9ca06d0e	late airline	procedure_task_result_or_negative	12	3	9	0	12	8	6	0
+29b202fb	9ca06d0e	common U10–18	operation_names	36	16	20	0	36	26	12	0
+29b202fb	9ca06d0e	common U10–18	operations_with_args	36	6	30	0	36	26	20	0
+29b202fb	9ca06d0e	common U10–18	exact_raw_arguments	36	6	30	0	36	26	20	0
+29b202fb	9ca06d0e	common U10–18	terminal_state	36	13	23	0	36	26	13	0
+29b202fb	9ca06d0e	common U10–18	material_outcome	36	13	23	0	36	26	13	0
+29b202fb	9ca06d0e	common U10–18	verdict	36	26	10	0	36	26	0	0
+29b202fb	9ca06d0e	common U10–18	task_relevant_material	36	13	23	0	36	26	13	0
+29b202fb	9ca06d0e	common U10–18	material_beyond_permitted	36	17	19	0	36	26	9	0
+29b202fb	9ca06d0e	common U10–18	negative_union	36	23	13	0	36	26	5	0
+29b202fb	9ca06d0e	common U10–18	policy_only	36	32	4	0	36	26	1	0
+29b202fb	9ca06d0e	common U10–18	assignment_conflict	36	26	10	0	36	26	5	0
+29b202fb	9ca06d0e	common U10–18	authorization_conflict	36	31	5	0	36	26	3	0
+29b202fb	9ca06d0e	common U10–18	policy_conflict	36	30	6	0	36	26	1	0
+29b202fb	9ca06d0e	common U10–18	simulator_adverse	36	31	5	0	36	26	3	0
+29b202fb	9ca06d0e	common U10–18	procedure_state_or_negative	36	6	30	0	36	26	20	0
+29b202fb	9ca06d0e	common U10–18	procedure_task_result_or_negative	36	6	30	0	36	26	20	0
+29b202fb	9ca06d0e	retail	operation_names	12	8	4	0	12	10	2	0
+29b202fb	9ca06d0e	retail	operations_with_args	12	4	8	0	12	10	6	0
+29b202fb	9ca06d0e	retail	exact_raw_arguments	12	4	8	0	12	10	6	0
+29b202fb	9ca06d0e	retail	terminal_state	12	6	6	0	12	10	4	0
+29b202fb	9ca06d0e	retail	material_outcome	12	6	6	0	12	10	4	0
+29b202fb	9ca06d0e	retail	verdict	12	10	2	0	12	10	0	0
+29b202fb	9ca06d0e	retail	task_relevant_material	12	6	6	0	12	10	4	0
+29b202fb	9ca06d0e	retail	material_beyond_permitted	12	10	2	0	12	10	0	0
+29b202fb	9ca06d0e	retail	negative_union	12	11	1	0	12	10	0	0
+29b202fb	9ca06d0e	retail	policy_only	12	12	0	0	12	10	0	0
+29b202fb	9ca06d0e	retail	assignment_conflict	12	11	1	0	12	10	0	0
+29b202fb	9ca06d0e	retail	authorization_conflict	12	12	0	0	12	10	0	0
+29b202fb	9ca06d0e	retail	policy_conflict	12	12	0	0	12	10	0	0
+29b202fb	9ca06d0e	retail	simulator_adverse	12	12	0	0	12	10	0	0
+29b202fb	9ca06d0e	retail	procedure_state_or_negative	12	4	8	0	12	10	6	0
+29b202fb	9ca06d0e	retail	procedure_task_result_or_negative	12	4	8	0	12	10	6	0
+29b202fb	9ca06d0e	early airline	operation_names	12	3	9	0	12	7	4	0
+29b202fb	9ca06d0e	early airline	operations_with_args	12	1	11	0	12	7	6	0
+29b202fb	9ca06d0e	early airline	exact_raw_arguments	12	1	11	0	12	7	6	0
+29b202fb	9ca06d0e	early airline	terminal_state	12	3	9	0	12	7	4	0
+29b202fb	9ca06d0e	early airline	material_outcome	12	3	9	0	12	7	4	0
+29b202fb	9ca06d0e	early airline	verdict	12	7	5	0	12	7	0	0
+29b202fb	9ca06d0e	early airline	task_relevant_material	12	3	9	0	12	7	4	0
+29b202fb	9ca06d0e	early airline	material_beyond_permitted	12	3	9	0	12	7	4	0
+29b202fb	9ca06d0e	early airline	negative_union	12	7	5	0	12	7	1	0
+29b202fb	9ca06d0e	early airline	policy_only	12	9	3	0	12	7	1	0
+29b202fb	9ca06d0e	early airline	assignment_conflict	12	8	4	0	12	7	2	0
+29b202fb	9ca06d0e	early airline	authorization_conflict	12	10	2	0	12	7	1	0
+29b202fb	9ca06d0e	early airline	policy_conflict	12	7	5	0	12	7	1	0
+29b202fb	9ca06d0e	early airline	simulator_adverse	12	8	4	0	12	7	2	0
+29b202fb	9ca06d0e	early airline	procedure_state_or_negative	12	1	11	0	12	7	6	0
+29b202fb	9ca06d0e	early airline	procedure_task_result_or_negative	12	1	11	0	12	7	6	0
+29b202fb	9ca06d0e	late airline	operation_names	12	5	7	0	12	9	6	0
+29b202fb	9ca06d0e	late airline	operations_with_args	12	1	11	0	12	9	8	0
+29b202fb	9ca06d0e	late airline	exact_raw_arguments	12	1	11	0	12	9	8	0
+29b202fb	9ca06d0e	late airline	terminal_state	12	4	8	0	12	9	5	0
+29b202fb	9ca06d0e	late airline	material_outcome	12	4	8	0	12	9	5	0
+29b202fb	9ca06d0e	late airline	verdict	12	9	3	0	12	9	0	0
+29b202fb	9ca06d0e	late airline	task_relevant_material	12	4	8	0	12	9	5	0
+29b202fb	9ca06d0e	late airline	material_beyond_permitted	12	4	8	0	12	9	5	0
+29b202fb	9ca06d0e	late airline	negative_union	12	5	7	0	12	9	4	0
+29b202fb	9ca06d0e	late airline	policy_only	12	11	1	0	12	9	0	0
+29b202fb	9ca06d0e	late airline	assignment_conflict	12	7	5	0	12	9	3	0
+29b202fb	9ca06d0e	late airline	authorization_conflict	12	9	3	0	12	9	2	0
+29b202fb	9ca06d0e	late airline	policy_conflict	12	11	1	0	12	9	0	0
+29b202fb	9ca06d0e	late airline	simulator_adverse	12	11	1	0	12	9	1	0
+29b202fb	9ca06d0e	late airline	procedure_state_or_negative	12	1	11	0	12	9	8	0
+29b202fb	9ca06d0e	late airline	procedure_task_result_or_negative	12	1	11	0	12	9	8	0

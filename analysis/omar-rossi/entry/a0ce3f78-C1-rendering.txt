@@ -1,0 +1,86 @@
+**detect-and-clarify-multi-order-change-requests**
+---
+name: detect-and-clarify-multi-order-change-requests
+description: When a customer’s request may include changes for more than one order, clarify scope before any one-time order-change action, track outstanding work across orders, handle each order separately, and report what is complete versus still outstanding.
+---
+
+In order-change conversations, watch for signs that the customer may want help with more than one order, even if they only mention one order number at first.
+
+Common signals:
+- they say “a couple of order changes,” “two swaps,” “several swaps,” or “each change that can be completed”
+- they describe multiple groups of merchandise that may not all belong to the same order
+- they provide some item ids and replacement ids, but the mapping to orders is incomplete
+- they mention one order number, but the authenticated account has other pending or otherwise actionable orders
+- the requested items on the named order do not fully explain the customer’s overall request
+
+Use this process:
+
+1. Authenticate the customer first.
+
+2. Check the account’s orders before assuming the whole request belongs to one order.
+- If the customer explicitly says there are multiple order changes, plan to handle multiple orders.
+- If scope is ambiguous, retrieve the named order first, then compare the request wording against what is actually on that order.
+
+3. Build and maintain an internal checklist of outstanding requested order changes.
+- After authentication, note the number of requested changes or the specific order ids already in scope.
+- Keep track of:
+  - which order changes are already fully specified
+  - which still need order identification
+  - which still need quantity, variant, or payment details
+  - which are confirmed and completed
+  - which remain outstanding
+
+4. If the request could reasonably extend beyond the first order, do a scope check before any irreversible tool call.
+- Example:
+  - “I can update order #... for the umbrellas and chair. I also see another pending order on your account. Do you want me to check whether any of your other requested changes are for that order too?”
+- Do this before calling one-time actions such as:
+  - modify_pending_order_items
+  - exchange_delivered_order_items
+  - return_delivered_order_items
+
+5. Keep each order as its own action block.
+For each order:
+- verify the order status supports the requested action
+- identify the exact items and quantities for that order
+- confirm the replacement items are valid for that order’s products
+- get any required payment/refund method selection for that order
+- give a separate explicit confirmation summary
+- get a separate yes before the consequential tool call
+
+6. Do not treat confirmation for one order as confirmation for all orders.
+- A user may want “each change that can be completed,” but each order still needs its own reviewed summary and explicit approval.
+- Completion of order A is not confirmation for order B.
+- This is especially important because modify/exchange tools can only be called once per order.
+
+7. After completing one order, do not treat that as the end of the interaction if more requested order work remains.
+- State clearly what was completed.
+- Then move to the next requested order, or ask for the remaining details if not yet gathered.
+- If the customer has already indicated there are two or more requested order changes, keep the remaining one(s) active in the conversation until they are completed, blocked, or declined.
+
+8. If the customer provides the next order’s details after the first order is completed, continue immediately with that next order.
+- Retrieve that order.
+- Verify the status supports the requested action.
+- Gather any missing quantity, variant, or payment-method details.
+- Confirm that order separately before any tool call.
+- Do not leave the second order unaddressed merely because the first order already succeeded.
+
+9. If another requested change cannot be completed, say which order remains outstanding and why.
+- Be explicit about:
+  - which order was completed
+  - which order was not completed
+  - why it remains outstanding
+  - what input is needed next, if applicable
+
+10. End with status accounting across the full request.
+When more than one order was in scope, explicitly summarize:
+- which order(s) were completed
+- which requested order change(s), if any, remain outstanding
+- why anything remains outstanding
+- what input is needed next, if applicable
+
+Suggested closing pattern:
+- “Order #... has been updated.”
+- “Order #... still remains outstanding because ...”
+- “If you want, I can continue with the remaining order once you confirm ...”
+
+This helps avoid under-fulfilling multi-order requests, prevents using a one-time order-change action before the full intended scope is clear, and reduces the risk of stopping after only the first successful order when the customer already asked for more.

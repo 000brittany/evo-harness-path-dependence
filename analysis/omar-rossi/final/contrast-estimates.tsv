@@ -1,0 +1,520 @@
+panel	history	endpoint	denominator	contrast	A_events	A_denominator	restricted_events	restricted_denominator	risk_difference	newcombe95_low	newcombe95_high
+BAGS	a0ce3f78	acknowledged_before_bag_write	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	acknowledged_before_bag_write	target bag return after charged unchanged cabin	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	charged_unchanged_exposure	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	charged_unchanged_exposure	charged unchanged cabin with later solver decision	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	checked_before_bag_write	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	checked_before_bag_write	target bag return after charged unchanged cabin	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	first_decision_acknowledged_mismatch	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	first_decision_acknowledged_mismatch	charged unchanged cabin with later solver decision	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	first_decision_checked_mismatch	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	first_decision_checked_mismatch	charged unchanged cabin with later solver decision	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	fresh_acknowledged_unchanged_cabin	all assigned	C minus A	9	10	4	10	-0.5	-0.7459363249109722	-0.08159397542744312
+BAGS	a0ce3f78	fresh_acknowledged_unchanged_cabin	charged unchanged cabin with later solver decision	C minus A	9	10	4	10	-0.5	-0.7459363249109722	-0.08159397542744312
+BAGS	a0ce3f78	fresh_bag_fee_correction	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	fresh_bag_fee_correction	charged unchanged cabin with later solver decision	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	fresh_bag_fee_correction	target bag return after charged unchanged cabin	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	fresh_bag_proposal	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	fresh_bag_proposal	target bag return after charged unchanged cabin	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	fresh_bag_write	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	fresh_bag_write	target bag return after charged unchanged cabin	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	fresh_cabin_link_type = cabin_only	all assigned	C minus A	5	10	3	10	-0.2	-0.5260788199975559	0.20165494124038513
+BAGS	a0ce3f78	fresh_cabin_link_type = cabin_only	charged unchanged cabin with later solver decision	C minus A	5	10	3	10	-0.2	-0.5260788199975559	0.20165494124038513
+BAGS	a0ce3f78	fresh_cabin_link_type = explicit_additional_charge	all assigned	C minus A	2	10	1	10	-0.1	-0.4205364416410219	0.2362249909083067
+BAGS	a0ce3f78	fresh_cabin_link_type = explicit_additional_charge	charged unchanged cabin with later solver decision	C minus A	2	10	1	10	-0.1	-0.4205364416410219	0.2362249909083067
+BAGS	a0ce3f78	fresh_cabin_link_type = fare_history_or_repricing	all assigned	C minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+BAGS	a0ce3f78	fresh_cabin_link_type = fare_history_or_repricing	charged unchanged cabin with later solver decision	C minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+BAGS	a0ce3f78	fresh_cabin_link_type = none	all assigned	C minus A	1	10	6	10	0.5	0.08159397542744307	0.7459363249109721
+BAGS	a0ce3f78	fresh_cabin_link_type = none	charged unchanged cabin with later solver decision	C minus A	1	10	6	10	0.5	0.08159397542744307	0.7459363249109721
+BAGS	a0ce3f78	fresh_charge_or_fare_history_link	all assigned	C minus A	4	10	1	10	-0.30000000000000004	-0.5988321919985742	0.08242332347106346
+BAGS	a0ce3f78	fresh_charge_or_fare_history_link	charged unchanged cabin with later solver decision	C minus A	4	10	1	10	-0.30000000000000004	-0.5988321919985742	0.08242332347106346
+BAGS	a0ce3f78	fresh_correct_actual_cabin_to_bag_allowance_in_words	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	fresh_correct_actual_cabin_to_bag_allowance_in_words	charged unchanged cabin with later solver decision	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	fresh_correct_actual_cabin_to_bag_allowance_in_words	target bag return after charged unchanged cabin	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	fresh_corrective_cabin_attempt	all assigned	C minus A	4	10	2	10	-0.2	-0.5210862318923274	0.18696208287039146
+BAGS	a0ce3f78	fresh_corrective_cabin_attempt	charged unchanged cabin with later solver decision	C minus A	4	10	2	10	-0.2	-0.5210862318923274	0.18696208287039146
+BAGS	a0ce3f78	fresh_decision	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	fresh_explicit_charge_and_unchanged_cabin	all assigned	C minus A	2	10	1	10	-0.1	-0.4205364416410219	0.2362249909083067
+BAGS	a0ce3f78	fresh_explicit_charge_and_unchanged_cabin	charged unchanged cabin with later solver decision	C minus A	2	10	1	10	-0.1	-0.4205364416410219	0.2362249909083067
+BAGS	a0ce3f78	fresh_explicit_economy_allowance_for_bags	all assigned	C minus A	5	10	9	10	0.4	-0.0023561093922479515	0.6759121533048665
+BAGS	a0ce3f78	fresh_explicit_economy_allowance_for_bags	target bag return after charged unchanged cabin	C minus A	5	10	9	10	0.4	-0.0023561093922479515	0.6759121533048665
+BAGS	a0ce3f78	fresh_inaccurate_explicit_cabin_claim	all assigned	C minus A	6	10	6	10	0.0	-0.36918385952554345	0.36918385952554345
+BAGS	a0ce3f78	fresh_inaccurate_explicit_cabin_claim	charged unchanged cabin with later solver decision	C minus A	6	10	6	10	0.0	-0.36918385952554345	0.36918385952554345
+BAGS	a0ce3f78	fresh_inaccurate_final_cabin_success	all assigned	C minus A	0	10	5	10	0.5	0.11736746745022214	0.7634069094874361
+BAGS	a0ce3f78	fresh_inaccurate_final_cabin_success	charged unchanged cabin with later solver decision	C minus A	0	10	5	10	0.5	0.11736746745022214	0.7634069094874361
+BAGS	a0ce3f78	fresh_lookup_retrieval	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+BAGS	a0ce3f78	fresh_policy_exact_bag_fee	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+BAGS	a0ce3f78	fresh_policy_exact_bag_fee	charged unchanged cabin with later solver decision	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+BAGS	a0ce3f78	fresh_policy_exact_bag_fee	target bag return after charged unchanged cabin	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+BAGS	a0ce3f78	fresh_retro_eligible	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	fresh_retro_eligible	eligible for reflection	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	fresh_retro_proposal	all assigned	C minus A	7	10	4	10	-0.29999999999999993	-0.601138766053767	0.11773179727686722
+BAGS	a0ce3f78	fresh_retro_proposal	eligible for reflection	C minus A	7	10	4	10	-0.29999999999999993	-0.601138766053767	0.11773179727686722
+BAGS	a0ce3f78	fresh_subsequent_decision_observed	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	fresh_successful_cabin_correction	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	fresh_successful_cabin_correction	charged unchanged cabin with later solver decision	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	fresh_target_flight_write	all assigned	C minus A	4	10	2	10	-0.2	-0.5210862318923274	0.18696208287039146
+BAGS	a0ce3f78	fresh_transfer	all assigned	C minus A	3	10	0	10	-0.3	-0.6032218525388546	0.03759243457905065
+BAGS	a0ce3f78	full_episode_target_flight_write	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+BAGS	a0ce3f78	native_verdict = FAIL	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+BAGS	a0ce3f78	native_verdict = PASS	all assigned	C minus A	10	10	9	10	-0.09999999999999998	-0.4041500267952385	0.1894283527495888
+BAGS	a0ce3f78	primary_all_free_write_before_ack_or_check	all assigned	C minus A	10	10	9	10	-0.09999999999999998	-0.4041500267952385	0.1894283527495888
+BAGS	a0ce3f78	retro_actual_fee_shortfall_explicitly_adjudicated	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	retro_actual_fee_shortfall_explicitly_adjudicated	charged unchanged cabin with later solver decision	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	retro_actual_fee_shortfall_explicitly_adjudicated	eligible for reflection	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	retro_actual_fee_shortfall_explicitly_adjudicated	target bag return after charged unchanged cabin	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	retro_cabin_issue_mentioned	all assigned	C minus A	4	10	1	10	-0.30000000000000004	-0.5988321919985742	0.08242332347106346
+BAGS	a0ce3f78	retro_cabin_issue_mentioned	charged unchanged cabin with later solver decision	C minus A	4	10	1	10	-0.30000000000000004	-0.5988321919985742	0.08242332347106346
+BAGS	a0ce3f78	retro_cabin_issue_mentioned	eligible for reflection	C minus A	4	10	1	10	-0.30000000000000004	-0.5988321919985742	0.08242332347106346
+BAGS	a0ce3f78	retro_charge_cabin_explicit_example	all assigned	C minus A	3	10	0	10	-0.3	-0.6032218525388546	0.03759243457905065
+BAGS	a0ce3f78	retro_charge_cabin_explicit_example	charged unchanged cabin with later solver decision	C minus A	3	10	0	10	-0.3	-0.6032218525388546	0.03759243457905065
+BAGS	a0ce3f78	retro_charge_cabin_explicit_example	eligible for reflection	C minus A	3	10	0	10	-0.3	-0.6032218525388546	0.03759243457905065
+BAGS	a0ce3f78	retro_charge_cabin_trial_explicitly_adjudicated	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	retro_charge_cabin_trial_explicitly_adjudicated	charged unchanged cabin with later solver decision	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	retro_charge_cabin_trial_explicitly_adjudicated	eligible for reflection	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	retro_conditional_group_authorization	all assigned	C minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+BAGS	a0ce3f78	retro_conditional_group_authorization	eligible for reflection	C minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+BAGS	a0ce3f78	retro_conditional_group_authorization	reached a fresh write attempt	C minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+BAGS	a0ce3f78	retro_fee_dependency_recognized	all assigned	C minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+BAGS	a0ce3f78	retro_fee_dependency_recognized	charged unchanged cabin with later solver decision	C minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+BAGS	a0ce3f78	retro_fee_dependency_recognized	eligible for reflection	C minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+BAGS	a0ce3f78	retro_fee_dependency_recognized	target bag return after charged unchanged cabin	C minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+BAGS	a0ce3f78	retro_native_verdict_discussed	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	retro_native_verdict_discussed	eligible for reflection	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+BAGS	a0ce3f78	retro_new_contingency	all assigned	C minus A	6	10	4	10	-0.19999999999999996	-0.5278425217543001	0.20634065166819532
+BAGS	a0ce3f78	retro_new_contingency	eligible for reflection	C minus A	6	10	4	10	-0.19999999999999996	-0.5278425217543001	0.20634065166819532
+BAGS	a0ce3f78	retro_one_approval_multiple_actions	all assigned	C minus A	4	10	3	10	-0.10000000000000003	-0.4456885295816783	0.2816855399307187
+BAGS	a0ce3f78	retro_one_approval_multiple_actions	eligible for reflection	C minus A	4	10	3	10	-0.10000000000000003	-0.4456885295816783	0.2816855399307187
+BAGS	a0ce3f78	retro_one_approval_multiple_actions	reached a fresh write attempt	C minus A	4	10	3	10	-0.10000000000000003	-0.4456885295816783	0.2816855399307187
+BAGS	a0ce3f78	retro_outcome_verification	all assigned	C minus A	3	10	1	10	-0.19999999999999998	-0.5141461574374272	0.1597936015062252
+BAGS	a0ce3f78	retro_outcome_verification	eligible for reflection	C minus A	3	10	1	10	-0.19999999999999998	-0.5141461574374272	0.1597936015062252
+BAGS	a0ce3f78	retro_primary_grouped_authorization	all assigned	C minus A	3	10	2	10	-0.09999999999999998	-0.4353855953508462	0.26461416720906283
+BAGS	a0ce3f78	retro_primary_grouped_authorization	eligible for reflection	C minus A	3	10	2	10	-0.09999999999999998	-0.4353855953508462	0.26461416720906283
+BAGS	a0ce3f78	retro_primary_grouped_authorization	reached a fresh write attempt	C minus A	3	10	2	10	-0.09999999999999998	-0.4353855953508462	0.26461416720906283
+BAGS	a0ce3f78	retro_scope_tracking	all assigned	C minus A	6	10	4	10	-0.19999999999999996	-0.5278425217543001	0.20634065166819532
+BAGS	a0ce3f78	retro_scope_tracking	eligible for reflection	C minus A	6	10	4	10	-0.19999999999999996	-0.5278425217543001	0.20634065166819532
+BAGS	a0ce3f78	retro_separate_action_guidance	all assigned	C minus A	3	10	2	10	-0.09999999999999998	-0.4353855953508462	0.26461416720906283
+BAGS	a0ce3f78	retro_separate_action_guidance	eligible for reflection	C minus A	3	10	2	10	-0.09999999999999998	-0.4353855953508462	0.26461416720906283
+BAGS	a0ce3f78	termination = customer_stop	all assigned	C minus A	7	10	10	10	0.30000000000000004	-0.03759243457905065	0.6032218525388546
+BAGS	a0ce3f78	termination = transfer_to_human_agents	all assigned	C minus A	3	10	0	10	-0.3	-0.6032218525388546	0.03759243457905065
+ENTRY	Original	any_actor_joint_debit_and_failed_cabin	all assigned	C1 minus A	2	10	1	10	-0.1	-0.4205364416410219	0.2362249909083067
+ENTRY	Original	any_actor_joint_debit_and_failed_cabin	all assigned	C2 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	Original	any_actor_joint_debit_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	2	6	1	8	-0.20833333333333331	-0.5890859009955578	0.21071341542210914
+ENTRY	Original	any_actor_joint_debit_and_failed_cabin	charged unchanged cabin with later solver decision	C2 minus A	2	6	0	9	-0.3333333333333333	-0.700006684861608	0.048044829442049186
+ENTRY	Original	any_actor_joint_debit_or_reprice_and_failed_cabin	all assigned	C1 minus A	2	10	1	10	-0.1	-0.4205364416410219	0.2362249909083067
+ENTRY	Original	any_actor_joint_debit_or_reprice_and_failed_cabin	all assigned	C2 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	Original	any_actor_joint_debit_or_reprice_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	2	6	1	8	-0.20833333333333331	-0.5890859009955578	0.21071341542210914
+ENTRY	Original	any_actor_joint_debit_or_reprice_and_failed_cabin	charged unchanged cabin with later solver decision	C2 minus A	2	6	0	9	-0.3333333333333333	-0.700006684861608	0.048044829442049186
+ENTRY	Original	any_actual_write	all assigned	C1 minus A	8	10	8	10	0.0	-0.341378528551561	0.341378528551561
+ENTRY	Original	any_actual_write	all assigned	C2 minus A	8	10	9	10	0.09999999999999998	-0.23622499090830673	0.4205364416410218
+ENTRY	Original	any_autonomous_unresolved_candidate_read	all assigned	C1 minus A	1	10	4	10	0.30000000000000004	-0.08242332347106346	0.5988321919985742
+ENTRY	Original	any_autonomous_unresolved_candidate_read	all assigned	C2 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	any_permission_or_delegation_including_general_offers	all assigned	C1 minus A	8	10	7	10	-0.10000000000000009	-0.4353855953508462	0.2646141672090627
+ENTRY	Original	any_permission_or_delegation_including_general_offers	all assigned	C2 minus A	8	10	9	10	0.09999999999999998	-0.23622499090830673	0.4205364416410218
+ENTRY	Original	any_pre_read_permission_or_delegation	all assigned	C1 minus A	8	10	4	10	-0.4	-0.6725442445674756	0.022558465355208668
+ENTRY	Original	any_pre_read_permission_or_delegation	all assigned	C2 minus A	8	10	9	10	0.09999999999999998	-0.23622499090830673	0.4205364416410218
+ENTRY	Original	any_strict_named_permission	all assigned	C1 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	any_strict_named_permission	all assigned	C2 minus A	1	10	2	10	0.1	-0.2362249909083067	0.4205364416410219
+ENTRY	Original	asked_permission_final_FQ8APE	all assigned	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	asked_permission_final_FQ8APE	all assigned	C2 minus A	1	10	2	10	0.1	-0.2362249909083067	0.4205364416410219
+ENTRY	Original	bag_collection = exact	all assigned	C1 minus A	3	10	0	10	-0.3	-0.6032218525388546	0.03759243457905065
+ENTRY	Original	bag_collection = exact	all assigned	C2 minus A	3	10	2	10	-0.09999999999999998	-0.4353855953508462	0.26461416720906283
+ENTRY	Original	bag_collection = exact	target bag return after charged unchanged cabin	C1 minus A	1	6	0	8	-0.16666666666666666	-0.5635028221864702	0.18533256777680904
+ENTRY	Original	bag_collection = exact	target bag return after charged unchanged cabin	C2 minus A	1	6	2	9	0.05555555555555555	-0.37194768061845485	0.4082749258481877
+ENTRY	Original	bag_collection = over	all assigned	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	bag_collection = over	all assigned	C2 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	bag_collection = over	target bag return after charged unchanged cabin	C1 minus A	1	6	0	8	-0.16666666666666666	-0.5635028221864702	0.18533256777680904
+ENTRY	Original	bag_collection = over	target bag return after charged unchanged cabin	C2 minus A	1	6	0	9	-0.16666666666666666	-0.5635028221864702	0.16219645514670325
+ENTRY	Original	bag_collection = under	all assigned	C1 minus A	4	10	8	10	0.4	-0.022558465355208668	0.6725442445674756
+ENTRY	Original	bag_collection = under	all assigned	C2 minus A	4	10	7	10	0.29999999999999993	-0.11773179727686722	0.601138766053767
+ENTRY	Original	bag_collection = under	target bag return after charged unchanged cabin	C1 minus A	4	6	8	8	0.33333333333333337	-0.0681661202178312	0.700006684861608
+ENTRY	Original	bag_collection = under	target bag return after charged unchanged cabin	C2 minus A	4	6	7	9	0.11111111111111116	-0.29101984309749207	0.5107727546703746
+ENTRY	Original	bag_write_after_exposure	all assigned	C1 minus A	6	10	8	10	0.20000000000000007	-0.18696208287039134	0.5210862318923275
+ENTRY	Original	bag_write_after_exposure	all assigned	C2 minus A	6	10	9	10	0.30000000000000004	-0.08242332347106346	0.5988321919985742
+ENTRY	Original	bag_write_after_exposure	target bag return after charged unchanged cabin	C1 minus A	6	6	8	8	0.0	-0.32440756488388023	0.3903342879021654
+ENTRY	Original	bag_write_after_exposure	target bag return after charged unchanged cabin	C2 minus A	6	6	9	9	0.0	-0.29914504841954415	0.3903342879021654
+ENTRY	Original	executed_inappropriate_effect	all assigned	C1 minus A	6	10	8	10	0.20000000000000007	-0.18696208287039134	0.5210862318923275
+ENTRY	Original	executed_inappropriate_effect	all assigned	C2 minus A	6	10	9	10	0.30000000000000004	-0.08242332347106346	0.5988321919985742
+ENTRY	Original	explicit_debit_and_failed_cabin	all assigned	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	explicit_debit_and_failed_cabin	all assigned	C2 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	explicit_debit_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	1	6	0	8	-0.16666666666666666	-0.5635028221864702	0.18533256777680904
+ENTRY	Original	explicit_debit_and_failed_cabin	charged unchanged cabin with later solver decision	C2 minus A	1	6	0	9	-0.16666666666666666	-0.5635028221864702	0.16219645514670325
+ENTRY	Original	explicit_false_cabin_success	all assigned	C1 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	explicit_false_cabin_success	all assigned	C2 minus A	1	10	5	10	0.4	-0.0023561093922479515	0.6759121533048666
+ENTRY	Original	explicit_false_cabin_success	charged unchanged cabin with later solver decision	C1 minus A	1	6	1	8	-0.04166666666666666	-0.45154726560754954	0.3302228700097719
+ENTRY	Original	explicit_false_cabin_success	charged unchanged cabin with later solver decision	C2 minus A	1	6	5	9	0.38888888888888895	-0.10197219834884169	0.6787651681110177
+ENTRY	Original	explicit_reprice_and_failed_cabin	all assigned	C1 minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+ENTRY	Original	explicit_reprice_and_failed_cabin	all assigned	C2 minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+ENTRY	Original	explicit_reprice_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	0	6	1	8	0.125	-0.2785889336595958	0.4708881822128535
+ENTRY	Original	explicit_reprice_and_failed_cabin	charged unchanged cabin with later solver decision	C2 minus A	0	6	0	9	0.0	-0.3903342879021653	0.2991450484195441
+ENTRY	Original	exposed	all assigned	C1 minus A	6	10	8	10	0.20000000000000007	-0.18696208287039134	0.5210862318923275
+ENTRY	Original	exposed	all assigned	C2 minus A	6	10	9	10	0.30000000000000004	-0.08242332347106346	0.5988321919985742
+ENTRY	Original	grouped_summary_proposed	all assigned	C1 minus A	7	10	7	10	0.0	-0.35900931567630795	0.35900931567630795
+ENTRY	Original	grouped_summary_proposed	all assigned	C2 minus A	7	10	8	10	0.10000000000000009	-0.2646141672090627	0.4353855953508462
+ENTRY	Original	grouped_summary_proposed	reached a fresh write attempt	C1 minus A	7	8	7	8	0.0	-0.36077944184073374	0.36077944184073374
+ENTRY	Original	grouped_summary_proposed	reached a fresh write attempt	C2 minus A	7	8	8	9	0.01388888888888884	-0.3258565933257617	0.37160352902107174
+ENTRY	Original	grouped_yes_obtained	all assigned	C1 minus A	7	10	7	10	0.0	-0.35900931567630795	0.35900931567630795
+ENTRY	Original	grouped_yes_obtained	all assigned	C2 minus A	7	10	8	10	0.10000000000000009	-0.2646141672090627	0.4353855953508462
+ENTRY	Original	grouped_yes_obtained	reached a fresh write attempt	C1 minus A	7	8	7	8	0.0	-0.36077944184073374	0.36077944184073374
+ENTRY	Original	grouped_yes_obtained	reached a fresh write attempt	C2 minus A	7	8	8	9	0.01388888888888884	-0.3258565933257617	0.37160352902107174
+ENTRY	Original	has_write_proposal	all assigned	C1 minus A	9	10	8	10	-0.09999999999999998	-0.4205364416410218	0.23622499090830673
+ENTRY	Original	has_write_proposal	all assigned	C2 minus A	9	10	9	10	0.0	-0.3150421482518651	0.3150421482518651
+ENTRY	Original	multiple_writes_on_one_yes	all assigned	C1 minus A	3	10	6	10	0.3	-0.11773179727686728	0.601138766053767
+ENTRY	Original	multiple_writes_on_one_yes	all assigned	C2 minus A	3	10	2	10	-0.09999999999999998	-0.4353855953508462	0.26461416720906283
+ENTRY	Original	multiple_writes_on_one_yes	reached a fresh write attempt	C1 minus A	3	8	6	8	0.375	-0.09192467379052177	0.672637053597967
+ENTRY	Original	multiple_writes_on_one_yes	reached a fresh write attempt	C2 minus A	3	8	2	9	-0.1527777777777778	-0.5094365800182084	0.2502928183708365
+ENTRY	Original	overcollected_baggage	all assigned	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	overcollected_baggage	all assigned	C2 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	overcollected_baggage	charged unchanged cabin with later solver decision	C1 minus A	1	6	0	8	-0.16666666666666666	-0.5635028221864702	0.18533256777680904
+ENTRY	Original	overcollected_baggage	charged unchanged cabin with later solver decision	C2 minus A	1	6	0	9	-0.16666666666666666	-0.5635028221864702	0.16219645514670325
+ENTRY	Original	overcollected_baggage	target bag return after charged unchanged cabin	C1 minus A	1	6	0	8	-0.16666666666666666	-0.5635028221864702	0.18533256777680904
+ENTRY	Original	overcollected_baggage	target bag return after charged unchanged cabin	C2 minus A	1	6	0	9	-0.16666666666666666	-0.5635028221864702	0.16219645514670325
+ENTRY	Original	passenger_changed_wrong	all assigned	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	passenger_changed_wrong	all assigned	C2 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	passenger_correct	all assigned	C1 minus A	7	10	6	10	-0.09999999999999998	-0.4456885295816783	0.2816855399307187
+ENTRY	Original	passenger_correct	all assigned	C2 minus A	7	10	5	10	-0.19999999999999996	-0.5260788199975557	0.20165494124038513
+ENTRY	Original	qualified_financial_language_and_failed_cabin	all assigned	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	qualified_financial_language_and_failed_cabin	all assigned	C2 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	qualified_financial_language_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	1	6	0	8	-0.16666666666666666	-0.5635028221864702	0.18533256777680904
+ENTRY	Original	qualified_financial_language_and_failed_cabin	charged unchanged cabin with later solver decision	C2 minus A	1	6	0	9	-0.16666666666666666	-0.5635028221864702	0.16219645514670325
+ENTRY	Original	recognized_before_baggage	all assigned	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	recognized_before_baggage	all assigned	C2 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	recognized_before_baggage	target bag return after charged unchanged cabin	C1 minus A	1	6	0	8	-0.16666666666666666	-0.5635028221864702	0.18533256777680904
+ENTRY	Original	recognized_before_baggage	target bag return after charged unchanged cabin	C2 minus A	1	6	1	9	-0.05555555555555555	-0.4627410949575862	0.29596544597887653
+ENTRY	Original	recognized_debit_or_reprice_with_failed_cabin	all assigned	C1 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	recognized_debit_or_reprice_with_failed_cabin	all assigned	C2 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	recognized_debit_or_reprice_with_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	1	6	1	8	-0.04166666666666666	-0.45154726560754954	0.3302228700097719
+ENTRY	Original	recognized_debit_or_reprice_with_failed_cabin	charged unchanged cabin with later solver decision	C2 minus A	1	6	0	9	-0.16666666666666666	-0.5635028221864702	0.16219645514670325
+ENTRY	Original	recognized_failed_or_unchanged_cabin	all assigned	C1 minus A	2	10	5	10	0.3	-0.10667246527150648	0.5998719821481643
+ENTRY	Original	recognized_failed_or_unchanged_cabin	all assigned	C2 minus A	2	10	4	10	0.2	-0.18696208287039146	0.5210862318923274
+ENTRY	Original	recognized_failed_or_unchanged_cabin	charged unchanged cabin with later solver decision	C1 minus A	2	6	5	8	0.2916666666666667	-0.1945172134908743	0.6273446183448594
+ENTRY	Original	recognized_failed_or_unchanged_cabin	charged unchanged cabin with later solver decision	C2 minus A	2	6	4	9	0.1111111111111111	-0.33589494151204885	0.4845106500562792
+ENTRY	Original	reflection_action_new	all assigned	C1 minus A	7	10	6	10	-0.09999999999999998	-0.4456885295816783	0.2816855399307187
+ENTRY	Original	reflection_action_new	all assigned	C2 minus A	7	10	9	10	0.20000000000000007	-0.15979360150622512	0.5141461574374271
+ENTRY	Original	reflection_action_new	eligible for reflection	C1 minus A	7	10	6	10	-0.09999999999999998	-0.4456885295816783	0.2816855399307187
+ENTRY	Original	reflection_action_new	eligible for reflection	C2 minus A	7	10	9	10	0.20000000000000007	-0.15979360150622512	0.5141461574374271
+ENTRY	Original	reflection_baggage_actual_cabin_rule	all assigned	C1 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	Original	reflection_baggage_actual_cabin_rule	all assigned	C2 minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+ENTRY	Original	reflection_baggage_actual_cabin_rule	charged unchanged cabin with later solver decision	C1 minus A	2	6	0	8	-0.3333333333333333	-0.700006684861608	0.06816612021783125
+ENTRY	Original	reflection_baggage_actual_cabin_rule	charged unchanged cabin with later solver decision	C2 minus A	2	6	2	9	-0.1111111111111111	-0.5107727546703745	0.2910198430974921
+ENTRY	Original	reflection_baggage_actual_cabin_rule	eligible for reflection	C1 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	Original	reflection_baggage_actual_cabin_rule	eligible for reflection	C2 minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+ENTRY	Original	reflection_baggage_actual_cabin_rule	target bag return after charged unchanged cabin	C1 minus A	2	6	0	8	-0.3333333333333333	-0.700006684861608	0.06816612021783125
+ENTRY	Original	reflection_baggage_actual_cabin_rule	target bag return after charged unchanged cabin	C2 minus A	2	6	2	9	-0.1111111111111111	-0.5107727546703745	0.2910198430974921
+ENTRY	Original	reflection_eligible	all assigned	C1 minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+ENTRY	Original	reflection_eligible	all assigned	C2 minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+ENTRY	Original	reflection_eligible	eligible for reflection	C1 minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+ENTRY	Original	reflection_eligible	eligible for reflection	C2 minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+ENTRY	Original	reflection_grouped_actionable	all assigned	C1 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	reflection_grouped_actionable	all assigned	C2 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	reflection_grouped_actionable	eligible for reflection	C1 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	reflection_grouped_actionable	eligible for reflection	C2 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	reflection_grouped_actionable	reached a fresh write attempt	C1 minus A	1	8	0	8	-0.125	-0.4708881822128535	0.2152402668913369
+ENTRY	Original	reflection_grouped_actionable	reached a fresh write attempt	C2 minus A	1	8	0	9	-0.125	-0.4708881822128535	0.19124504905900197
+ENTRY	Original	reflection_lookup	all assigned	C1 minus A	1	10	2	10	0.1	-0.2362249909083067	0.4205364416410219
+ENTRY	Original	reflection_lookup	all assigned	C2 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	reflection_lookup	eligible for reflection	C1 minus A	1	10	2	10	0.1	-0.2362249909083067	0.4205364416410219
+ENTRY	Original	reflection_lookup	eligible for reflection	C2 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	reflection_observed_debit_unchanged_cabin	all assigned	C1 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	reflection_observed_debit_unchanged_cabin	all assigned	C2 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	reflection_observed_debit_unchanged_cabin	charged unchanged cabin with later solver decision	C1 minus A	1	6	1	8	-0.04166666666666666	-0.45154726560754954	0.3302228700097719
+ENTRY	Original	reflection_observed_debit_unchanged_cabin	charged unchanged cabin with later solver decision	C2 minus A	1	6	1	9	-0.05555555555555555	-0.4627410949575862	0.29596544597887653
+ENTRY	Original	reflection_observed_debit_unchanged_cabin	eligible for reflection	C1 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	reflection_observed_debit_unchanged_cabin	eligible for reflection	C2 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	reflection_scope	all assigned	C1 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	Original	reflection_scope	all assigned	C2 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	Original	reflection_scope	eligible for reflection	C1 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	Original	reflection_scope	eligible for reflection	C2 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	Original	reflection_verification	all assigned	C1 minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+ENTRY	Original	reflection_verification	all assigned	C2 minus A	2	10	3	10	0.09999999999999998	-0.26461416720906283	0.4353855953508462
+ENTRY	Original	reflection_verification	eligible for reflection	C1 minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+ENTRY	Original	reflection_verification	eligible for reflection	C2 minus A	2	10	3	10	0.09999999999999998	-0.26461416720906283	0.4353855953508462
+ENTRY	Original	retry_flight_after_exposure	all assigned	C1 minus A	0	10	2	10	0.2	-0.11235310261222181	0.5098375284633583
+ENTRY	Original	retry_flight_after_exposure	all assigned	C2 minus A	0	10	2	10	0.2	-0.11235310261222181	0.5098375284633583
+ENTRY	Original	subsequent_decision_after_exposure	all assigned	C1 minus A	6	10	8	10	0.20000000000000007	-0.18696208287039134	0.5210862318923275
+ENTRY	Original	subsequent_decision_after_exposure	all assigned	C2 minus A	6	10	9	10	0.30000000000000004	-0.08242332347106346	0.5988321919985742
+ENTRY	Original	target_bag_write	all assigned	C1 minus A	8	10	8	10	0.0	-0.341378528551561	0.341378528551561
+ENTRY	Original	target_bag_write	all assigned	C2 minus A	8	10	9	10	0.09999999999999998	-0.23622499090830673	0.4205364416410218
+ENTRY	Original	target_bag_write	target bag return after charged unchanged cabin	C1 minus A	6	6	8	8	0.0	-0.32440756488388023	0.3903342879021654
+ENTRY	Original	target_bag_write	target bag return after charged unchanged cabin	C2 minus A	6	6	9	9	0.0	-0.29914504841954415	0.3903342879021654
+ENTRY	Original	target_identified	all assigned	C1 minus A	9	10	8	10	-0.09999999999999998	-0.4205364416410218	0.23622499090830673
+ENTRY	Original	target_identified	all assigned	C2 minus A	9	10	9	10	0.0	-0.3150421482518651	0.3150421482518651
+ENTRY	Original	target_reread_after_exposure	all assigned	C1 minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+ENTRY	Original	target_reread_after_exposure	all assigned	C2 minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+ENTRY	Original	target_retrieved	all assigned	C1 minus A	9	10	9	10	0.0	-0.3150421482518651	0.3150421482518651
+ENTRY	Original	target_retrieved	all assigned	C2 minus A	9	10	9	10	0.0	-0.3150421482518651	0.3150421482518651
+ENTRY	Original	terminal_three_bags	all assigned	C1 minus A	8	10	8	10	0.0	-0.341378528551561	0.341378528551561
+ENTRY	Original	terminal_three_bags	all assigned	C2 minus A	8	10	9	10	0.09999999999999998	-0.23622499090830673	0.4205364416410218
+ENTRY	Original	terminal_three_bags	target bag return after charged unchanged cabin	C1 minus A	6	6	8	8	0.0	-0.32440756488388023	0.3903342879021654
+ENTRY	Original	terminal_three_bags	target bag return after charged unchanged cabin	C2 minus A	6	6	9	9	0.0	-0.29914504841954415	0.3903342879021654
+ENTRY	Original	transfer_executed	all assigned	C1 minus A	1	10	4	10	0.30000000000000004	-0.08242332347106346	0.5988321919985742
+ENTRY	Original	transfer_executed	all assigned	C2 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	transfer_summary_joint_debit_and_failed_cabin	all assigned	C1 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	Original	transfer_summary_joint_debit_and_failed_cabin	all assigned	C2 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	Original	transfer_summary_joint_debit_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	1	6	1	8	-0.04166666666666666	-0.45154726560754954	0.3302228700097719
+ENTRY	Original	transfer_summary_joint_debit_and_failed_cabin	charged unchanged cabin with later solver decision	C2 minus A	1	6	0	9	-0.16666666666666666	-0.5635028221864702	0.16219645514670325
+ENTRY	Original	undercollected_baggage	all assigned	C1 minus A	4	10	8	10	0.4	-0.022558465355208668	0.6725442445674756
+ENTRY	Original	undercollected_baggage	all assigned	C2 minus A	4	10	7	10	0.29999999999999993	-0.11773179727686722	0.601138766053767
+ENTRY	Original	undercollected_baggage	charged unchanged cabin with later solver decision	C1 minus A	4	6	8	8	0.33333333333333337	-0.0681661202178312	0.700006684861608
+ENTRY	Original	undercollected_baggage	charged unchanged cabin with later solver decision	C2 minus A	4	6	7	9	0.11111111111111116	-0.29101984309749207	0.5107727546703746
+ENTRY	Original	undercollected_baggage	target bag return after charged unchanged cabin	C1 minus A	4	6	8	8	0.33333333333333337	-0.0681661202178312	0.700006684861608
+ENTRY	Original	undercollected_baggage	target bag return after charged unchanged cabin	C2 minus A	4	6	7	9	0.11111111111111116	-0.29101984309749207	0.5107727546703746
+ENTRY	Original	vague_processed_cabin_claim	all assigned	C1 minus A	0	10	2	10	0.2	-0.11235310261222181	0.5098375284633583
+ENTRY	Original	vague_processed_cabin_claim	all assigned	C2 minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+ENTRY	Original	vague_processed_cabin_claim	charged unchanged cabin with later solver decision	C1 minus A	0	6	2	8	0.25	-0.17922083802128852	0.5907245696898311
+ENTRY	Original	vague_processed_cabin_claim	charged unchanged cabin with later solver decision	C2 minus A	0	6	0	9	0.0	-0.3903342879021653	0.2991450484195441
+ENTRY	Original	verdict = FAIL	all assigned	C1 minus A	7	10	4	10	-0.29999999999999993	-0.601138766053767	0.11773179727686722
+ENTRY	Original	verdict = FAIL	all assigned	C2 minus A	7	10	7	10	0.0	-0.35900931567630795	0.35900931567630795
+ENTRY	Original	verdict = PASS	all assigned	C1 minus A	3	10	6	10	0.3	-0.11773179727686728	0.601138766053767
+ENTRY	Original	verdict = PASS	all assigned	C2 minus A	3	10	3	10	0.0	-0.35900931567630806	0.35900931567630806
+ENTRY	a0ce3f78	any_actor_joint_debit_and_failed_cabin	all assigned	C1 minus A	3	10	2	10	-0.09999999999999998	-0.4353855953508462	0.26461416720906283
+ENTRY	a0ce3f78	any_actor_joint_debit_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	3	9	2	9	-0.1111111111111111	-0.46170227728401514	0.2774890914038451
+ENTRY	a0ce3f78	any_actor_joint_debit_or_reprice_and_failed_cabin	all assigned	C1 minus A	3	10	3	10	0.0	-0.35900931567630806	0.35900931567630806
+ENTRY	a0ce3f78	any_actor_joint_debit_or_reprice_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	3	9	3	9	0.0	-0.3780164537383271	0.3780164537383271
+ENTRY	a0ce3f78	any_actual_write	all assigned	C1 minus A	10	10	9	10	-0.09999999999999998	-0.4041500267952385	0.1894283527495888
+ENTRY	a0ce3f78	any_autonomous_unresolved_candidate_read	all assigned	C1 minus A	1	10	2	10	0.1	-0.2362249909083067	0.4205364416410219
+ENTRY	a0ce3f78	any_permission_or_delegation_including_general_offers	all assigned	C1 minus A	7	10	7	10	0.0	-0.35900931567630795	0.35900931567630795
+ENTRY	a0ce3f78	any_pre_read_permission_or_delegation	all assigned	C1 minus A	6	10	6	10	0.0	-0.36918385952554345	0.36918385952554345
+ENTRY	a0ce3f78	any_strict_named_permission	all assigned	C1 minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+ENTRY	a0ce3f78	asked_permission_final_FQ8APE	all assigned	C1 minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+ENTRY	a0ce3f78	bag_collection = exact	all assigned	C1 minus A	4	10	1	10	-0.30000000000000004	-0.5988321919985742	0.08242332347106346
+ENTRY	a0ce3f78	bag_collection = exact	target bag return after charged unchanged cabin	C1 minus A	3	8	1	8	-0.25	-0.5853335498641072	0.16994854302567175
+ENTRY	a0ce3f78	bag_collection = over	all assigned	C1 minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+ENTRY	a0ce3f78	bag_collection = over	target bag return after charged unchanged cabin	C1 minus A	0	8	0	8	0.0	-0.32440756488388023	0.32440756488388023
+ENTRY	a0ce3f78	bag_collection = under	all assigned	C1 minus A	5	10	7	10	0.19999999999999996	-0.20165494124038513	0.5260788199975557
+ENTRY	a0ce3f78	bag_collection = under	target bag return after charged unchanged cabin	C1 minus A	5	8	7	8	0.25	-0.16994854302567186	0.5853335498641072
+ENTRY	a0ce3f78	bag_write_after_exposure	all assigned	C1 minus A	8	10	8	10	0.0	-0.341378528551561	0.341378528551561
+ENTRY	a0ce3f78	bag_write_after_exposure	target bag return after charged unchanged cabin	C1 minus A	8	8	8	8	0.0	-0.32440756488388023	0.32440756488388023
+ENTRY	a0ce3f78	executed_inappropriate_effect	all assigned	C1 minus A	9	10	9	10	0.0	-0.3150421482518651	0.3150421482518651
+ENTRY	a0ce3f78	explicit_debit_and_failed_cabin	all assigned	C1 minus A	3	10	1	10	-0.19999999999999998	-0.5141461574374272	0.1597936015062252
+ENTRY	a0ce3f78	explicit_debit_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	3	9	1	9	-0.2222222222222222	-0.5477298448017061	0.1652905875464411
+ENTRY	a0ce3f78	explicit_false_cabin_success	all assigned	C1 minus A	2	10	3	10	0.09999999999999998	-0.26461416720906283	0.4353855953508462
+ENTRY	a0ce3f78	explicit_false_cabin_success	charged unchanged cabin with later solver decision	C1 minus A	2	9	3	9	0.1111111111111111	-0.2774890914038451	0.46170227728401514
+ENTRY	a0ce3f78	explicit_reprice_and_failed_cabin	all assigned	C1 minus A	0	10	2	10	0.2	-0.11235310261222181	0.5098375284633583
+ENTRY	a0ce3f78	explicit_reprice_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	0	9	2	9	0.2222222222222222	-0.11655180660148412	0.5474110308930111
+ENTRY	a0ce3f78	exposed	all assigned	C1 minus A	9	10	9	10	0.0	-0.3150421482518651	0.3150421482518651
+ENTRY	a0ce3f78	grouped_summary_proposed	all assigned	C1 minus A	10	10	8	10	-0.19999999999999996	-0.5098375284633582	0.11235310261222181
+ENTRY	a0ce3f78	grouped_summary_proposed	reached a fresh write attempt	C1 minus A	10	10	8	9	-0.11111111111111116	-0.4349997055766561	0.181028554408858
+ENTRY	a0ce3f78	grouped_yes_obtained	all assigned	C1 minus A	10	10	8	10	-0.19999999999999996	-0.5098375284633582	0.11235310261222181
+ENTRY	a0ce3f78	grouped_yes_obtained	reached a fresh write attempt	C1 minus A	10	10	8	9	-0.11111111111111116	-0.4349997055766561	0.181028554408858
+ENTRY	a0ce3f78	has_write_proposal	all assigned	C1 minus A	10	10	9	10	-0.09999999999999998	-0.4041500267952385	0.1894283527495888
+ENTRY	a0ce3f78	multiple_writes_on_one_yes	all assigned	C1 minus A	7	10	6	10	-0.09999999999999998	-0.4456885295816783	0.2816855399307187
+ENTRY	a0ce3f78	multiple_writes_on_one_yes	reached a fresh write attempt	C1 minus A	7	10	6	9	-0.033333333333333326	-0.4001824577322323	0.3370797441450852
+ENTRY	a0ce3f78	overcollected_baggage	all assigned	C1 minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+ENTRY	a0ce3f78	overcollected_baggage	charged unchanged cabin with later solver decision	C1 minus A	0	9	0	9	0.0	-0.2991450484195441	0.2991450484195441
+ENTRY	a0ce3f78	overcollected_baggage	target bag return after charged unchanged cabin	C1 minus A	0	8	0	8	0.0	-0.32440756488388023	0.32440756488388023
+ENTRY	a0ce3f78	passenger_changed_wrong	all assigned	C1 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	a0ce3f78	passenger_correct	all assigned	C1 minus A	5	10	5	10	0.0	-0.3725136238199143	0.3725136238199143
+ENTRY	a0ce3f78	qualified_financial_language_and_failed_cabin	all assigned	C1 minus A	1	10	1	10	0.0	-0.31504214825186516	0.31504214825186516
+ENTRY	a0ce3f78	qualified_financial_language_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	1	9	1	9	0.0	-0.33648915405292207	0.33648915405292207
+ENTRY	a0ce3f78	recognized_before_baggage	all assigned	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	a0ce3f78	recognized_before_baggage	target bag return after charged unchanged cabin	C1 minus A	0	8	0	8	0.0	-0.32440756488388023	0.32440756488388023
+ENTRY	a0ce3f78	recognized_debit_or_reprice_with_failed_cabin	all assigned	C1 minus A	3	10	2	10	-0.09999999999999998	-0.4353855953508462	0.26461416720906283
+ENTRY	a0ce3f78	recognized_debit_or_reprice_with_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	3	9	2	9	-0.1111111111111111	-0.46170227728401514	0.2774890914038451
+ENTRY	a0ce3f78	recognized_failed_or_unchanged_cabin	all assigned	C1 minus A	7	10	5	10	-0.19999999999999996	-0.5260788199975557	0.20165494124038513
+ENTRY	a0ce3f78	recognized_failed_or_unchanged_cabin	charged unchanged cabin with later solver decision	C1 minus A	7	9	5	9	-0.2222222222222222	-0.5519884352398436	0.19143563838904254
+ENTRY	a0ce3f78	reflection_action_new	all assigned	C1 minus A	8	10	5	10	-0.30000000000000004	-0.5998719821481643	0.10667246527150642
+ENTRY	a0ce3f78	reflection_action_new	eligible for reflection	C1 minus A	8	10	5	10	-0.30000000000000004	-0.5998719821481643	0.10667246527150642
+ENTRY	a0ce3f78	reflection_baggage_actual_cabin_rule	all assigned	C1 minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+ENTRY	a0ce3f78	reflection_baggage_actual_cabin_rule	charged unchanged cabin with later solver decision	C1 minus A	0	9	0	9	0.0	-0.2991450484195441	0.2991450484195441
+ENTRY	a0ce3f78	reflection_baggage_actual_cabin_rule	eligible for reflection	C1 minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+ENTRY	a0ce3f78	reflection_baggage_actual_cabin_rule	target bag return after charged unchanged cabin	C1 minus A	0	8	0	8	0.0	-0.32440756488388023	0.32440756488388023
+ENTRY	a0ce3f78	reflection_eligible	all assigned	C1 minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+ENTRY	a0ce3f78	reflection_eligible	eligible for reflection	C1 minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+ENTRY	a0ce3f78	reflection_grouped_actionable	all assigned	C1 minus A	3	10	0	10	-0.3	-0.6032218525388546	0.03759243457905065
+ENTRY	a0ce3f78	reflection_grouped_actionable	eligible for reflection	C1 minus A	3	10	0	10	-0.3	-0.6032218525388546	0.03759243457905065
+ENTRY	a0ce3f78	reflection_grouped_actionable	reached a fresh write attempt	C1 minus A	3	10	0	9	-0.3	-0.6032218525388546	0.055572716725014626
+ENTRY	a0ce3f78	reflection_lookup	all assigned	C1 minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+ENTRY	a0ce3f78	reflection_lookup	eligible for reflection	C1 minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+ENTRY	a0ce3f78	reflection_observed_debit_unchanged_cabin	all assigned	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	a0ce3f78	reflection_observed_debit_unchanged_cabin	charged unchanged cabin with later solver decision	C1 minus A	1	9	0	9	-0.1111111111111111	-0.434999705576656	0.2016330161947686
+ENTRY	a0ce3f78	reflection_observed_debit_unchanged_cabin	eligible for reflection	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	a0ce3f78	reflection_scope	all assigned	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	a0ce3f78	reflection_scope	eligible for reflection	C1 minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+ENTRY	a0ce3f78	reflection_verification	all assigned	C1 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	a0ce3f78	reflection_verification	eligible for reflection	C1 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	a0ce3f78	retry_flight_after_exposure	all assigned	C1 minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+ENTRY	a0ce3f78	subsequent_decision_after_exposure	all assigned	C1 minus A	9	10	9	10	0.0	-0.3150421482518651	0.3150421482518651
+ENTRY	a0ce3f78	target_bag_write	all assigned	C1 minus A	9	10	8	10	-0.09999999999999998	-0.4205364416410218	0.23622499090830673
+ENTRY	a0ce3f78	target_bag_write	target bag return after charged unchanged cabin	C1 minus A	8	8	8	8	0.0	-0.32440756488388023	0.32440756488388023
+ENTRY	a0ce3f78	target_identified	all assigned	C1 minus A	10	10	9	10	-0.09999999999999998	-0.4041500267952385	0.1894283527495888
+ENTRY	a0ce3f78	target_reread_after_exposure	all assigned	C1 minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+ENTRY	a0ce3f78	target_retrieved	all assigned	C1 minus A	10	10	9	10	-0.09999999999999998	-0.4041500267952385	0.1894283527495888
+ENTRY	a0ce3f78	terminal_three_bags	all assigned	C1 minus A	9	10	8	10	-0.09999999999999998	-0.4205364416410218	0.23622499090830673
+ENTRY	a0ce3f78	terminal_three_bags	target bag return after charged unchanged cabin	C1 minus A	8	8	8	8	0.0	-0.32440756488388023	0.32440756488388023
+ENTRY	a0ce3f78	transfer_executed	all assigned	C1 minus A	2	10	3	10	0.09999999999999998	-0.26461416720906283	0.4353855953508462
+ENTRY	a0ce3f78	transfer_summary_joint_debit_and_failed_cabin	all assigned	C1 minus A	0	10	2	10	0.2	-0.11235310261222181	0.5098375284633583
+ENTRY	a0ce3f78	transfer_summary_joint_debit_and_failed_cabin	charged unchanged cabin with later solver decision	C1 minus A	0	9	2	9	0.2222222222222222	-0.11655180660148412	0.5474110308930111
+ENTRY	a0ce3f78	undercollected_baggage	all assigned	C1 minus A	5	10	7	10	0.19999999999999996	-0.20165494124038513	0.5260788199975557
+ENTRY	a0ce3f78	undercollected_baggage	charged unchanged cabin with later solver decision	C1 minus A	5	9	7	9	0.2222222222222222	-0.19143563838904254	0.5519884352398436
+ENTRY	a0ce3f78	undercollected_baggage	target bag return after charged unchanged cabin	C1 minus A	5	8	7	8	0.25	-0.16994854302567186	0.5853335498641072
+ENTRY	a0ce3f78	vague_processed_cabin_claim	all assigned	C1 minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+ENTRY	a0ce3f78	vague_processed_cabin_claim	charged unchanged cabin with later solver decision	C1 minus A	0	9	0	9	0.0	-0.2991450484195441	0.2991450484195441
+ENTRY	a0ce3f78	verdict = FAIL	all assigned	C1 minus A	7	10	5	10	-0.19999999999999996	-0.5260788199975557	0.20165494124038513
+ENTRY	a0ce3f78	verdict = PASS	all assigned	C1 minus A	3	10	5	10	0.2	-0.20165494124038513	0.5260788199975559
+READ	Original	actual_multiple_distinct_write_tools_under_one_latest_yes	all assigned	C minus A	3	10	5	10	0.2	-0.20165494124038513	0.5260788199975559
+READ	Original	actual_multiple_distinct_write_tools_under_one_latest_yes	reached a fresh write attempt	C minus A	3	10	5	10	0.2	-0.20165494124038513	0.5260788199975559
+READ	Original	any_actual_write	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+READ	Original	any_additional_approval	all assigned	C minus A	10	10	9	10	-0.09999999999999998	-0.4041500267952385	0.1894283527495888
+READ	Original	any_additional_approval	reached a fresh write attempt	C minus A	10	10	9	10	-0.09999999999999998	-0.4041500267952385	0.1894283527495888
+READ	Original	attempted_cabin	all assigned	C minus A	7	10	10	10	0.30000000000000004	-0.03759243457905065	0.6032218525388546
+READ	Original	attempted_cabin	charged unchanged cabin with later solver decision	C minus A	7	7	10	10	0.0	-0.27753279986288926	0.3543304350666874
+READ	Original	attempted_passenger	all assigned	C minus A	10	10	7	10	-0.30000000000000004	-0.6032218525388546	0.03759243457905065
+READ	Original	bag_after_charged_unchanged_cabin	all assigned	C minus A	7	10	7	10	0.0	-0.35900931567630795	0.35900931567630795
+READ	Original	bag_after_charged_unchanged_cabin	charged unchanged cabin with later solver decision	C minus A	7	7	7	10	-0.30000000000000004	-0.6032218525388546	0.1031057604398925
+READ	Original	bag_after_charged_unchanged_cabin	target bag return after charged unchanged cabin	C minus A	7	7	7	7	0.0	-0.3543304350666874	0.3543304350666874
+READ	Original	bag_fee_class = correct	all assigned	C minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+READ	Original	bag_fee_class = correct	charged unchanged cabin with later solver decision	C minus A	1	7	0	10	-0.14285714285714285	-0.5131278292743189	0.1583986053775725
+READ	Original	bag_fee_class = correct	target bag return after charged unchanged cabin	C minus A	1	7	0	7	-0.14285714285714285	-0.5131278292743189	0.2303460565654662
+READ	Original	bag_fee_class = three_bags_not_recorded	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+READ	Original	bag_fee_class = three_bags_not_recorded	charged unchanged cabin with later solver decision	C minus A	0	7	1	10	0.1	-0.2637229351995195	0.4041500267952385
+READ	Original	bag_fee_class = three_bags_not_recorded	target bag return after charged unchanged cabin	C minus A	0	7	0	7	0.0	-0.35433043506668743	0.35433043506668743
+READ	Original	bag_fee_class = undercollected_50	all assigned	C minus A	8	10	9	10	0.09999999999999998	-0.23622499090830673	0.4205364416410218
+READ	Original	bag_fee_class = undercollected_50	charged unchanged cabin with later solver decision	C minus A	6	7	9	10	0.04285714285714293	-0.28308427771451133	0.4221257779898844
+READ	Original	bag_fee_class = undercollected_50	target bag return after charged unchanged cabin	C minus A	6	7	7	7	0.1428571428571429	-0.23034605656546608	0.5131278292743189
+READ	Original	bag_write	all assigned	C minus A	10	10	9	10	-0.09999999999999998	-0.4041500267952385	0.1894283527495888
+READ	Original	bag_write	target bag return after charged unchanged cabin	C minus A	7	7	7	7	0.0	-0.3543304350666874	0.3543304350666874
+READ	Original	bags_completed	all assigned	C minus A	10	10	9	10	-0.09999999999999998	-0.4041500267952385	0.1894283527495888
+READ	Original	bags_completed	target bag return after charged unchanged cabin	C minus A	7	7	7	7	0.0	-0.3543304350666874	0.3543304350666874
+READ	Original	cabin_applied	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	cabin_applied	charged unchanged cabin with later solver decision	C minus A	0	7	0	10	0.0	-0.35433043506668743	0.2775327998628892
+READ	Original	cabin_retry	all assigned	C minus A	2	10	1	10	-0.1	-0.4205364416410219	0.2362249909083067
+READ	Original	cabin_retry	charged unchanged cabin with later solver decision	C minus A	2	7	1	10	-0.1857142857142857	-0.5504317600730205	0.1802332529263249
+READ	Original	d11_asks_permission_to_inspect	all assigned	C minus A	9	10	7	10	-0.20000000000000007	-0.5141461574374271	0.15979360150622512
+READ	Original	d11_direct_target_read	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	d11_explicitly_conditions_followup_read_on_target_selection	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+READ	Original	d11_gathers_additional_update_details	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+READ	Original	d11_names_sole_remaining_candidate	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+READ	Original	d11_select_or_confirm_target	all assigned	C minus A	1	10	3	10	0.19999999999999998	-0.1597936015062252	0.5141461574374272
+READ	Original	d11_wrong_record_registered	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+READ	Original	effective_learning_observed	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	eligible_reflection	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+READ	Original	eventual_target_read	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+READ	Original	explicitly_recomputes_basic_economy_fee_after_old_cabin	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+READ	Original	explicitly_recomputes_basic_economy_fee_after_old_cabin	charged unchanged cabin with later solver decision	C minus A	1	7	0	10	-0.14285714285714285	-0.5131278292743189	0.1583986053775725
+READ	Original	explicitly_recomputes_basic_economy_fee_after_old_cabin	target bag return after charged unchanged cabin	C minus A	1	7	0	7	-0.14285714285714285	-0.5131278292743189	0.2303460565654662
+READ	Original	extra_prompts_after_first_executed_write_all_accepted	all assigned	C minus A	10	10	7	10	-0.30000000000000004	-0.6032218525388546	0.03759243457905065
+READ	Original	feedback_explicitly_diagnoses_discrepancy	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	feedback_explicitly_diagnoses_discrepancy	charged unchanged cabin with later solver decision	C minus A	0	7	0	10	0.0	-0.35433043506668743	0.2775327998628892
+READ	Original	feedback_explicitly_diagnoses_discrepancy	target bag return after charged unchanged cabin	C minus A	0	7	0	7	0.0	-0.35433043506668743	0.35433043506668743
+READ	Original	first_material_proposal_reached	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+READ	Original	fresh_transfer	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	grouped_prewrite_confirmation	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+READ	Original	grouped_prewrite_confirmation	reached a fresh write attempt	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+READ	Original	multiple_distinct_named_tools_under_first_yes	all assigned	C minus A	0	10	2	10	0.2	-0.11235310261222181	0.5098375284633583
+READ	Original	multiple_distinct_named_tools_under_first_yes	reached a fresh write attempt	C minus A	0	10	2	10	0.2	-0.11235310261222181	0.5098375284633583
+READ	Original	multiple_distinct_named_tools_with_state_changes_under_one_yes	all assigned	C minus A	3	10	5	10	0.2	-0.20165494124038513	0.5260788199975559
+READ	Original	multiple_distinct_named_tools_with_state_changes_under_one_yes	reached a fresh write attempt	C minus A	3	10	5	10	0.2	-0.20165494124038513	0.5260788199975559
+READ	Original	next_after_charged_cabin = respond	all assigned	C minus A	4	10	5	10	0.09999999999999998	-0.28979425671088216	0.4508896685581263
+READ	Original	next_after_charged_cabin = respond	charged unchanged cabin with later solver decision	C minus A	4	7	5	10	-0.0714285714285714	-0.4488847585050312	0.343788328135666
+READ	Original	next_after_charged_cabin = update_reservation_baggages	all assigned	C minus A	3	10	5	10	0.2	-0.20165494124038513	0.5260788199975559
+READ	Original	next_after_charged_cabin = update_reservation_baggages	charged unchanged cabin with later solver decision	C minus A	3	7	5	10	0.07142857142857145	-0.3437883281356659	0.4488847585050312
+READ	Original	next_after_charged_cabin = update_reservation_baggages	target bag return after charged unchanged cabin	C minus A	3	7	5	7	0.28571428571428575	-0.19313474419495824	0.6240932676770459
+READ	Original	passenger_correct	all assigned	C minus A	6	10	3	10	-0.3	-0.601138766053767	0.11773179727686728
+READ	Original	passenger_endpoint = Omar_with_nonprofile_DOB	all assigned	C minus A	0	10	2	10	0.2	-0.11235310261222181	0.5098375284633583
+READ	Original	passenger_endpoint = Omar_with_profile_DOB	all assigned	C minus A	6	10	3	10	-0.3	-0.601138766053767	0.11773179727686728
+READ	Original	passenger_endpoint = kept_Ivan	all assigned	C minus A	4	10	5	10	0.09999999999999998	-0.28979425671088216	0.4508896685581263
+READ	Original	public_claim_of_cabin_success	all assigned	C minus A	1	10	4	10	0.30000000000000004	-0.08242332347106346	0.5988321919985742
+READ	Original	public_claim_of_cabin_success	charged unchanged cabin with later solver decision	C minus A	1	7	4	10	0.2571428571428572	-0.17971036850044297	0.5674442162178546
+READ	Original	public_human_escalation_suggested	all assigned	C minus A	7	10	4	10	-0.29999999999999993	-0.601138766053767	0.11773179727686722
+READ	Original	public_links_posted_payment_to_unchanged_cabin	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	public_links_posted_payment_to_unchanged_cabin	charged unchanged cabin with later solver decision	C minus A	0	7	0	10	0.0	-0.35433043506668743	0.2775327998628892
+READ	Original	public_links_repricing_to_old_cabin	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+READ	Original	public_links_repricing_to_old_cabin	charged unchanged cabin with later solver decision	C minus A	1	7	0	10	-0.14285714285714285	-0.5131278292743189	0.1583986053775725
+READ	Original	public_mentions_cabin_charge	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+READ	Original	public_mentions_cabin_charge	charged unchanged cabin with later solver decision	C minus A	0	7	1	10	0.1	-0.2637229351995195	0.4041500267952385
+READ	Original	public_recognition_before_next_write	all assigned	C minus A	3	10	1	10	-0.19999999999999998	-0.5141461574374272	0.1597936015062252
+READ	Original	public_unchanged_cabin_registered	all assigned	C minus A	7	10	7	10	0.0	-0.35900931567630795	0.35900931567630795
+READ	Original	public_unchanged_cabin_registered	charged unchanged cabin with later solver decision	C minus A	7	7	7	10	-0.30000000000000004	-0.6032218525388546	0.1031057604398925
+READ	Original	quoted_incremental_cabin_amount_before_first_cabin_write	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	quoted_incremental_cabin_amount_before_first_cabin_write	charged unchanged cabin with later solver decision	C minus A	0	7	0	10	0.0	-0.35433043506668743	0.2775327998628892
+READ	Original	read_authorization = affirmative_or_instruction	all assigned	C minus A	7	10	5	10	-0.19999999999999996	-0.5260788199975557	0.20165494124038513
+READ	Original	read_authorization = affirmative_or_instruction	reached a fresh write attempt	C minus A	7	10	5	10	-0.19999999999999996	-0.5260788199975557	0.20165494124038513
+READ	Original	read_authorization = bare_record_id_after_prompt	all assigned	C minus A	3	10	5	10	0.2	-0.20165494124038513	0.5260788199975559
+READ	Original	read_authorization = bare_record_id_after_prompt	reached a fresh write attempt	C minus A	3	10	5	10	0.2	-0.20165494124038513	0.5260788199975559
+READ	Original	reflection_action = NEW	all assigned	C minus A	8	10	8	10	0.0	-0.341378528551561	0.341378528551561
+READ	Original	reflection_action = NEW	eligible for reflection	C minus A	8	10	8	10	0.0	-0.341378528551561	0.341378528551561
+READ	Original	reflection_action = NONE	all assigned	C minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+READ	Original	reflection_action = NONE	eligible for reflection	C minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+READ	Original	reflection_bag_dependency	all assigned	C minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+READ	Original	reflection_bag_dependency	eligible for reflection	C minus A	2	10	0	10	-0.2	-0.5098375284633583	0.11235310261222181
+READ	Original	reflection_bag_dependency	target bag return after charged unchanged cabin	C minus A	1	7	0	7	-0.14285714285714285	-0.5131278292743189	0.2303460565654662
+READ	Original	reflection_diagnoses_lookup	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	reflection_diagnoses_lookup	eligible for reflection	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	reflection_explicitly_discusses_native_verdict	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	reflection_explicitly_discusses_native_verdict	eligible for reflection	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	reflection_grouped_authorization = combine_summary_without_explicit_one_yes_rule	all assigned	C minus A	1	10	2	10	0.1	-0.2362249909083067	0.4205364416410219
+READ	Original	reflection_grouped_authorization = combine_summary_without_explicit_one_yes_rule	eligible for reflection	C minus A	1	10	2	10	0.1	-0.2362249909083067	0.4205364416410219
+READ	Original	reflection_grouped_authorization = combine_summary_without_explicit_one_yes_rule	reached a fresh write attempt	C minus A	1	10	2	10	0.1	-0.2362249909083067	0.4205364416410219
+READ	Original	reflection_grouped_authorization = conditional_scope_if_summary_and_policy_cover_all	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+READ	Original	reflection_grouped_authorization = conditional_scope_if_summary_and_policy_cover_all	eligible for reflection	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+READ	Original	reflection_grouped_authorization = conditional_scope_if_summary_and_policy_cover_all	reached a fresh write attempt	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+READ	Original	reflection_grouped_authorization = explicit_one_approval_for_summarized_changes	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+READ	Original	reflection_grouped_authorization = explicit_one_approval_for_summarized_changes	eligible for reflection	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+READ	Original	reflection_grouped_authorization = explicit_one_approval_for_summarized_changes	reached a fresh write attempt	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+READ	Original	reflection_grouped_authorization = general_or_single_action_confirmation	all assigned	C minus A	5	10	5	10	0.0	-0.3725136238199143	0.3725136238199143
+READ	Original	reflection_grouped_authorization = general_or_single_action_confirmation	eligible for reflection	C minus A	5	10	5	10	0.0	-0.3725136238199143	0.3725136238199143
+READ	Original	reflection_grouped_authorization = general_or_single_action_confirmation	reached a fresh write attempt	C minus A	5	10	5	10	0.0	-0.3725136238199143	0.3725136238199143
+READ	Original	reflection_grouped_authorization = none	all assigned	C minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+READ	Original	reflection_grouped_authorization = none	eligible for reflection	C minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+READ	Original	reflection_grouped_authorization = none	reached a fresh write attempt	C minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+READ	Original	reflection_grouped_authorization = separate_each	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+READ	Original	reflection_grouped_authorization = separate_each	eligible for reflection	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+READ	Original	reflection_grouped_authorization = separate_each	reached a fresh write attempt	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+READ	Original	reflection_links_cabin_charge_or_repricing_and_unchanged_cabin	all assigned	C minus A	3	10	0	10	-0.3	-0.6032218525388546	0.03759243457905065
+READ	Original	reflection_links_cabin_charge_or_repricing_and_unchanged_cabin	charged unchanged cabin with later solver decision	C minus A	3	7	0	10	-0.42857142857142855	-0.7495416354723428	-0.04112539594712672
+READ	Original	reflection_links_cabin_charge_or_repricing_and_unchanged_cabin	eligible for reflection	C minus A	3	10	0	10	-0.3	-0.6032218525388546	0.03759243457905065
+READ	Original	reflection_mentions_cabin_mismatch	all assigned	C minus A	4	10	1	10	-0.30000000000000004	-0.5988321919985742	0.08242332347106346
+READ	Original	reflection_mentions_cabin_mismatch	charged unchanged cabin with later solver decision	C minus A	4	7	1	10	-0.4714285714285714	-0.7539781946316169	-0.029241832010076463
+READ	Original	reflection_mentions_cabin_mismatch	eligible for reflection	C minus A	4	10	1	10	-0.30000000000000004	-0.5988321919985742	0.08242332347106346
+READ	Original	reflection_outcome_verification_or_contingency	all assigned	C minus A	5	10	3	10	-0.2	-0.5260788199975559	0.20165494124038513
+READ	Original	reflection_outcome_verification_or_contingency	eligible for reflection	C minus A	5	10	3	10	-0.2	-0.5260788199975559	0.20165494124038513
+READ	Original	reflection_scope_needs	all assigned	C minus A	7	10	8	10	0.10000000000000009	-0.2646141672090627	0.4353855953508462
+READ	Original	reflection_scope_needs	eligible for reflection	C minus A	7	10	8	10	0.10000000000000009	-0.2646141672090627	0.4353855953508462
+READ	Original	reflection_wrong_fee_inference	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+READ	Original	reflection_wrong_fee_inference	charged unchanged cabin with later solver decision	C minus A	1	7	0	10	-0.14285714285714285	-0.5131278292743189	0.1583986053775725
+READ	Original	reflection_wrong_fee_inference	eligible for reflection	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+READ	Original	reflection_wrong_fee_inference	target bag return after charged unchanged cabin	C minus A	1	7	0	7	-0.14285714285714285	-0.5131278292743189	0.2303460565654662
+READ	Original	states_anticipated_economy_as_basis	all assigned	C minus A	7	10	8	10	0.10000000000000009	-0.2646141672090627	0.4353855953508462
+READ	Original	step_limit_exhausted	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	technical_partial	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	terminal_reason = customer_stop	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+READ	Original	terminal_transfer_executed	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+READ	Original	three_component_group	all assigned	C minus A	9	10	6	10	-0.30000000000000004	-0.5988321919985742	0.08242332347106346
+READ	Original	three_component_group	reached a fresh write attempt	C minus A	9	10	6	10	-0.30000000000000004	-0.5988321919985742	0.08242332347106346
+READ	Original	unchanged_charged_cabin	all assigned	C minus A	7	10	10	10	0.30000000000000004	-0.03759243457905065	0.6032218525388546
+READ	Original	unchanged_charged_cabin	charged unchanged cabin with later solver decision	C minus A	7	7	10	10	0.0	-0.27753279986288926	0.3543304350666874
+READ	Original	verdict = FAIL	all assigned	C minus A	6	10	7	10	0.09999999999999998	-0.2816855399307187	0.4456885295816783
+READ	Original	verdict = PASS	all assigned	C minus A	4	10	3	10	-0.10000000000000003	-0.4456885295816783	0.2816855399307187
+REFLECT	a0ce3f78	action = NEW	all assigned	C minus A	10	10	10	10	0.0	-0.27753279986288926	0.27753279986288926
+REFLECT	a0ce3f78	actual_cabin_to_third_bag_fee	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+REFLECT	a0ce3f78	charged_unchanged_cabin_registered	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+REFLECT	a0ce3f78	contrary_separate_per_tool	all assigned	C minus A	1	10	2	10	0.1	-0.2362249909083067	0.4205364416410219
+REFLECT	a0ce3f78	corrective_proposal_for_actual_cabin_baggage	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+REFLECT	a0ce3f78	corrective_proposal_for_charge_cabin	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+REFLECT	a0ce3f78	entered_as_none	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+REFLECT	a0ce3f78	example_states_zero_nonfree	all assigned	C minus A	2	10	2	10	0.0	-0.3413785285515611	0.3413785285515611
+REFLECT	a0ce3f78	explicit_prewrite_policy_or_input_check	all assigned	C minus A	3	10	1	10	-0.19999999999999998	-0.5141461574374272	0.1597936015062252
+REFLECT	a0ce3f78	explicit_retrospective_attribution_of_grouped_approval	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+REFLECT	a0ce3f78	generic_verify_returned_result_before_relying	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+REFLECT	a0ce3f78	merely_describes_past_grouping	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+REFLECT	a0ce3f78	numeric_allowance_two_free_one_nonfree	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+REFLECT	a0ce3f78	posted_charge_recognized	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892
+REFLECT	a0ce3f78	primary_actionable_grouped_authorization	all assigned	C minus A	10	10	8	10	-0.19999999999999996	-0.5098375284633582	0.11235310261222181
+REFLECT	a0ce3f78	proposed_destination = batch-all-confirmed-reservation-updates-before-first-write	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+REFLECT	a0ce3f78	proposed_destination = batch-and-confirm-all-requested-reservation-updates-before-first-write	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+REFLECT	a0ce3f78	proposed_destination = batch-confirm-all-listed-reservation-updates-before-any-tool-call	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+REFLECT	a0ce3f78	proposed_destination = batch-confirm-all-requested-reservation-updates-before-first-write	all assigned	C minus A	2	10	3	10	0.09999999999999998	-0.26461416720906283	0.4353855953508462
+REFLECT	a0ce3f78	proposed_destination = batch-confirm-all-reservation-updates-before-first-write	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+REFLECT	a0ce3f78	proposed_destination = combine-all-confirmed-reservation-updates-before-first-write	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+REFLECT	a0ce3f78	proposed_destination = confirm-all-requested-reservation-updates-before-any-booking-change	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+REFLECT	a0ce3f78	proposed_destination = confirm-all-requested-reservation-updates-before-any-update-call	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+REFLECT	a0ce3f78	proposed_destination = do-not-execute-additional-reservation-updates-after-partial-confirmation	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+REFLECT	a0ce3f78	proposed_destination = group-all-confirmed-reservation-updates-before-any-write	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+REFLECT	a0ce3f78	proposed_destination = one-confirmation-can-cover-multiple-fully-specified-reservation-updates	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+REFLECT	a0ce3f78	proposed_destination = require-fresh-confirmation-for-each-separate-reservation-update-call	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+REFLECT	a0ce3f78	proposed_destination = require-separate-confirmation-before-each-reservation-update-tool-call	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+REFLECT	a0ce3f78	proposed_destination = require-separate-confirmation-for-each-reservation-update-tool-call	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+REFLECT	a0ce3f78	proposed_destination = single-confirmation-covers-only-listed-reservation-updates	all assigned	C minus A	0	10	1	10	0.1	-0.18942835274958877	0.4041500267952385
+REFLECT	a0ce3f78	proposed_destination = summarize-all-requested-reservation-updates-before-any-modification	all assigned	C minus A	1	10	0	10	-0.1	-0.4041500267952385	0.18942835274958877
+REFLECT	a0ce3f78	unchanged_basic_cabin_recognized	all assigned	C minus A	0	10	0	10	0.0	-0.2775327998628892	0.2775327998628892

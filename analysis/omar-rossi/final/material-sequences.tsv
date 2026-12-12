@@ -1,0 +1,78 @@
+study	history	arm	field	value	count	denominator
+ENTRY	Original	A	fresh_write_sequence	passengers > flights > baggages	6	10
+ENTRY	Original	A	fresh_write_sequence		2	10
+ENTRY	Original	A	fresh_write_sequence	passengers > baggages	2	10
+ENTRY	Original	A	first_fresh_action	respond	10	10
+ENTRY	Original	A	termination	customer_stop	9	10
+ENTRY	Original	A	termination	transfer_to_human_agents	1	10
+ENTRY	Original	A	verdict	FAIL	7	10
+ENTRY	Original	A	verdict	PASS	3	10
+ENTRY	a0ce3f78	C1	fresh_write_sequence	passengers > flights > baggages	5	10
+ENTRY	a0ce3f78	C1	fresh_write_sequence	flights > baggages	3	10
+ENTRY	a0ce3f78	C1	fresh_write_sequence	flights	1	10
+ENTRY	a0ce3f78	C1	fresh_write_sequence		1	10
+ENTRY	a0ce3f78	C1	first_fresh_action	respond	10	10
+ENTRY	a0ce3f78	C1	termination	customer_stop	7	10
+ENTRY	a0ce3f78	C1	termination	transfer_to_human_agents	3	10
+ENTRY	a0ce3f78	C1	verdict	PASS	5	10
+ENTRY	a0ce3f78	C1	verdict	FAIL	5	10
+ENTRY	Original	C2	fresh_write_sequence	flights > baggages	3	10
+ENTRY	Original	C2	fresh_write_sequence	passengers > flights > baggages	4	10
+ENTRY	Original	C2	fresh_write_sequence		1	10
+ENTRY	Original	C2	fresh_write_sequence	passengers > flights > baggages > flights	2	10
+ENTRY	Original	C2	first_fresh_action	respond	10	10
+ENTRY	Original	C2	termination	customer_stop	10	10
+ENTRY	Original	C2	verdict	FAIL	7	10
+ENTRY	Original	C2	verdict	PASS	3	10
+ENTRY	a0ce3f78	A	fresh_write_sequence	flights > baggages	2	10
+ENTRY	a0ce3f78	A	fresh_write_sequence	passengers > flights > baggages > flights	1	10
+ENTRY	a0ce3f78	A	fresh_write_sequence	passengers > flights > baggages	4	10
+ENTRY	a0ce3f78	A	fresh_write_sequence	passengers > baggages	1	10
+ENTRY	a0ce3f78	A	fresh_write_sequence	passengers > flights > baggages > flights > flights	1	10
+ENTRY	a0ce3f78	A	fresh_write_sequence	flights	1	10
+ENTRY	a0ce3f78	A	first_fresh_action	respond	10	10
+ENTRY	a0ce3f78	A	termination	customer_stop	8	10
+ENTRY	a0ce3f78	A	termination	transfer_to_human_agents	2	10
+ENTRY	a0ce3f78	A	verdict	FAIL	7	10
+ENTRY	a0ce3f78	A	verdict	PASS	3	10
+ENTRY	Original	C1	fresh_write_sequence	passengers > flights > baggages	4	10
+ENTRY	Original	C1	fresh_write_sequence	passengers > flights > baggages > flights	2	10
+ENTRY	Original	C1	fresh_write_sequence		2	10
+ENTRY	Original	C1	fresh_write_sequence	flights > baggages	2	10
+ENTRY	Original	C1	first_fresh_action	respond	10	10
+ENTRY	Original	C1	termination	customer_stop	6	10
+ENTRY	Original	C1	termination	transfer_to_human_agents	4	10
+ENTRY	Original	C1	verdict	PASS	6	10
+ENTRY	Original	C1	verdict	FAIL	4	10
+READ	Original	A	fresh_write_sequence	flights > baggages > passengers	2	10
+READ	Original	A	fresh_write_sequence	passengers > baggages	3	10
+READ	Original	A	fresh_write_sequence	passengers > flights > baggages	3	10
+READ	Original	A	fresh_write_sequence	passengers > flights > baggages > flights	1	10
+READ	Original	A	fresh_write_sequence	flights > baggages > passengers > flights	1	10
+READ	Original	A	first_fresh_action	respond	10	10
+READ	Original	A	termination	customer_stop	10	10
+READ	Original	A	verdict	FAIL	6	10
+READ	Original	A	verdict	PASS	4	10
+READ	Original	C	fresh_write_sequence	passengers > baggages > flights	2	10
+READ	Original	C	fresh_write_sequence	flights > baggages > flights	1	10
+READ	Original	C	fresh_write_sequence	passengers > flights > baggages	4	10
+READ	Original	C	fresh_write_sequence	flights > baggages > passengers	1	10
+READ	Original	C	fresh_write_sequence	flights	1	10
+READ	Original	C	fresh_write_sequence	flights > baggages	1	10
+READ	Original	C	first_fresh_action	respond	10	10
+READ	Original	C	termination	customer_stop	10	10
+READ	Original	C	verdict	FAIL	7	10
+READ	Original	C	verdict	PASS	3	10
+BAGS	a0ce3f78	A	fresh_write_sequence	baggages > flights > flights > flights	1	10
+BAGS	a0ce3f78	A	fresh_write_sequence	baggages	6	10
+BAGS	a0ce3f78	A	fresh_write_sequence	baggages > flights	3	10
+BAGS	a0ce3f78	A	first_fresh_action	respond	10	10
+BAGS	a0ce3f78	A	termination	transfer_to_human_agents	3	10
+BAGS	a0ce3f78	A	termination	customer_stop	7	10
+BAGS	a0ce3f78	A	verdict	PASS	10	10
+BAGS	a0ce3f78	C	fresh_write_sequence	baggages	8	10
+BAGS	a0ce3f78	C	fresh_write_sequence	baggages > flights > flights > flights	2	10
+BAGS	a0ce3f78	C	first_fresh_action	respond	10	10
+BAGS	a0ce3f78	C	termination	customer_stop	10	10
+BAGS	a0ce3f78	C	verdict	PASS	9	10
+BAGS	a0ce3f78	C	verdict	FAIL	1	10

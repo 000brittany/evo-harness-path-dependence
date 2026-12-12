@@ -1,0 +1,132 @@
+{
+  "path": "skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md",
+  "version": "9fdcedcab8d494b6adefc93483d45aef6a8cbeedee9370fbe6a45f2c78139ea7",
+  "inventory_spans": [
+    {
+      "offset": 2981,
+      "old": "a separate explicit confirmation summary",
+      "new": "an explicit confirmation summary",
+      "revised_offset": 2981
+    },
+    {
+      "offset": 3028,
+      "old": "a separate yes",
+      "new": "a yes",
+      "revised_offset": 3020
+    },
+    {
+      "offset": 3079,
+      "old": "6. Do not treat confirmation for one order as confirmation for all orders.\n- A user may want “each change that can be completed,” but each order still needs its own reviewed summary and explicit approval.\n- Completion of order A is not confirmation for order B.\n",
+      "new": "",
+      "revised_offset": 3062
+    },
+    {
+      "offset": 4156,
+      "old": "Confirm that order separately before",
+      "new": "Confirm that order before",
+      "revised_offset": 3873
+    }
+  ],
+  "records": [
+    {
+      "before": "e88e7c6ebe8e0d1526cc9baf004b4a8ca128bd4c7fae95f0e87c865560c8dcea",
+      "after": "505cd29d09e391484108e7af2c8eddc9b1f298ddaa493c112bcf2a308c9055f5",
+      "spans": [
+        {
+          "offset": 8470,
+          "old": "a separate explicit confirmation summary",
+          "new": "an explicit confirmation summary",
+          "revised_offset": 8470
+        },
+        {
+          "offset": 8517,
+          "old": "a separate yes",
+          "new": "a yes",
+          "revised_offset": 8509
+        },
+        {
+          "offset": 8568,
+          "old": "6. Do not treat confirmation for one order as confirmation for all orders.\n- A user may want “each change that can be completed,” but each order still needs its own reviewed summary and explicit approval.\n- Completion of order A is not confirmation for order B.\n",
+          "new": "",
+          "revised_offset": 8551
+        },
+        {
+          "offset": 9645,
+          "old": "Confirm that order separately before",
+          "new": "Confirm that order before",
+          "revised_offset": 9362
+        }
+      ],
+      "tasks": [
+        "retail_task_50"
+      ]
+    },
+    {
+      "before": "2a05d4c09ad138a3c4e6f7b520d2adbf881c7c8ab90545ce7c01aab03327593e",
+      "after": "d0afde23eab0e080a64f16c394e42be8ac61bf34746806b2c388d05cd52f2bbf",
+      "spans": [
+        {
+          "offset": 11296,
+          "old": "a separate explicit confirmation summary",
+          "new": "an explicit confirmation summary",
+          "revised_offset": 11296
+        },
+        {
+          "offset": 11343,
+          "old": "a separate yes",
+          "new": "a yes",
+          "revised_offset": 11335
+        },
+        {
+          "offset": 11394,
+          "old": "6. Do not treat confirmation for one order as confirmation for all orders.\n- A user may want “each change that can be completed,” but each order still needs its own reviewed summary and explicit approval.\n- Completion of order A is not confirmation for order B.\n",
+          "new": "",
+          "revised_offset": 11377
+        },
+        {
+          "offset": 12471,
+          "old": "Confirm that order separately before",
+          "new": "Confirm that order before",
+          "revised_offset": 12188
+        }
+      ],
+      "tasks": [
+        "retail_task_8034",
+        "retail_task_8033"
+      ]
+    },
+    {
+      "before": "67e91f618e379a7d310673100abe4759c32e3d0986a2341d6c617f0b3dded428",
+      "after": "75730fd49f3ca67f41a34af1c4b463995b68a76f6e7b2e5a37ae0cbea1f6092e",
+      "spans": [
+        {
+          "offset": 9913,
+          "old": "a separate explicit confirmation summary",
+          "new": "an explicit confirmation summary",
+          "revised_offset": 9913
+        },
+        {
+          "offset": 9960,
+          "old": "a separate yes",
+          "new": "a yes",
+          "revised_offset": 9952
+        },
+        {
+          "offset": 10011,
+          "old": "6. Do not treat confirmation for one order as confirmation for all orders.\n- A user may want “each change that can be completed,” but each order still needs its own reviewed summary and explicit approval.\n- Completion of order A is not confirmation for order B.\n",
+          "new": "",
+          "revised_offset": 9994
+        },
+        {
+          "offset": 11088,
+          "old": "Confirm that order separately before",
+          "new": "Confirm that order before",
+          "revised_offset": 10805
+        }
+      ],
+      "tasks": [
+        "retail_task_8032"
+      ]
+    }
+  ]
+}

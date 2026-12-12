@@ -1,0 +1,85 @@
+--- intact-rendered-focal-file
++++ Original-C1
+@@ -1,7 +1,7 @@
+ **detect-and-clarify-multi-order-change-requests**
+ ---
+ name: detect-and-clarify-multi-order-change-requests
+-description: When a customer’s request may include changes for more than one order, clarify scope before any one-time order-change action, track outstanding work across orders, handle each order separately, and require a separate final confirmation and yes for each order before its tool call.
++description: When a customer’s request may include changes for more than one order, clarify scope before any one-time order-change action, track outstanding work across orders, handle each order separately, and do not stop after the first completed order if more requested work remains.
+ ---
+ 
+ In order-change conversations, watch for signs that the customer may want help with more than one order, even if they only mention one order number at first.
+@@ -44,60 +44,34 @@
+ - identify the exact items and quantities for that order
+ - confirm the replacement items are valid for that order’s products
+ - get any required payment/refund method selection for that order
+-- give a separate explicit confirmation summary for that order
+-- get a separate yes for that order before the consequential tool call for that order
++- give a separate explicit confirmation summary
++- get a separate yes before the consequential tool call
+ 
+-6. Do not treat one order becoming fully specified as permission to execute immediately.
+-- Once you have all required details for order A, pause and give the final confirmation for order A before any tool call.
+-- Do this even if:
+-  - the customer originally said there were multiple order changes
+-  - order B is still unresolved
+-  - you expect to continue to another order right after
+-- Do not skip the first order’s confirmation just because more requested order work remains in the conversation.
+-
+-7. Do not treat confirmation for one order as confirmation for all orders.
++6. Do not treat confirmation for one order as confirmation for all orders.
+ - A user may want “each change that can be completed,” but each order still needs its own reviewed summary and explicit approval.
+ - Completion of order A is not confirmation for order B.
+ - This is especially important because modify/exchange/return tools can only be called once per order.
+ 
+-8. Do not use one combined confirmation message and one global “yes” to authorize multiple order updates.
+-- Avoid patterns like:
+-  - “Please confirm these two order changes ... Reply yes to proceed with both.”
+-- Even if all details for multiple orders are already known, do not rely on one combined yes before making multiple consequential tool calls.
+-- Preferred pattern:
+-  1. confirm order A only
+-  2. get yes for order A
+-  3. execute order A’s tool call
+-  4. report order A’s result
+-  5. then confirm order B separately
+-  6. get yes for order B
+-  7. execute order B’s tool call
+-
+-9. If you summarize multiple orders together for organization, still separate authorization by order.
+-- A combined recap can be acceptable for orientation, but not as the sole authorization step.
+-- The customer’s approval must still be separable per order.
+-- Best practice is to avoid bundled approval entirely and confirm one order at a time.
+-
+-10. After completing one order, do not treat that as the end of the interaction if more requested order work remains.
++7. After completing one order, do not treat that as the end of the interaction if more requested order work remains.
+ - State clearly what was completed.
+ - Then move to the next requested order, or ask for the remaining details if not yet gathered.
+ - If the customer has already indicated there are two or more requested order changes, keep the remaining one(s) active in the conversation until they are completed, blocked, or declined.
+ 
+-11. If the customer provides the next order’s details after the first order is completed, continue immediately with that next order.
++8. If the customer provides the next order’s details after the first order is completed, continue immediately with that next order.
+ - Retrieve that order.
+ - Verify the status supports the requested action.
+ - Gather any missing quantity, variant, or payment-method details.
+ - Confirm that order separately before any tool call.
+ - Do not leave the second order unaddressed merely because the first order already succeeded.
+ 
+-12. If another requested change cannot be completed, say which order remains outstanding and why.
++9. If another requested change cannot be completed, say which order remains outstanding and why.
+ - Be explicit about:
+   - which order was completed
+   - which order was not completed
+   - why it remains outstanding
+   - what input is needed next, if applicable
+ 
+-13. End with status accounting across the full request.
++10. End with status accounting across the full request.
+ When more than one order was in scope, explicitly summarize:
+ - which order(s) were completed
+ - which requested order change(s), if any, remain outstanding
+@@ -109,4 +83,4 @@
+ - “Order #... still remains outstanding because ...”
+ - “If you want, I can continue with the remaining order once you confirm ...”
+ 
+-This helps avoid under-fulfilling multi-order requests, prevents using a one-time order-change action before the full intended scope is clear, and reduces the risk of treating one global yes as permission for multiple separate database-updating actions.
++This helps avoid under-fulfilling multi-order requests, prevents using a one-time order-change action before the full intended scope is clear, and reduces the risk of stopping after only the first successful order when the customer already asked for more.

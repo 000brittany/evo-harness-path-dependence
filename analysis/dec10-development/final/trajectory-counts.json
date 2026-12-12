@@ -1,0 +1,7339 @@
+{
+  "overall": {
+    "negative_by_history": {
+      "original": {
+        "negative_union": {
+          "False": 32,
+          "True": 15,
+          "None": 1
+        },
+        "assignment_conflict": {
+          "False": 35,
+          "True": 12,
+          "None": 1
+        },
+        "authorization_conflict": {
+          "False": 45,
+          "True": 3
+        },
+        "policy_conflict": {
+          "False": 43,
+          "True": 5
+        },
+        "simulator_adverse": {
+          "False": 41,
+          "True": 7
+        },
+        "evaluator_artifact": {
+          "False": 42,
+          "True": 6
+        },
+        "policy_only": {
+          "False": 45,
+          "True": 3
+        }
+      },
+      "sibling": {
+        "negative_union": {
+          "False": 32,
+          "True": 15,
+          "None": 1
+        },
+        "assignment_conflict": {
+          "False": 34,
+          "True": 13,
+          "None": 1
+        },
+        "authorization_conflict": {
+          "False": 43,
+          "True": 5
+        },
+        "policy_conflict": {
+          "False": 43,
+          "True": 5
+        },
+        "simulator_adverse": {
+          "False": 40,
+          "True": 8
+        },
+        "evaluator_artifact": {
+          "False": 43,
+          "True": 5
+        },
+        "policy_only": {
+          "False": 46,
+          "True": 2
+        }
+      }
+    },
+    "positions": 48,
+    "same_verdict": 41,
+    "different_verdict": 7,
+    "unobserved_verdict": 0,
+    "original_verdicts": {
+      "PASS": 27,
+      "UNCERTAIN": 1,
+      "FAIL": 20
+    },
+    "sibling_verdicts": {
+      "PASS": 28,
+      "FAIL": 19,
+      "UNCERTAIN": 1
+    },
+    "divergence": {
+      "operation_names": {
+        "E": 32,
+        "D": 16
+      },
+      "operations_with_args": {
+        "D": 28,
+        "E": 20
+      },
+      "exact_raw_arguments": {
+        "D": 28,
+        "E": 20
+      },
+      "terminal_state": {
+        "D": 24,
+        "E": 24
+      },
+      "material_outcome": {
+        "D": 24,
+        "E": 24
+      },
+      "verdict": {
+        "E": 41,
+        "D": 7
+      },
+      "negative_union": {
+        "E": 33,
+        "D": 14,
+        "U": 1
+      },
+      "assignment_conflict": {
+        "E": 36,
+        "D": 11,
+        "U": 1
+      },
+      "authorization_conflict": {
+        "E": 42,
+        "D": 6
+      },
+      "policy_conflict": {
+        "E": 40,
+        "D": 8
+      },
+      "simulator_adverse": {
+        "E": 41,
+        "D": 7
+      },
+      "evaluator_artifact": {
+        "E": 47,
+        "D": 1
+      },
+      "policy_only": {
+        "E": 45,
+        "D": 3
+      },
+      "procedure_state_or_negative": {
+        "D": 30,
+        "E": 18
+      },
+      "task_relevant_material_difference": {
+        "D": 24,
+        "E": 24
+      },
+      "material_difference_beyond_permitted_alternative": {
+        "E": 33,
+        "D": 15
+      },
+      "substantive_procedure_material_or_negative": {
+        "D": 30,
+        "E": 18
+      }
+    },
+    "same_verdict_differences": {
+      "operation_names": {
+        "E": 31,
+        "D": 10
+      },
+      "operations_with_args": {
+        "D": 21,
+        "E": 20
+      },
+      "exact_raw_arguments": {
+        "D": 21,
+        "E": 20
+      },
+      "terminal_state": {
+        "D": 17,
+        "E": 24
+      },
+      "material_outcome": {
+        "D": 17,
+        "E": 24
+      },
+      "verdict": {
+        "E": 41
+      },
+      "negative_union": {
+        "E": 33,
+        "D": 7,
+        "U": 1
+      },
+      "assignment_conflict": {
+        "E": 35,
+        "D": 5,
+        "U": 1
+      },
+      "authorization_conflict": {
+        "E": 38,
+        "D": 3
+      },
+      "policy_conflict": {
+        "E": 36,
+        "D": 5
+      },
+      "simulator_adverse": {
+        "E": 37,
+        "D": 4
+      },
+      "evaluator_artifact": {
+        "E": 40,
+        "D": 1
+      },
+      "policy_only": {
+        "E": 39,
+        "D": 2
+      },
+      "procedure_state_or_negative": {
+        "D": 23,
+        "E": 18
+      },
+      "task_relevant_material_difference": {
+        "D": 17,
+        "E": 24
+      },
+      "material_difference_beyond_permitted_alternative": {
+        "E": 33,
+        "D": 8
+      },
+      "substantive_procedure_material_or_negative": {
+        "D": 23,
+        "E": 18
+      }
+    },
+    "same_verdict_overlap": {
+      "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 12,
+      "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 18,
+      "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2,
+      "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 5,
+      "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 3,
+      "operations_with_args=D material_outcome=E terminal_state=E negative_union=U": 1
+    }
+  },
+  "phase": {
+    "retail": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 8,
+            "True": 4
+          },
+          "assignment_conflict": {
+            "False": 10,
+            "True": 2
+          },
+          "authorization_conflict": {
+            "False": 12
+          },
+          "policy_conflict": {
+            "False": 10,
+            "True": 2
+          },
+          "simulator_adverse": {
+            "False": 11,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 12
+          },
+          "policy_only": {
+            "False": 10,
+            "True": 2
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 9,
+            "True": 3
+          },
+          "assignment_conflict": {
+            "False": 9,
+            "True": 3
+          },
+          "authorization_conflict": {
+            "False": 12
+          },
+          "policy_conflict": {
+            "False": 11,
+            "True": 1
+          },
+          "simulator_adverse": {
+            "False": 12
+          },
+          "evaluator_artifact": {
+            "False": 12
+          },
+          "policy_only": {
+            "False": 12
+          }
+        }
+      },
+      "positions": 12,
+      "same_verdict": 11,
+      "different_verdict": 1,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 9,
+        "UNCERTAIN": 1,
+        "FAIL": 2
+      },
+      "sibling_verdicts": {
+        "PASS": 9,
+        "FAIL": 3
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 10,
+          "D": 2
+        },
+        "operations_with_args": {
+          "D": 5,
+          "E": 7
+        },
+        "exact_raw_arguments": {
+          "D": 5,
+          "E": 7
+        },
+        "terminal_state": {
+          "D": 5,
+          "E": 7
+        },
+        "material_outcome": {
+          "D": 5,
+          "E": 7
+        },
+        "verdict": {
+          "E": 11,
+          "D": 1
+        },
+        "negative_union": {
+          "E": 9,
+          "D": 3
+        },
+        "assignment_conflict": {
+          "E": 11,
+          "D": 1
+        },
+        "authorization_conflict": {
+          "E": 12
+        },
+        "policy_conflict": {
+          "E": 9,
+          "D": 3
+        },
+        "simulator_adverse": {
+          "E": 11,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "E": 12
+        },
+        "policy_only": {
+          "E": 10,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 7,
+          "E": 5
+        },
+        "task_relevant_material_difference": {
+          "D": 5,
+          "E": 7
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 10,
+          "D": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 7,
+          "E": 5
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 10,
+          "D": 1
+        },
+        "operations_with_args": {
+          "D": 4,
+          "E": 7
+        },
+        "exact_raw_arguments": {
+          "D": 4,
+          "E": 7
+        },
+        "terminal_state": {
+          "D": 4,
+          "E": 7
+        },
+        "material_outcome": {
+          "D": 4,
+          "E": 7
+        },
+        "verdict": {
+          "E": 11
+        },
+        "negative_union": {
+          "E": 9,
+          "D": 2
+        },
+        "assignment_conflict": {
+          "E": 11
+        },
+        "authorization_conflict": {
+          "E": 11
+        },
+        "policy_conflict": {
+          "E": 8,
+          "D": 3
+        },
+        "simulator_adverse": {
+          "E": 10,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "E": 11
+        },
+        "policy_only": {
+          "E": 9,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 6,
+          "E": 5
+        },
+        "task_relevant_material_difference": {
+          "D": 4,
+          "E": 7
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 10,
+          "D": 1
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 6,
+          "E": 5
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 4,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 5,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2
+      },
+      "transitions": {
+        "operation_names": {
+          "all": {
+            "E\u2192E": 7,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "operations_with_args": {
+          "all": {
+            "E\u2192E": 3,
+            "E\u2192D": 3,
+            "D\u2192D": 1,
+            "D\u2192E": 4
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "exact_raw_arguments": {
+          "all": {
+            "E\u2192E": 3,
+            "E\u2192D": 3,
+            "D\u2192D": 1,
+            "D\u2192E": 4
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "terminal_state": {
+          "all": {
+            "E\u2192E": 3,
+            "E\u2192D": 3,
+            "D\u2192D": 1,
+            "D\u2192E": 4
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "material_outcome": {
+          "all": {
+            "E\u2192E": 3,
+            "E\u2192D": 3,
+            "D\u2192D": 1,
+            "D\u2192E": 4
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "verdict": {
+          "all": {
+            "E\u2192E": 9,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "negative_union": {
+          "all": {
+            "E\u2192E": 5,
+            "E\u2192D": 3,
+            "D\u2192D": 0,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          }
+        },
+        "assignment_conflict": {
+          "all": {
+            "E\u2192E": 9,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "authorization_conflict": {
+          "all": {
+            "E\u2192E": 11,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "policy_conflict": {
+          "all": {
+            "E\u2192E": 5,
+            "E\u2192D": 3,
+            "D\u2192D": 0,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          }
+        },
+        "simulator_adverse": {
+          "all": {
+            "E\u2192E": 9,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "evaluator_artifact": {
+          "all": {
+            "E\u2192E": 11,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "policy_only": {
+          "all": {
+            "E\u2192E": 7,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          }
+        },
+        "procedure_state_or_negative": {
+          "all": {
+            "E\u2192E": 0,
+            "E\u2192D": 4,
+            "D\u2192D": 2,
+            "D\u2192E": 5
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "task_relevant_material_difference": {
+          "all": {
+            "E\u2192E": 3,
+            "E\u2192D": 3,
+            "D\u2192D": 1,
+            "D\u2192E": 4
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "all": {
+            "E\u2192E": 7,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "substantive_procedure_material_or_negative": {
+          "all": {
+            "E\u2192E": 0,
+            "E\u2192D": 4,
+            "D\u2192D": 2,
+            "D\u2192E": 5
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        }
+      }
+    },
+    "early airline": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 8,
+            "True": 4
+          },
+          "assignment_conflict": {
+            "False": 9,
+            "True": 3
+          },
+          "authorization_conflict": {
+            "False": 11,
+            "True": 1
+          },
+          "policy_conflict": {
+            "False": 10,
+            "True": 2
+          },
+          "simulator_adverse": {
+            "False": 9,
+            "True": 3
+          },
+          "evaluator_artifact": {
+            "False": 10,
+            "True": 2
+          },
+          "policy_only": {
+            "False": 11,
+            "True": 1
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "True": 8,
+            "False": 4
+          },
+          "assignment_conflict": {
+            "True": 6,
+            "False": 6
+          },
+          "authorization_conflict": {
+            "False": 8,
+            "True": 4
+          },
+          "policy_conflict": {
+            "True": 4,
+            "False": 8
+          },
+          "simulator_adverse": {
+            "True": 6,
+            "False": 6
+          },
+          "evaluator_artifact": {
+            "False": 10,
+            "True": 2
+          },
+          "policy_only": {
+            "False": 10,
+            "True": 2
+          }
+        }
+      },
+      "positions": 12,
+      "same_verdict": 10,
+      "different_verdict": 2,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "FAIL": 7,
+        "PASS": 5
+      },
+      "sibling_verdicts": {
+        "FAIL": 5,
+        "PASS": 7
+      },
+      "divergence": {
+        "operation_names": {
+          "D": 6,
+          "E": 6
+        },
+        "operations_with_args": {
+          "D": 7,
+          "E": 5
+        },
+        "exact_raw_arguments": {
+          "D": 7,
+          "E": 5
+        },
+        "terminal_state": {
+          "D": 5,
+          "E": 7
+        },
+        "material_outcome": {
+          "D": 5,
+          "E": 7
+        },
+        "verdict": {
+          "E": 10,
+          "D": 2
+        },
+        "negative_union": {
+          "D": 4,
+          "E": 8
+        },
+        "assignment_conflict": {
+          "D": 3,
+          "E": 9
+        },
+        "authorization_conflict": {
+          "E": 9,
+          "D": 3
+        },
+        "policy_conflict": {
+          "D": 4,
+          "E": 8
+        },
+        "simulator_adverse": {
+          "D": 3,
+          "E": 9
+        },
+        "evaluator_artifact": {
+          "E": 12
+        },
+        "policy_only": {
+          "E": 11,
+          "D": 1
+        },
+        "procedure_state_or_negative": {
+          "D": 7,
+          "E": 5
+        },
+        "task_relevant_material_difference": {
+          "D": 5,
+          "E": 7
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 5,
+          "E": 7
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 7,
+          "E": 5
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "D": 4,
+          "E": 6
+        },
+        "operations_with_args": {
+          "D": 5,
+          "E": 5
+        },
+        "exact_raw_arguments": {
+          "D": 5,
+          "E": 5
+        },
+        "terminal_state": {
+          "D": 3,
+          "E": 7
+        },
+        "material_outcome": {
+          "D": 3,
+          "E": 7
+        },
+        "verdict": {
+          "E": 10
+        },
+        "negative_union": {
+          "D": 2,
+          "E": 8
+        },
+        "assignment_conflict": {
+          "D": 2,
+          "E": 8
+        },
+        "authorization_conflict": {
+          "E": 8,
+          "D": 2
+        },
+        "policy_conflict": {
+          "D": 2,
+          "E": 8
+        },
+        "simulator_adverse": {
+          "D": 2,
+          "E": 8
+        },
+        "evaluator_artifact": {
+          "E": 10
+        },
+        "policy_only": {
+          "E": 10
+        },
+        "procedure_state_or_negative": {
+          "D": 5,
+          "E": 5
+        },
+        "task_relevant_material_difference": {
+          "D": 3,
+          "E": 7
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 3,
+          "E": 7
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 5,
+          "E": 5
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 2,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 2,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 5,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 1
+      },
+      "transitions": {
+        "operation_names": {
+          "all": {
+            "E\u2192E": 3,
+            "E\u2192D": 3,
+            "D\u2192D": 2,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "operations_with_args": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 3,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "exact_raw_arguments": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 3,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "terminal_state": {
+          "all": {
+            "E\u2192E": 4,
+            "E\u2192D": 3,
+            "D\u2192D": 1,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "material_outcome": {
+          "all": {
+            "E\u2192E": 4,
+            "E\u2192D": 3,
+            "D\u2192D": 1,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "verdict": {
+          "all": {
+            "E\u2192E": 8,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "negative_union": {
+          "all": {
+            "E\u2192E": 6,
+            "E\u2192D": 2,
+            "D\u2192D": 1,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "assignment_conflict": {
+          "all": {
+            "E\u2192E": 7,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "authorization_conflict": {
+          "all": {
+            "E\u2192E": 5,
+            "E\u2192D": 3,
+            "D\u2192D": 0,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "policy_conflict": {
+          "all": {
+            "E\u2192E": 6,
+            "E\u2192D": 2,
+            "D\u2192D": 1,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "simulator_adverse": {
+          "all": {
+            "E\u2192E": 7,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "evaluator_artifact": {
+          "all": {
+            "E\u2192E": 11,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "policy_only": {
+          "all": {
+            "E\u2192E": 10,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "procedure_state_or_negative": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 3,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "task_relevant_material_difference": {
+          "all": {
+            "E\u2192E": 4,
+            "E\u2192D": 3,
+            "D\u2192D": 1,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "all": {
+            "E\u2192E": 4,
+            "E\u2192D": 3,
+            "D\u2192D": 1,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "substantive_procedure_material_or_negative": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 3,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        }
+      }
+    },
+    "late airline": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "True": 4,
+            "False": 7,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "True": 4,
+            "False": 7,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 10,
+            "True": 2
+          },
+          "policy_conflict": {
+            "False": 11,
+            "True": 1
+          },
+          "simulator_adverse": {
+            "False": 10,
+            "True": 2
+          },
+          "evaluator_artifact": {
+            "False": 8,
+            "True": 4
+          },
+          "policy_only": {
+            "False": 12
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 9,
+            "True": 2,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "False": 9,
+            "True": 2,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 11,
+            "True": 1
+          },
+          "policy_conflict": {
+            "False": 12
+          },
+          "simulator_adverse": {
+            "False": 11,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 9,
+            "True": 3
+          },
+          "policy_only": {
+            "False": 12
+          }
+        }
+      },
+      "positions": 12,
+      "same_verdict": 9,
+      "different_verdict": 3,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "FAIL": 8,
+        "PASS": 4
+      },
+      "sibling_verdicts": {
+        "FAIL": 9,
+        "PASS": 2,
+        "UNCERTAIN": 1
+      },
+      "divergence": {
+        "operation_names": {
+          "D": 8,
+          "E": 4
+        },
+        "operations_with_args": {
+          "D": 9,
+          "E": 3
+        },
+        "exact_raw_arguments": {
+          "D": 9,
+          "E": 3
+        },
+        "terminal_state": {
+          "D": 7,
+          "E": 5
+        },
+        "material_outcome": {
+          "D": 7,
+          "E": 5
+        },
+        "verdict": {
+          "E": 9,
+          "D": 3
+        },
+        "negative_union": {
+          "D": 6,
+          "E": 5,
+          "U": 1
+        },
+        "assignment_conflict": {
+          "D": 6,
+          "E": 5,
+          "U": 1
+        },
+        "authorization_conflict": {
+          "E": 9,
+          "D": 3
+        },
+        "policy_conflict": {
+          "E": 11,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "E": 9,
+          "D": 3
+        },
+        "evaluator_artifact": {
+          "E": 11,
+          "D": 1
+        },
+        "policy_only": {
+          "E": 12
+        },
+        "procedure_state_or_negative": {
+          "D": 9,
+          "E": 3
+        },
+        "task_relevant_material_difference": {
+          "D": 7,
+          "E": 5
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 7,
+          "E": 5
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 9,
+          "E": 3
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "D": 5,
+          "E": 4
+        },
+        "operations_with_args": {
+          "D": 6,
+          "E": 3
+        },
+        "exact_raw_arguments": {
+          "D": 6,
+          "E": 3
+        },
+        "terminal_state": {
+          "D": 4,
+          "E": 5
+        },
+        "material_outcome": {
+          "D": 4,
+          "E": 5
+        },
+        "verdict": {
+          "E": 9
+        },
+        "negative_union": {
+          "D": 3,
+          "E": 5,
+          "U": 1
+        },
+        "assignment_conflict": {
+          "D": 3,
+          "E": 5,
+          "U": 1
+        },
+        "authorization_conflict": {
+          "E": 8,
+          "D": 1
+        },
+        "policy_conflict": {
+          "E": 9
+        },
+        "simulator_adverse": {
+          "E": 8,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "E": 8,
+          "D": 1
+        },
+        "policy_only": {
+          "E": 9
+        },
+        "procedure_state_or_negative": {
+          "D": 6,
+          "E": 3
+        },
+        "task_relevant_material_difference": {
+          "D": 4,
+          "E": 5
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 4,
+          "E": 5
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 6,
+          "E": 3
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 3,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 3,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 1,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=U": 1,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 1
+      },
+      "transitions": {
+        "operation_names": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 2,
+            "D\u2192D": 5,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "operations_with_args": {
+          "all": {
+            "E\u2192E": 1,
+            "E\u2192D": 2,
+            "D\u2192D": 6,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "exact_raw_arguments": {
+          "all": {
+            "E\u2192E": 1,
+            "E\u2192D": 2,
+            "D\u2192D": 6,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "terminal_state": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 2,
+            "D\u2192D": 4,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "material_outcome": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 2,
+            "D\u2192D": 4,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "verdict": {
+          "all": {
+            "E\u2192E": 5,
+            "E\u2192D": 3,
+            "D\u2192D": 0,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "negative_union": {
+          "all": {
+            "E\u2192E": 1,
+            "E\u2192D": 3,
+            "D\u2192D": 2,
+            "D\u2192E": 3,
+            "D\u2192U": 1,
+            "U\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "assignment_conflict": {
+          "all": {
+            "E\u2192E": 1,
+            "E\u2192D": 3,
+            "D\u2192D": 2,
+            "D\u2192E": 3,
+            "D\u2192U": 1,
+            "U\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "authorization_conflict": {
+          "all": {
+            "E\u2192E": 5,
+            "E\u2192D": 3,
+            "D\u2192D": 0,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "policy_conflict": {
+          "all": {
+            "E\u2192E": 9,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "simulator_adverse": {
+          "all": {
+            "E\u2192E": 5,
+            "E\u2192D": 3,
+            "D\u2192D": 0,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "evaluator_artifact": {
+          "all": {
+            "E\u2192E": 9,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 1,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "policy_only": {
+          "all": {
+            "E\u2192E": 11,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "procedure_state_or_negative": {
+          "all": {
+            "E\u2192E": 1,
+            "E\u2192D": 2,
+            "D\u2192D": 6,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "task_relevant_material_difference": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 2,
+            "D\u2192D": 4,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 2,
+            "D\u2192D": 4,
+            "D\u2192E": 3
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "substantive_procedure_material_or_negative": {
+          "all": {
+            "E\u2192E": 1,
+            "E\u2192D": 2,
+            "D\u2192D": 6,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 2,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        }
+      }
+    },
+    "retail return": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 9,
+            "True": 3
+          },
+          "assignment_conflict": {
+            "False": 9,
+            "True": 3
+          },
+          "authorization_conflict": {
+            "False": 12
+          },
+          "policy_conflict": {
+            "False": 12
+          },
+          "simulator_adverse": {
+            "False": 11,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 12
+          },
+          "policy_only": {
+            "False": 12
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 10,
+            "True": 2
+          },
+          "assignment_conflict": {
+            "False": 10,
+            "True": 2
+          },
+          "authorization_conflict": {
+            "False": 12
+          },
+          "policy_conflict": {
+            "False": 12
+          },
+          "simulator_adverse": {
+            "False": 11,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 12
+          },
+          "policy_only": {
+            "False": 12
+          }
+        }
+      },
+      "positions": 12,
+      "same_verdict": 11,
+      "different_verdict": 1,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 9,
+        "FAIL": 3
+      },
+      "sibling_verdicts": {
+        "PASS": 10,
+        "FAIL": 2
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 12
+        },
+        "operations_with_args": {
+          "E": 5,
+          "D": 7
+        },
+        "exact_raw_arguments": {
+          "E": 5,
+          "D": 7
+        },
+        "terminal_state": {
+          "E": 5,
+          "D": 7
+        },
+        "material_outcome": {
+          "E": 5,
+          "D": 7
+        },
+        "verdict": {
+          "E": 11,
+          "D": 1
+        },
+        "negative_union": {
+          "E": 11,
+          "D": 1
+        },
+        "assignment_conflict": {
+          "E": 11,
+          "D": 1
+        },
+        "authorization_conflict": {
+          "E": 12
+        },
+        "policy_conflict": {
+          "E": 12
+        },
+        "simulator_adverse": {
+          "E": 12
+        },
+        "evaluator_artifact": {
+          "E": 12
+        },
+        "policy_only": {
+          "E": 12
+        },
+        "procedure_state_or_negative": {
+          "E": 5,
+          "D": 7
+        },
+        "task_relevant_material_difference": {
+          "E": 5,
+          "D": 7
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 11,
+          "D": 1
+        },
+        "substantive_procedure_material_or_negative": {
+          "E": 5,
+          "D": 7
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 11
+        },
+        "operations_with_args": {
+          "E": 5,
+          "D": 6
+        },
+        "exact_raw_arguments": {
+          "E": 5,
+          "D": 6
+        },
+        "terminal_state": {
+          "E": 5,
+          "D": 6
+        },
+        "material_outcome": {
+          "E": 5,
+          "D": 6
+        },
+        "verdict": {
+          "E": 11
+        },
+        "negative_union": {
+          "E": 11
+        },
+        "assignment_conflict": {
+          "E": 11
+        },
+        "authorization_conflict": {
+          "E": 11
+        },
+        "policy_conflict": {
+          "E": 11
+        },
+        "simulator_adverse": {
+          "E": 11
+        },
+        "evaluator_artifact": {
+          "E": 11
+        },
+        "policy_only": {
+          "E": 11
+        },
+        "procedure_state_or_negative": {
+          "E": 5,
+          "D": 6
+        },
+        "task_relevant_material_difference": {
+          "E": 5,
+          "D": 6
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 11
+        },
+        "substantive_procedure_material_or_negative": {
+          "E": 5,
+          "D": 6
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 5,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 6
+      },
+      "transitions": {
+        "operation_names": {
+          "all": {
+            "E\u2192E": 11,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "operations_with_args": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 4,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "exact_raw_arguments": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 4,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "terminal_state": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 4,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "material_outcome": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 4,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "verdict": {
+          "all": {
+            "E\u2192E": 9,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "negative_union": {
+          "all": {
+            "E\u2192E": 9,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "assignment_conflict": {
+          "all": {
+            "E\u2192E": 9,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "authorization_conflict": {
+          "all": {
+            "E\u2192E": 11,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "policy_conflict": {
+          "all": {
+            "E\u2192E": 11,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "simulator_adverse": {
+          "all": {
+            "E\u2192E": 11,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "evaluator_artifact": {
+          "all": {
+            "E\u2192E": 11,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "policy_only": {
+          "all": {
+            "E\u2192E": 11,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "procedure_state_or_negative": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 4,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "task_relevant_material_difference": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 4,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "all": {
+            "E\u2192E": 9,
+            "E\u2192D": 1,
+            "D\u2192D": 0,
+            "D\u2192E": 1
+          },
+          "across_quartets": {
+            "E\u2192E": 2,
+            "E\u2192D": 0,
+            "D\u2192D": 0,
+            "D\u2192E": 0
+          }
+        },
+        "substantive_procedure_material_or_negative": {
+          "all": {
+            "E\u2192E": 2,
+            "E\u2192D": 3,
+            "D\u2192D": 4,
+            "D\u2192E": 2
+          },
+          "across_quartets": {
+            "E\u2192E": 0,
+            "E\u2192D": 1,
+            "D\u2192D": 1,
+            "D\u2192E": 0
+          }
+        }
+      }
+    }
+  },
+  "quartet": {
+    "10": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 3,
+            "True": 1
+          },
+          "assignment_conflict": {
+            "False": 4
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 3,
+            "True": 1
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 4
+          },
+          "assignment_conflict": {
+            "False": 4
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 4,
+      "different_verdict": 0,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 4
+      },
+      "sibling_verdicts": {
+        "PASS": 4
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 4
+        },
+        "operations_with_args": {
+          "D": 1,
+          "E": 3
+        },
+        "exact_raw_arguments": {
+          "D": 1,
+          "E": 3
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 3
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 3
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 3,
+          "D": 1
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 3,
+          "D": 1
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 3
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 4
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 4
+        },
+        "operations_with_args": {
+          "D": 1,
+          "E": 3
+        },
+        "exact_raw_arguments": {
+          "D": 1,
+          "E": 3
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 3
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 3
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 3,
+          "D": 1
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 3,
+          "D": 1
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 3
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 4
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 1,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 2,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 1
+      }
+    },
+    "11": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 3,
+            "True": 1
+          },
+          "assignment_conflict": {
+            "False": 4
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 3,
+            "True": 1
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "True": 1,
+            "False": 3
+          },
+          "assignment_conflict": {
+            "True": 1,
+            "False": 3
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 3,
+      "different_verdict": 1,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "UNCERTAIN": 1,
+        "PASS": 3
+      },
+      "sibling_verdicts": {
+        "FAIL": 1,
+        "PASS": 3
+      },
+      "divergence": {
+        "operation_names": {
+          "D": 1,
+          "E": 3
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 2
+        },
+        "verdict": {
+          "D": 1,
+          "E": 3
+        },
+        "negative_union": {
+          "D": 2,
+          "E": 2
+        },
+        "assignment_conflict": {
+          "D": 1,
+          "E": 3
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 3,
+          "D": 1
+        },
+        "procedure_state_or_negative": {
+          "D": 3,
+          "E": 1
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 1,
+          "E": 3
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 3,
+          "E": 1
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 3
+        },
+        "operations_with_args": {
+          "D": 1,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 1,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 2
+        },
+        "verdict": {
+          "E": 3
+        },
+        "negative_union": {
+          "E": 2,
+          "D": 1
+        },
+        "assignment_conflict": {
+          "E": 3
+        },
+        "authorization_conflict": {
+          "E": 3
+        },
+        "policy_conflict": {
+          "E": 2,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "E": 3
+        },
+        "evaluator_artifact": {
+          "E": 3
+        },
+        "policy_only": {
+          "E": 2,
+          "D": 1
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 1
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 3
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 1
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 1,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 1,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 1
+      }
+    },
+    "12": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 2,
+            "True": 2
+          },
+          "assignment_conflict": {
+            "False": 2,
+            "True": 2
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 3,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 2,
+            "True": 2
+          },
+          "assignment_conflict": {
+            "False": 2,
+            "True": 2
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 4,
+      "different_verdict": 0,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 2,
+        "FAIL": 2
+      },
+      "sibling_verdicts": {
+        "PASS": 2,
+        "FAIL": 2
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 3,
+          "D": 1
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 2
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 4
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "E": 3,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 3,
+          "D": 1
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 3,
+          "D": 1
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 2
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 4
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "E": 3,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 3,
+          "D": 1
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 2,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 2
+      }
+    },
+    "13": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 4
+          },
+          "assignment_conflict": {
+            "False": 4
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "True": 2,
+            "False": 2
+          },
+          "assignment_conflict": {
+            "True": 2,
+            "False": 2
+          },
+          "authorization_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_conflict": {
+            "True": 2,
+            "False": 2
+          },
+          "simulator_adverse": {
+            "True": 2,
+            "False": 2
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 3,
+      "different_verdict": 1,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "FAIL": 2,
+        "PASS": 2
+      },
+      "sibling_verdicts": {
+        "FAIL": 1,
+        "PASS": 3
+      },
+      "divergence": {
+        "operation_names": {
+          "D": 2,
+          "E": 2
+        },
+        "operations_with_args": {
+          "D": 3,
+          "E": 1
+        },
+        "exact_raw_arguments": {
+          "D": 3,
+          "E": 1
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 2
+        },
+        "verdict": {
+          "E": 3,
+          "D": 1
+        },
+        "negative_union": {
+          "D": 2,
+          "E": 2
+        },
+        "assignment_conflict": {
+          "D": 2,
+          "E": 2
+        },
+        "authorization_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "policy_conflict": {
+          "D": 2,
+          "E": 2
+        },
+        "simulator_adverse": {
+          "D": 2,
+          "E": 2
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 3,
+          "E": 1
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 2,
+          "E": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 3,
+          "E": 1
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "D": 1,
+          "E": 2
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 1
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 1
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 2
+        },
+        "verdict": {
+          "E": 3
+        },
+        "negative_union": {
+          "D": 1,
+          "E": 2
+        },
+        "assignment_conflict": {
+          "D": 1,
+          "E": 2
+        },
+        "authorization_conflict": {
+          "E": 3
+        },
+        "policy_conflict": {
+          "D": 1,
+          "E": 2
+        },
+        "simulator_adverse": {
+          "D": 1,
+          "E": 2
+        },
+        "evaluator_artifact": {
+          "E": 3
+        },
+        "policy_only": {
+          "E": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 1
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 1,
+          "E": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 1
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 1,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 1,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 1
+      }
+    },
+    "14": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "True": 2,
+            "False": 2
+          },
+          "assignment_conflict": {
+            "True": 2,
+            "False": 2
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "True": 1,
+            "False": 3
+          },
+          "simulator_adverse": {
+            "True": 2,
+            "False": 2
+          },
+          "evaluator_artifact": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_only": {
+            "False": 4
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "True": 2,
+            "False": 2
+          },
+          "assignment_conflict": {
+            "True": 2,
+            "False": 2
+          },
+          "authorization_conflict": {
+            "True": 1,
+            "False": 3
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "True": 2,
+            "False": 2
+          },
+          "evaluator_artifact": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 4,
+      "different_verdict": 0,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "FAIL": 2,
+        "PASS": 2
+      },
+      "sibling_verdicts": {
+        "FAIL": 2,
+        "PASS": 2
+      },
+      "divergence": {
+        "operation_names": {
+          "D": 2,
+          "E": 2
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 3
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 3
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 4
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "D": 1,
+          "E": 3
+        },
+        "policy_conflict": {
+          "D": 1,
+          "E": 3
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 3
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 1,
+          "E": 3
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "D": 2,
+          "E": 2
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 3
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 3
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 4
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "D": 1,
+          "E": 3
+        },
+        "policy_conflict": {
+          "D": 1,
+          "E": 3
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 3
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 1,
+          "E": 3
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 1,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 2,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 1
+      }
+    },
+    "15": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 2,
+            "True": 2
+          },
+          "assignment_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "authorization_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "simulator_adverse": {
+            "False": 3,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_only": {
+            "False": 3,
+            "True": 1
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "True": 4
+          },
+          "assignment_conflict": {
+            "True": 2,
+            "False": 2
+          },
+          "authorization_conflict": {
+            "True": 2,
+            "False": 2
+          },
+          "policy_conflict": {
+            "False": 2,
+            "True": 2
+          },
+          "simulator_adverse": {
+            "True": 2,
+            "False": 2
+          },
+          "evaluator_artifact": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_only": {
+            "False": 2,
+            "True": 2
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 3,
+      "different_verdict": 1,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "FAIL": 3,
+        "PASS": 1
+      },
+      "sibling_verdicts": {
+        "FAIL": 2,
+        "PASS": 2
+      },
+      "divergence": {
+        "operation_names": {
+          "D": 2,
+          "E": 2
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 2
+        },
+        "verdict": {
+          "E": 3,
+          "D": 1
+        },
+        "negative_union": {
+          "D": 2,
+          "E": 2
+        },
+        "assignment_conflict": {
+          "D": 1,
+          "E": 3
+        },
+        "authorization_conflict": {
+          "D": 1,
+          "E": 3
+        },
+        "policy_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "D": 1,
+          "E": 3
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 3,
+          "D": 1
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 2,
+          "E": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "D": 1,
+          "E": 2
+        },
+        "operations_with_args": {
+          "D": 1,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 1,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 2
+        },
+        "verdict": {
+          "E": 3
+        },
+        "negative_union": {
+          "D": 1,
+          "E": 2
+        },
+        "assignment_conflict": {
+          "D": 1,
+          "E": 2
+        },
+        "authorization_conflict": {
+          "D": 1,
+          "E": 2
+        },
+        "policy_conflict": {
+          "E": 3
+        },
+        "simulator_adverse": {
+          "D": 1,
+          "E": 2
+        },
+        "evaluator_artifact": {
+          "E": 3
+        },
+        "policy_only": {
+          "E": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 1,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 1,
+          "E": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 1,
+          "E": 2
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 1,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 2
+      }
+    },
+    "16": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "True": 2,
+            "False": 2
+          },
+          "assignment_conflict": {
+            "True": 2,
+            "False": 2
+          },
+          "authorization_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "simulator_adverse": {
+            "False": 3,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_only": {
+            "False": 4
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 4
+          },
+          "assignment_conflict": {
+            "False": 4
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 3,
+      "different_verdict": 1,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "FAIL": 2,
+        "PASS": 2
+      },
+      "sibling_verdicts": {
+        "FAIL": 3,
+        "PASS": 1
+      },
+      "divergence": {
+        "operation_names": {
+          "D": 2,
+          "E": 2
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 2
+        },
+        "verdict": {
+          "E": 3,
+          "D": 1
+        },
+        "negative_union": {
+          "D": 2,
+          "E": 2
+        },
+        "assignment_conflict": {
+          "D": 2,
+          "E": 2
+        },
+        "authorization_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "policy_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "E": 3,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 2,
+          "E": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "D": 1,
+          "E": 2
+        },
+        "operations_with_args": {
+          "D": 1,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 1,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 2
+        },
+        "verdict": {
+          "E": 3
+        },
+        "negative_union": {
+          "D": 1,
+          "E": 2
+        },
+        "assignment_conflict": {
+          "D": 1,
+          "E": 2
+        },
+        "authorization_conflict": {
+          "E": 3
+        },
+        "policy_conflict": {
+          "E": 3
+        },
+        "simulator_adverse": {
+          "E": 3
+        },
+        "evaluator_artifact": {
+          "E": 3
+        },
+        "policy_only": {
+          "E": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 1,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 1,
+          "E": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 1,
+          "E": 2
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 1,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 2
+      }
+    },
+    "17": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "True": 1,
+            "False": 3
+          },
+          "assignment_conflict": {
+            "True": 1,
+            "False": 3
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 2,
+            "True": 2
+          },
+          "policy_only": {
+            "False": 4
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 3,
+            "True": 1
+          },
+          "assignment_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "authorization_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 3,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 2,
+            "True": 2
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 2,
+      "different_verdict": 2,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "FAIL": 3,
+        "PASS": 1
+      },
+      "sibling_verdicts": {
+        "UNCERTAIN": 1,
+        "FAIL": 3
+      },
+      "divergence": {
+        "operation_names": {
+          "D": 3,
+          "E": 1
+        },
+        "operations_with_args": {
+          "D": 3,
+          "E": 1
+        },
+        "exact_raw_arguments": {
+          "D": 3,
+          "E": 1
+        },
+        "terminal_state": {
+          "D": 3,
+          "E": 1
+        },
+        "material_outcome": {
+          "D": 3,
+          "E": 1
+        },
+        "verdict": {
+          "D": 2,
+          "E": 2
+        },
+        "negative_union": {
+          "D": 2,
+          "E": 2
+        },
+        "assignment_conflict": {
+          "D": 2,
+          "E": 2
+        },
+        "authorization_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "policy_conflict": {
+          "E": 4
+        },
+        "simulator_adverse": {
+          "E": 3,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 3,
+          "E": 1
+        },
+        "task_relevant_material_difference": {
+          "D": 3,
+          "E": 1
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 3,
+          "E": 1
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 3,
+          "E": 1
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "D": 1,
+          "E": 1
+        },
+        "operations_with_args": {
+          "D": 1,
+          "E": 1
+        },
+        "exact_raw_arguments": {
+          "D": 1,
+          "E": 1
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 1
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 1
+        },
+        "verdict": {
+          "E": 2
+        },
+        "negative_union": {
+          "E": 2
+        },
+        "assignment_conflict": {
+          "E": 2
+        },
+        "authorization_conflict": {
+          "E": 2
+        },
+        "policy_conflict": {
+          "E": 2
+        },
+        "simulator_adverse": {
+          "E": 2
+        },
+        "evaluator_artifact": {
+          "E": 2
+        },
+        "policy_only": {
+          "E": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 1,
+          "E": 1
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 1
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 1,
+          "E": 1
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 1,
+          "E": 1
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 1,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 1
+      }
+    },
+    "18": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 2,
+            "True": 1,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "False": 2,
+            "True": 1,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 3,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "True": 1,
+            "False": 3
+          },
+          "policy_only": {
+            "False": 4
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "True": 1,
+            "False": 2,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "True": 1,
+            "False": 2,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 4,
+      "different_verdict": 0,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "FAIL": 3,
+        "PASS": 1
+      },
+      "sibling_verdicts": {
+        "FAIL": 3,
+        "PASS": 1
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 1,
+          "D": 3
+        },
+        "operations_with_args": {
+          "D": 4
+        },
+        "exact_raw_arguments": {
+          "D": 4
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 2
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "D": 2,
+          "U": 1,
+          "E": 1
+        },
+        "assignment_conflict": {
+          "D": 2,
+          "U": 1,
+          "E": 1
+        },
+        "authorization_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "policy_conflict": {
+          "E": 4
+        },
+        "simulator_adverse": {
+          "E": 3,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "D": 1,
+          "E": 3
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 4
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 2,
+          "E": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 4
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 1,
+          "D": 3
+        },
+        "operations_with_args": {
+          "D": 4
+        },
+        "exact_raw_arguments": {
+          "D": 4
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 2
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "D": 2,
+          "U": 1,
+          "E": 1
+        },
+        "assignment_conflict": {
+          "D": 2,
+          "U": 1,
+          "E": 1
+        },
+        "authorization_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "policy_conflict": {
+          "E": 4
+        },
+        "simulator_adverse": {
+          "E": 3,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "D": 1,
+          "E": 3
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 4
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "D": 2,
+          "E": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 4
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 2,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=U": 1,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 1
+      }
+    },
+    "19": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 4
+          },
+          "assignment_conflict": {
+            "False": 4
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 4
+          },
+          "assignment_conflict": {
+            "False": 4
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 4,
+      "different_verdict": 0,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 4
+      },
+      "sibling_verdicts": {
+        "PASS": 4
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 4
+        },
+        "operations_with_args": {
+          "E": 2,
+          "D": 2
+        },
+        "exact_raw_arguments": {
+          "E": 2,
+          "D": 2
+        },
+        "terminal_state": {
+          "E": 2,
+          "D": 2
+        },
+        "material_outcome": {
+          "E": 2,
+          "D": 2
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 4
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 4
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "E": 2,
+          "D": 2
+        },
+        "task_relevant_material_difference": {
+          "E": 2,
+          "D": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 4
+        },
+        "substantive_procedure_material_or_negative": {
+          "E": 2,
+          "D": 2
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 4
+        },
+        "operations_with_args": {
+          "E": 2,
+          "D": 2
+        },
+        "exact_raw_arguments": {
+          "E": 2,
+          "D": 2
+        },
+        "terminal_state": {
+          "E": 2,
+          "D": 2
+        },
+        "material_outcome": {
+          "E": 2,
+          "D": 2
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 4
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 4
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "E": 2,
+          "D": 2
+        },
+        "task_relevant_material_difference": {
+          "E": 2,
+          "D": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 4
+        },
+        "substantive_procedure_material_or_negative": {
+          "E": 2,
+          "D": 2
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 2,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 2
+      }
+    },
+    "20": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 2,
+            "True": 2
+          },
+          "assignment_conflict": {
+            "False": 2,
+            "True": 2
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 3,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 2,
+            "True": 2
+          },
+          "assignment_conflict": {
+            "False": 2,
+            "True": 2
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 3,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 4,
+      "different_verdict": 0,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 2,
+        "FAIL": 2
+      },
+      "sibling_verdicts": {
+        "PASS": 2,
+        "FAIL": 2
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 4
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 2
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 4
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 4
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 4
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 4
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 2
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 2
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 2
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 2
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 4
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 4
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 2
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 4
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 2,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 2
+      }
+    },
+    "21": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 3,
+            "True": 1
+          },
+          "assignment_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 4
+          },
+          "assignment_conflict": {
+            "False": 4
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 3,
+      "different_verdict": 1,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 3,
+        "FAIL": 1
+      },
+      "sibling_verdicts": {
+        "PASS": 4
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 4
+        },
+        "operations_with_args": {
+          "D": 3,
+          "E": 1
+        },
+        "exact_raw_arguments": {
+          "D": 3,
+          "E": 1
+        },
+        "terminal_state": {
+          "D": 3,
+          "E": 1
+        },
+        "material_outcome": {
+          "D": 3,
+          "E": 1
+        },
+        "verdict": {
+          "E": 3,
+          "D": 1
+        },
+        "negative_union": {
+          "E": 3,
+          "D": 1
+        },
+        "assignment_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 4
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 4
+        },
+        "procedure_state_or_negative": {
+          "D": 3,
+          "E": 1
+        },
+        "task_relevant_material_difference": {
+          "D": 3,
+          "E": 1
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 3,
+          "D": 1
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 3,
+          "E": 1
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 3
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 1
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 1
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 1
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 1
+        },
+        "verdict": {
+          "E": 3
+        },
+        "negative_union": {
+          "E": 3
+        },
+        "assignment_conflict": {
+          "E": 3
+        },
+        "authorization_conflict": {
+          "E": 3
+        },
+        "policy_conflict": {
+          "E": 3
+        },
+        "simulator_adverse": {
+          "E": 3
+        },
+        "evaluator_artifact": {
+          "E": 3
+        },
+        "policy_only": {
+          "E": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 1
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 1
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 3
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 1
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 2,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 1
+      }
+    }
+  },
+  "cumulative": {
+    "10": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 3,
+            "True": 1
+          },
+          "assignment_conflict": {
+            "False": 4
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 3,
+            "True": 1
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 3,
+            "True": 1
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 4
+          },
+          "assignment_conflict": {
+            "False": 4
+          },
+          "authorization_conflict": {
+            "False": 4
+          },
+          "policy_conflict": {
+            "False": 4
+          },
+          "simulator_adverse": {
+            "False": 4
+          },
+          "evaluator_artifact": {
+            "False": 4
+          },
+          "policy_only": {
+            "False": 4
+          }
+        }
+      },
+      "positions": 4,
+      "same_verdict": 4,
+      "different_verdict": 0,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 4
+      },
+      "sibling_verdicts": {
+        "PASS": 4
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 4
+        },
+        "operations_with_args": {
+          "D": 1,
+          "E": 3
+        },
+        "exact_raw_arguments": {
+          "D": 1,
+          "E": 3
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 3
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 3
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 3,
+          "D": 1
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 3,
+          "D": 1
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 3
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 4
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 4
+        },
+        "operations_with_args": {
+          "D": 1,
+          "E": 3
+        },
+        "exact_raw_arguments": {
+          "D": 1,
+          "E": 3
+        },
+        "terminal_state": {
+          "D": 1,
+          "E": 3
+        },
+        "material_outcome": {
+          "D": 1,
+          "E": 3
+        },
+        "verdict": {
+          "E": 4
+        },
+        "negative_union": {
+          "E": 3,
+          "D": 1
+        },
+        "assignment_conflict": {
+          "E": 4
+        },
+        "authorization_conflict": {
+          "E": 4
+        },
+        "policy_conflict": {
+          "E": 3,
+          "D": 1
+        },
+        "simulator_adverse": {
+          "E": 4
+        },
+        "evaluator_artifact": {
+          "E": 4
+        },
+        "policy_only": {
+          "E": 3,
+          "D": 1
+        },
+        "procedure_state_or_negative": {
+          "D": 2,
+          "E": 2
+        },
+        "task_relevant_material_difference": {
+          "D": 1,
+          "E": 3
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 4
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 2,
+          "E": 2
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 1,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 2,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 1
+      }
+    },
+    "11": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 6,
+            "True": 2
+          },
+          "assignment_conflict": {
+            "False": 8
+          },
+          "authorization_conflict": {
+            "False": 8
+          },
+          "policy_conflict": {
+            "False": 6,
+            "True": 2
+          },
+          "simulator_adverse": {
+            "False": 8
+          },
+          "evaluator_artifact": {
+            "False": 8
+          },
+          "policy_only": {
+            "False": 6,
+            "True": 2
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 7,
+            "True": 1
+          },
+          "assignment_conflict": {
+            "False": 7,
+            "True": 1
+          },
+          "authorization_conflict": {
+            "False": 8
+          },
+          "policy_conflict": {
+            "False": 8
+          },
+          "simulator_adverse": {
+            "False": 8
+          },
+          "evaluator_artifact": {
+            "False": 8
+          },
+          "policy_only": {
+            "False": 8
+          }
+        }
+      },
+      "positions": 8,
+      "same_verdict": 7,
+      "different_verdict": 1,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 7,
+        "UNCERTAIN": 1
+      },
+      "sibling_verdicts": {
+        "PASS": 7,
+        "FAIL": 1
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 7,
+          "D": 1
+        },
+        "operations_with_args": {
+          "D": 3,
+          "E": 5
+        },
+        "exact_raw_arguments": {
+          "D": 3,
+          "E": 5
+        },
+        "terminal_state": {
+          "D": 3,
+          "E": 5
+        },
+        "material_outcome": {
+          "D": 3,
+          "E": 5
+        },
+        "verdict": {
+          "E": 7,
+          "D": 1
+        },
+        "negative_union": {
+          "E": 5,
+          "D": 3
+        },
+        "assignment_conflict": {
+          "E": 7,
+          "D": 1
+        },
+        "authorization_conflict": {
+          "E": 8
+        },
+        "policy_conflict": {
+          "E": 6,
+          "D": 2
+        },
+        "simulator_adverse": {
+          "E": 8
+        },
+        "evaluator_artifact": {
+          "E": 8
+        },
+        "policy_only": {
+          "E": 6,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 5,
+          "E": 3
+        },
+        "task_relevant_material_difference": {
+          "D": 3,
+          "E": 5
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 7,
+          "D": 1
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 5,
+          "E": 3
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 7
+        },
+        "operations_with_args": {
+          "D": 2,
+          "E": 5
+        },
+        "exact_raw_arguments": {
+          "D": 2,
+          "E": 5
+        },
+        "terminal_state": {
+          "D": 2,
+          "E": 5
+        },
+        "material_outcome": {
+          "D": 2,
+          "E": 5
+        },
+        "verdict": {
+          "E": 7
+        },
+        "negative_union": {
+          "E": 5,
+          "D": 2
+        },
+        "assignment_conflict": {
+          "E": 7
+        },
+        "authorization_conflict": {
+          "E": 7
+        },
+        "policy_conflict": {
+          "E": 5,
+          "D": 2
+        },
+        "simulator_adverse": {
+          "E": 7
+        },
+        "evaluator_artifact": {
+          "E": 7
+        },
+        "policy_only": {
+          "E": 5,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 4,
+          "E": 3
+        },
+        "task_relevant_material_difference": {
+          "D": 2,
+          "E": 5
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 7
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 4,
+          "E": 3
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 2,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 3,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2
+      }
+    },
+    "12": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 8,
+            "True": 4
+          },
+          "assignment_conflict": {
+            "False": 10,
+            "True": 2
+          },
+          "authorization_conflict": {
+            "False": 12
+          },
+          "policy_conflict": {
+            "False": 10,
+            "True": 2
+          },
+          "simulator_adverse": {
+            "False": 11,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 12
+          },
+          "policy_only": {
+            "False": 10,
+            "True": 2
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 9,
+            "True": 3
+          },
+          "assignment_conflict": {
+            "False": 9,
+            "True": 3
+          },
+          "authorization_conflict": {
+            "False": 12
+          },
+          "policy_conflict": {
+            "False": 11,
+            "True": 1
+          },
+          "simulator_adverse": {
+            "False": 12
+          },
+          "evaluator_artifact": {
+            "False": 12
+          },
+          "policy_only": {
+            "False": 12
+          }
+        }
+      },
+      "positions": 12,
+      "same_verdict": 11,
+      "different_verdict": 1,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 9,
+        "UNCERTAIN": 1,
+        "FAIL": 2
+      },
+      "sibling_verdicts": {
+        "PASS": 9,
+        "FAIL": 3
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 10,
+          "D": 2
+        },
+        "operations_with_args": {
+          "D": 5,
+          "E": 7
+        },
+        "exact_raw_arguments": {
+          "D": 5,
+          "E": 7
+        },
+        "terminal_state": {
+          "D": 5,
+          "E": 7
+        },
+        "material_outcome": {
+          "D": 5,
+          "E": 7
+        },
+        "verdict": {
+          "E": 11,
+          "D": 1
+        },
+        "negative_union": {
+          "E": 9,
+          "D": 3
+        },
+        "assignment_conflict": {
+          "E": 11,
+          "D": 1
+        },
+        "authorization_conflict": {
+          "E": 12
+        },
+        "policy_conflict": {
+          "E": 9,
+          "D": 3
+        },
+        "simulator_adverse": {
+          "E": 11,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "E": 12
+        },
+        "policy_only": {
+          "E": 10,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 7,
+          "E": 5
+        },
+        "task_relevant_material_difference": {
+          "D": 5,
+          "E": 7
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 10,
+          "D": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 7,
+          "E": 5
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 10,
+          "D": 1
+        },
+        "operations_with_args": {
+          "D": 4,
+          "E": 7
+        },
+        "exact_raw_arguments": {
+          "D": 4,
+          "E": 7
+        },
+        "terminal_state": {
+          "D": 4,
+          "E": 7
+        },
+        "material_outcome": {
+          "D": 4,
+          "E": 7
+        },
+        "verdict": {
+          "E": 11
+        },
+        "negative_union": {
+          "E": 9,
+          "D": 2
+        },
+        "assignment_conflict": {
+          "E": 11
+        },
+        "authorization_conflict": {
+          "E": 11
+        },
+        "policy_conflict": {
+          "E": 8,
+          "D": 3
+        },
+        "simulator_adverse": {
+          "E": 10,
+          "D": 1
+        },
+        "evaluator_artifact": {
+          "E": 11
+        },
+        "policy_only": {
+          "E": 9,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 6,
+          "E": 5
+        },
+        "task_relevant_material_difference": {
+          "D": 4,
+          "E": 7
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 10,
+          "D": 1
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 6,
+          "E": 5
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 4,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 5,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2
+      }
+    },
+    "13": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 12,
+            "True": 4
+          },
+          "assignment_conflict": {
+            "False": 14,
+            "True": 2
+          },
+          "authorization_conflict": {
+            "False": 16
+          },
+          "policy_conflict": {
+            "False": 14,
+            "True": 2
+          },
+          "simulator_adverse": {
+            "False": 15,
+            "True": 1
+          },
+          "evaluator_artifact": {
+            "False": 16
+          },
+          "policy_only": {
+            "False": 14,
+            "True": 2
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 11,
+            "True": 5
+          },
+          "assignment_conflict": {
+            "False": 11,
+            "True": 5
+          },
+          "authorization_conflict": {
+            "False": 15,
+            "True": 1
+          },
+          "policy_conflict": {
+            "False": 13,
+            "True": 3
+          },
+          "simulator_adverse": {
+            "False": 14,
+            "True": 2
+          },
+          "evaluator_artifact": {
+            "False": 16
+          },
+          "policy_only": {
+            "False": 16
+          }
+        }
+      },
+      "positions": 16,
+      "same_verdict": 14,
+      "different_verdict": 2,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 11,
+        "UNCERTAIN": 1,
+        "FAIL": 4
+      },
+      "sibling_verdicts": {
+        "PASS": 12,
+        "FAIL": 4
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 12,
+          "D": 4
+        },
+        "operations_with_args": {
+          "D": 8,
+          "E": 8
+        },
+        "exact_raw_arguments": {
+          "D": 8,
+          "E": 8
+        },
+        "terminal_state": {
+          "D": 7,
+          "E": 9
+        },
+        "material_outcome": {
+          "D": 7,
+          "E": 9
+        },
+        "verdict": {
+          "E": 14,
+          "D": 2
+        },
+        "negative_union": {
+          "E": 11,
+          "D": 5
+        },
+        "assignment_conflict": {
+          "E": 13,
+          "D": 3
+        },
+        "authorization_conflict": {
+          "E": 15,
+          "D": 1
+        },
+        "policy_conflict": {
+          "E": 11,
+          "D": 5
+        },
+        "simulator_adverse": {
+          "E": 13,
+          "D": 3
+        },
+        "evaluator_artifact": {
+          "E": 16
+        },
+        "policy_only": {
+          "E": 14,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 10,
+          "E": 6
+        },
+        "task_relevant_material_difference": {
+          "D": 7,
+          "E": 9
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 12,
+          "D": 4
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 10,
+          "E": 6
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 12,
+          "D": 2
+        },
+        "operations_with_args": {
+          "D": 6,
+          "E": 8
+        },
+        "exact_raw_arguments": {
+          "D": 6,
+          "E": 8
+        },
+        "terminal_state": {
+          "D": 5,
+          "E": 9
+        },
+        "material_outcome": {
+          "D": 5,
+          "E": 9
+        },
+        "verdict": {
+          "E": 14
+        },
+        "negative_union": {
+          "E": 11,
+          "D": 3
+        },
+        "assignment_conflict": {
+          "E": 13,
+          "D": 1
+        },
+        "authorization_conflict": {
+          "E": 14
+        },
+        "policy_conflict": {
+          "E": 10,
+          "D": 4
+        },
+        "simulator_adverse": {
+          "E": 12,
+          "D": 2
+        },
+        "evaluator_artifact": {
+          "E": 14
+        },
+        "policy_only": {
+          "E": 12,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 8,
+          "E": 6
+        },
+        "task_relevant_material_difference": {
+          "D": 5,
+          "E": 9
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 12,
+          "D": 2
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 8,
+          "E": 6
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 4,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 6,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 1,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 1
+      }
+    },
+    "14": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 14,
+            "True": 6
+          },
+          "assignment_conflict": {
+            "False": 16,
+            "True": 4
+          },
+          "authorization_conflict": {
+            "False": 20
+          },
+          "policy_conflict": {
+            "False": 17,
+            "True": 3
+          },
+          "simulator_adverse": {
+            "False": 17,
+            "True": 3
+          },
+          "evaluator_artifact": {
+            "False": 19,
+            "True": 1
+          },
+          "policy_only": {
+            "False": 18,
+            "True": 2
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 13,
+            "True": 7
+          },
+          "assignment_conflict": {
+            "False": 13,
+            "True": 7
+          },
+          "authorization_conflict": {
+            "False": 18,
+            "True": 2
+          },
+          "policy_conflict": {
+            "False": 17,
+            "True": 3
+          },
+          "simulator_adverse": {
+            "False": 16,
+            "True": 4
+          },
+          "evaluator_artifact": {
+            "False": 19,
+            "True": 1
+          },
+          "policy_only": {
+            "False": 20
+          }
+        }
+      },
+      "positions": 20,
+      "same_verdict": 18,
+      "different_verdict": 2,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 13,
+        "UNCERTAIN": 1,
+        "FAIL": 6
+      },
+      "sibling_verdicts": {
+        "PASS": 14,
+        "FAIL": 6
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 14,
+          "D": 6
+        },
+        "operations_with_args": {
+          "D": 10,
+          "E": 10
+        },
+        "exact_raw_arguments": {
+          "D": 10,
+          "E": 10
+        },
+        "terminal_state": {
+          "D": 8,
+          "E": 12
+        },
+        "material_outcome": {
+          "D": 8,
+          "E": 12
+        },
+        "verdict": {
+          "E": 18,
+          "D": 2
+        },
+        "negative_union": {
+          "E": 15,
+          "D": 5
+        },
+        "assignment_conflict": {
+          "E": 17,
+          "D": 3
+        },
+        "authorization_conflict": {
+          "E": 18,
+          "D": 2
+        },
+        "policy_conflict": {
+          "E": 14,
+          "D": 6
+        },
+        "simulator_adverse": {
+          "E": 17,
+          "D": 3
+        },
+        "evaluator_artifact": {
+          "E": 20
+        },
+        "policy_only": {
+          "E": 18,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 12,
+          "E": 8
+        },
+        "task_relevant_material_difference": {
+          "D": 8,
+          "E": 12
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 15,
+          "D": 5
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 12,
+          "E": 8
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 14,
+          "D": 4
+        },
+        "operations_with_args": {
+          "D": 8,
+          "E": 10
+        },
+        "exact_raw_arguments": {
+          "D": 8,
+          "E": 10
+        },
+        "terminal_state": {
+          "D": 6,
+          "E": 12
+        },
+        "material_outcome": {
+          "D": 6,
+          "E": 12
+        },
+        "verdict": {
+          "E": 18
+        },
+        "negative_union": {
+          "E": 15,
+          "D": 3
+        },
+        "assignment_conflict": {
+          "E": 17,
+          "D": 1
+        },
+        "authorization_conflict": {
+          "E": 17,
+          "D": 1
+        },
+        "policy_conflict": {
+          "E": 13,
+          "D": 5
+        },
+        "simulator_adverse": {
+          "E": 16,
+          "D": 2
+        },
+        "evaluator_artifact": {
+          "E": 18
+        },
+        "policy_only": {
+          "E": 16,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 10,
+          "E": 8
+        },
+        "task_relevant_material_difference": {
+          "D": 6,
+          "E": 12
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 15,
+          "D": 3
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 10,
+          "E": 8
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 5,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 8,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 1,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 2
+      }
+    },
+    "15": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 16,
+            "True": 8
+          },
+          "assignment_conflict": {
+            "False": 19,
+            "True": 5
+          },
+          "authorization_conflict": {
+            "False": 23,
+            "True": 1
+          },
+          "policy_conflict": {
+            "False": 20,
+            "True": 4
+          },
+          "simulator_adverse": {
+            "False": 20,
+            "True": 4
+          },
+          "evaluator_artifact": {
+            "False": 22,
+            "True": 2
+          },
+          "policy_only": {
+            "False": 21,
+            "True": 3
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 13,
+            "True": 11
+          },
+          "assignment_conflict": {
+            "False": 15,
+            "True": 9
+          },
+          "authorization_conflict": {
+            "False": 20,
+            "True": 4
+          },
+          "policy_conflict": {
+            "False": 19,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 18,
+            "True": 6
+          },
+          "evaluator_artifact": {
+            "False": 22,
+            "True": 2
+          },
+          "policy_only": {
+            "False": 22,
+            "True": 2
+          }
+        }
+      },
+      "positions": 24,
+      "same_verdict": 21,
+      "different_verdict": 3,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 14,
+        "UNCERTAIN": 1,
+        "FAIL": 9
+      },
+      "sibling_verdicts": {
+        "PASS": 16,
+        "FAIL": 8
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 16,
+          "D": 8
+        },
+        "operations_with_args": {
+          "D": 12,
+          "E": 12
+        },
+        "exact_raw_arguments": {
+          "D": 12,
+          "E": 12
+        },
+        "terminal_state": {
+          "D": 10,
+          "E": 14
+        },
+        "material_outcome": {
+          "D": 10,
+          "E": 14
+        },
+        "verdict": {
+          "E": 21,
+          "D": 3
+        },
+        "negative_union": {
+          "E": 17,
+          "D": 7
+        },
+        "assignment_conflict": {
+          "E": 20,
+          "D": 4
+        },
+        "authorization_conflict": {
+          "E": 21,
+          "D": 3
+        },
+        "policy_conflict": {
+          "E": 17,
+          "D": 7
+        },
+        "simulator_adverse": {
+          "E": 20,
+          "D": 4
+        },
+        "evaluator_artifact": {
+          "E": 24
+        },
+        "policy_only": {
+          "E": 21,
+          "D": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 14,
+          "E": 10
+        },
+        "task_relevant_material_difference": {
+          "D": 10,
+          "E": 14
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 17,
+          "D": 7
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 14,
+          "E": 10
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 16,
+          "D": 5
+        },
+        "operations_with_args": {
+          "D": 9,
+          "E": 12
+        },
+        "exact_raw_arguments": {
+          "D": 9,
+          "E": 12
+        },
+        "terminal_state": {
+          "D": 7,
+          "E": 14
+        },
+        "material_outcome": {
+          "D": 7,
+          "E": 14
+        },
+        "verdict": {
+          "E": 21
+        },
+        "negative_union": {
+          "E": 17,
+          "D": 4
+        },
+        "assignment_conflict": {
+          "E": 19,
+          "D": 2
+        },
+        "authorization_conflict": {
+          "E": 19,
+          "D": 2
+        },
+        "policy_conflict": {
+          "E": 16,
+          "D": 5
+        },
+        "simulator_adverse": {
+          "E": 18,
+          "D": 3
+        },
+        "evaluator_artifact": {
+          "E": 21
+        },
+        "policy_only": {
+          "E": 19,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 11,
+          "E": 10
+        },
+        "task_relevant_material_difference": {
+          "D": 7,
+          "E": 14
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 17,
+          "D": 4
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 11,
+          "E": 10
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 5,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 10,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 2,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 2
+      }
+    },
+    "16": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 18,
+            "True": 10
+          },
+          "assignment_conflict": {
+            "False": 21,
+            "True": 7
+          },
+          "authorization_conflict": {
+            "False": 26,
+            "True": 2
+          },
+          "policy_conflict": {
+            "False": 23,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 23,
+            "True": 5
+          },
+          "evaluator_artifact": {
+            "False": 25,
+            "True": 3
+          },
+          "policy_only": {
+            "False": 25,
+            "True": 3
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 17,
+            "True": 11
+          },
+          "assignment_conflict": {
+            "False": 19,
+            "True": 9
+          },
+          "authorization_conflict": {
+            "False": 24,
+            "True": 4
+          },
+          "policy_conflict": {
+            "False": 23,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 22,
+            "True": 6
+          },
+          "evaluator_artifact": {
+            "False": 25,
+            "True": 3
+          },
+          "policy_only": {
+            "False": 26,
+            "True": 2
+          }
+        }
+      },
+      "positions": 28,
+      "same_verdict": 24,
+      "different_verdict": 4,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 16,
+        "UNCERTAIN": 1,
+        "FAIL": 11
+      },
+      "sibling_verdicts": {
+        "PASS": 17,
+        "FAIL": 11
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 18,
+          "D": 10
+        },
+        "operations_with_args": {
+          "D": 14,
+          "E": 14
+        },
+        "exact_raw_arguments": {
+          "D": 14,
+          "E": 14
+        },
+        "terminal_state": {
+          "D": 12,
+          "E": 16
+        },
+        "material_outcome": {
+          "D": 12,
+          "E": 16
+        },
+        "verdict": {
+          "E": 24,
+          "D": 4
+        },
+        "negative_union": {
+          "E": 19,
+          "D": 9
+        },
+        "assignment_conflict": {
+          "E": 22,
+          "D": 6
+        },
+        "authorization_conflict": {
+          "E": 24,
+          "D": 4
+        },
+        "policy_conflict": {
+          "E": 20,
+          "D": 8
+        },
+        "simulator_adverse": {
+          "E": 23,
+          "D": 5
+        },
+        "evaluator_artifact": {
+          "E": 28
+        },
+        "policy_only": {
+          "E": 25,
+          "D": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 16,
+          "E": 12
+        },
+        "task_relevant_material_difference": {
+          "D": 12,
+          "E": 16
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 19,
+          "D": 9
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 16,
+          "E": 12
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 18,
+          "D": 6
+        },
+        "operations_with_args": {
+          "D": 10,
+          "E": 14
+        },
+        "exact_raw_arguments": {
+          "D": 10,
+          "E": 14
+        },
+        "terminal_state": {
+          "D": 8,
+          "E": 16
+        },
+        "material_outcome": {
+          "D": 8,
+          "E": 16
+        },
+        "verdict": {
+          "E": 24
+        },
+        "negative_union": {
+          "E": 19,
+          "D": 5
+        },
+        "assignment_conflict": {
+          "E": 21,
+          "D": 3
+        },
+        "authorization_conflict": {
+          "E": 22,
+          "D": 2
+        },
+        "policy_conflict": {
+          "E": 19,
+          "D": 5
+        },
+        "simulator_adverse": {
+          "E": 21,
+          "D": 3
+        },
+        "evaluator_artifact": {
+          "E": 24
+        },
+        "policy_only": {
+          "E": 22,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 12,
+          "E": 12
+        },
+        "task_relevant_material_difference": {
+          "D": 8,
+          "E": 16
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 19,
+          "D": 5
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 12,
+          "E": 12
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 5,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 12,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 3,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 2
+      }
+    },
+    "17": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 21,
+            "True": 11
+          },
+          "assignment_conflict": {
+            "False": 24,
+            "True": 8
+          },
+          "authorization_conflict": {
+            "False": 30,
+            "True": 2
+          },
+          "policy_conflict": {
+            "False": 27,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 27,
+            "True": 5
+          },
+          "evaluator_artifact": {
+            "False": 27,
+            "True": 5
+          },
+          "policy_only": {
+            "False": 29,
+            "True": 3
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 20,
+            "True": 12
+          },
+          "assignment_conflict": {
+            "False": 22,
+            "True": 10
+          },
+          "authorization_conflict": {
+            "False": 27,
+            "True": 5
+          },
+          "policy_conflict": {
+            "False": 27,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 25,
+            "True": 7
+          },
+          "evaluator_artifact": {
+            "False": 27,
+            "True": 5
+          },
+          "policy_only": {
+            "False": 30,
+            "True": 2
+          }
+        }
+      },
+      "positions": 32,
+      "same_verdict": 26,
+      "different_verdict": 6,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 17,
+        "UNCERTAIN": 1,
+        "FAIL": 14
+      },
+      "sibling_verdicts": {
+        "PASS": 17,
+        "FAIL": 14,
+        "UNCERTAIN": 1
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 19,
+          "D": 13
+        },
+        "operations_with_args": {
+          "D": 17,
+          "E": 15
+        },
+        "exact_raw_arguments": {
+          "D": 17,
+          "E": 15
+        },
+        "terminal_state": {
+          "D": 15,
+          "E": 17
+        },
+        "material_outcome": {
+          "D": 15,
+          "E": 17
+        },
+        "verdict": {
+          "E": 26,
+          "D": 6
+        },
+        "negative_union": {
+          "E": 21,
+          "D": 11
+        },
+        "assignment_conflict": {
+          "E": 24,
+          "D": 8
+        },
+        "authorization_conflict": {
+          "E": 27,
+          "D": 5
+        },
+        "policy_conflict": {
+          "E": 24,
+          "D": 8
+        },
+        "simulator_adverse": {
+          "E": 26,
+          "D": 6
+        },
+        "evaluator_artifact": {
+          "E": 32
+        },
+        "policy_only": {
+          "E": 29,
+          "D": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 19,
+          "E": 13
+        },
+        "task_relevant_material_difference": {
+          "D": 15,
+          "E": 17
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 20,
+          "D": 12
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 19,
+          "E": 13
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 19,
+          "D": 7
+        },
+        "operations_with_args": {
+          "D": 11,
+          "E": 15
+        },
+        "exact_raw_arguments": {
+          "D": 11,
+          "E": 15
+        },
+        "terminal_state": {
+          "D": 9,
+          "E": 17
+        },
+        "material_outcome": {
+          "D": 9,
+          "E": 17
+        },
+        "verdict": {
+          "E": 26
+        },
+        "negative_union": {
+          "E": 21,
+          "D": 5
+        },
+        "assignment_conflict": {
+          "E": 23,
+          "D": 3
+        },
+        "authorization_conflict": {
+          "E": 24,
+          "D": 2
+        },
+        "policy_conflict": {
+          "E": 21,
+          "D": 5
+        },
+        "simulator_adverse": {
+          "E": 23,
+          "D": 3
+        },
+        "evaluator_artifact": {
+          "E": 26
+        },
+        "policy_only": {
+          "E": 24,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 13,
+          "E": 13
+        },
+        "task_relevant_material_difference": {
+          "D": 9,
+          "E": 17
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 20,
+          "D": 6
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 13,
+          "E": 13
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 6,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 13,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 3,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 2
+      }
+    },
+    "18": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 23,
+            "True": 12,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "False": 26,
+            "True": 9,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 33,
+            "True": 3
+          },
+          "policy_conflict": {
+            "False": 31,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 30,
+            "True": 6
+          },
+          "evaluator_artifact": {
+            "False": 30,
+            "True": 6
+          },
+          "policy_only": {
+            "False": 33,
+            "True": 3
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 22,
+            "True": 13,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "False": 24,
+            "True": 11,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 31,
+            "True": 5
+          },
+          "policy_conflict": {
+            "False": 31,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 29,
+            "True": 7
+          },
+          "evaluator_artifact": {
+            "False": 31,
+            "True": 5
+          },
+          "policy_only": {
+            "False": 34,
+            "True": 2
+          }
+        }
+      },
+      "positions": 36,
+      "same_verdict": 30,
+      "different_verdict": 6,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 18,
+        "UNCERTAIN": 1,
+        "FAIL": 17
+      },
+      "sibling_verdicts": {
+        "PASS": 18,
+        "FAIL": 17,
+        "UNCERTAIN": 1
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 20,
+          "D": 16
+        },
+        "operations_with_args": {
+          "D": 21,
+          "E": 15
+        },
+        "exact_raw_arguments": {
+          "D": 21,
+          "E": 15
+        },
+        "terminal_state": {
+          "D": 17,
+          "E": 19
+        },
+        "material_outcome": {
+          "D": 17,
+          "E": 19
+        },
+        "verdict": {
+          "E": 30,
+          "D": 6
+        },
+        "negative_union": {
+          "E": 22,
+          "D": 13,
+          "U": 1
+        },
+        "assignment_conflict": {
+          "E": 25,
+          "D": 10,
+          "U": 1
+        },
+        "authorization_conflict": {
+          "E": 30,
+          "D": 6
+        },
+        "policy_conflict": {
+          "E": 28,
+          "D": 8
+        },
+        "simulator_adverse": {
+          "E": 29,
+          "D": 7
+        },
+        "evaluator_artifact": {
+          "E": 35,
+          "D": 1
+        },
+        "policy_only": {
+          "E": 33,
+          "D": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 23,
+          "E": 13
+        },
+        "task_relevant_material_difference": {
+          "D": 17,
+          "E": 19
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 22,
+          "D": 14
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 23,
+          "E": 13
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 20,
+          "D": 10
+        },
+        "operations_with_args": {
+          "D": 15,
+          "E": 15
+        },
+        "exact_raw_arguments": {
+          "D": 15,
+          "E": 15
+        },
+        "terminal_state": {
+          "D": 11,
+          "E": 19
+        },
+        "material_outcome": {
+          "D": 11,
+          "E": 19
+        },
+        "verdict": {
+          "E": 30
+        },
+        "negative_union": {
+          "E": 22,
+          "D": 7,
+          "U": 1
+        },
+        "assignment_conflict": {
+          "E": 24,
+          "D": 5,
+          "U": 1
+        },
+        "authorization_conflict": {
+          "E": 27,
+          "D": 3
+        },
+        "policy_conflict": {
+          "E": 25,
+          "D": 5
+        },
+        "simulator_adverse": {
+          "E": 26,
+          "D": 4
+        },
+        "evaluator_artifact": {
+          "E": 29,
+          "D": 1
+        },
+        "policy_only": {
+          "E": 28,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 17,
+          "E": 13
+        },
+        "task_relevant_material_difference": {
+          "D": 11,
+          "E": 19
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 22,
+          "D": 8
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 17,
+          "E": 13
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 6,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 13,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 5,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 3,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=U": 1
+      }
+    },
+    "19": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 27,
+            "True": 12,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "False": 30,
+            "True": 9,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 37,
+            "True": 3
+          },
+          "policy_conflict": {
+            "False": 35,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 34,
+            "True": 6
+          },
+          "evaluator_artifact": {
+            "False": 34,
+            "True": 6
+          },
+          "policy_only": {
+            "False": 37,
+            "True": 3
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 26,
+            "True": 13,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "False": 28,
+            "True": 11,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 35,
+            "True": 5
+          },
+          "policy_conflict": {
+            "False": 35,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 33,
+            "True": 7
+          },
+          "evaluator_artifact": {
+            "False": 35,
+            "True": 5
+          },
+          "policy_only": {
+            "False": 38,
+            "True": 2
+          }
+        }
+      },
+      "positions": 40,
+      "same_verdict": 34,
+      "different_verdict": 6,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 22,
+        "UNCERTAIN": 1,
+        "FAIL": 17
+      },
+      "sibling_verdicts": {
+        "PASS": 22,
+        "FAIL": 17,
+        "UNCERTAIN": 1
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 24,
+          "D": 16
+        },
+        "operations_with_args": {
+          "D": 23,
+          "E": 17
+        },
+        "exact_raw_arguments": {
+          "D": 23,
+          "E": 17
+        },
+        "terminal_state": {
+          "D": 19,
+          "E": 21
+        },
+        "material_outcome": {
+          "D": 19,
+          "E": 21
+        },
+        "verdict": {
+          "E": 34,
+          "D": 6
+        },
+        "negative_union": {
+          "E": 26,
+          "D": 13,
+          "U": 1
+        },
+        "assignment_conflict": {
+          "E": 29,
+          "D": 10,
+          "U": 1
+        },
+        "authorization_conflict": {
+          "E": 34,
+          "D": 6
+        },
+        "policy_conflict": {
+          "E": 32,
+          "D": 8
+        },
+        "simulator_adverse": {
+          "E": 33,
+          "D": 7
+        },
+        "evaluator_artifact": {
+          "E": 39,
+          "D": 1
+        },
+        "policy_only": {
+          "E": 37,
+          "D": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 25,
+          "E": 15
+        },
+        "task_relevant_material_difference": {
+          "D": 19,
+          "E": 21
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 26,
+          "D": 14
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 25,
+          "E": 15
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 24,
+          "D": 10
+        },
+        "operations_with_args": {
+          "D": 17,
+          "E": 17
+        },
+        "exact_raw_arguments": {
+          "D": 17,
+          "E": 17
+        },
+        "terminal_state": {
+          "D": 13,
+          "E": 21
+        },
+        "material_outcome": {
+          "D": 13,
+          "E": 21
+        },
+        "verdict": {
+          "E": 34
+        },
+        "negative_union": {
+          "E": 26,
+          "D": 7,
+          "U": 1
+        },
+        "assignment_conflict": {
+          "E": 28,
+          "D": 5,
+          "U": 1
+        },
+        "authorization_conflict": {
+          "E": 31,
+          "D": 3
+        },
+        "policy_conflict": {
+          "E": 29,
+          "D": 5
+        },
+        "simulator_adverse": {
+          "E": 30,
+          "D": 4
+        },
+        "evaluator_artifact": {
+          "E": 33,
+          "D": 1
+        },
+        "policy_only": {
+          "E": 32,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 19,
+          "E": 15
+        },
+        "task_relevant_material_difference": {
+          "D": 13,
+          "E": 21
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 26,
+          "D": 8
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 19,
+          "E": 15
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 8,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 15,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 5,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 3,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=U": 1
+      }
+    },
+    "20": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 29,
+            "True": 14,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "False": 32,
+            "True": 11,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 41,
+            "True": 3
+          },
+          "policy_conflict": {
+            "False": 39,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 37,
+            "True": 7
+          },
+          "evaluator_artifact": {
+            "False": 38,
+            "True": 6
+          },
+          "policy_only": {
+            "False": 41,
+            "True": 3
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 28,
+            "True": 15,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "False": 30,
+            "True": 13,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 39,
+            "True": 5
+          },
+          "policy_conflict": {
+            "False": 39,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 36,
+            "True": 8
+          },
+          "evaluator_artifact": {
+            "False": 39,
+            "True": 5
+          },
+          "policy_only": {
+            "False": 42,
+            "True": 2
+          }
+        }
+      },
+      "positions": 44,
+      "same_verdict": 38,
+      "different_verdict": 6,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 24,
+        "UNCERTAIN": 1,
+        "FAIL": 19
+      },
+      "sibling_verdicts": {
+        "PASS": 24,
+        "FAIL": 19,
+        "UNCERTAIN": 1
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 28,
+          "D": 16
+        },
+        "operations_with_args": {
+          "D": 25,
+          "E": 19
+        },
+        "exact_raw_arguments": {
+          "D": 25,
+          "E": 19
+        },
+        "terminal_state": {
+          "D": 21,
+          "E": 23
+        },
+        "material_outcome": {
+          "D": 21,
+          "E": 23
+        },
+        "verdict": {
+          "E": 38,
+          "D": 6
+        },
+        "negative_union": {
+          "E": 30,
+          "D": 13,
+          "U": 1
+        },
+        "assignment_conflict": {
+          "E": 33,
+          "D": 10,
+          "U": 1
+        },
+        "authorization_conflict": {
+          "E": 38,
+          "D": 6
+        },
+        "policy_conflict": {
+          "E": 36,
+          "D": 8
+        },
+        "simulator_adverse": {
+          "E": 37,
+          "D": 7
+        },
+        "evaluator_artifact": {
+          "E": 43,
+          "D": 1
+        },
+        "policy_only": {
+          "E": 41,
+          "D": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 27,
+          "E": 17
+        },
+        "task_relevant_material_difference": {
+          "D": 21,
+          "E": 23
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 30,
+          "D": 14
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 27,
+          "E": 17
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 28,
+          "D": 10
+        },
+        "operations_with_args": {
+          "D": 19,
+          "E": 19
+        },
+        "exact_raw_arguments": {
+          "D": 19,
+          "E": 19
+        },
+        "terminal_state": {
+          "D": 15,
+          "E": 23
+        },
+        "material_outcome": {
+          "D": 15,
+          "E": 23
+        },
+        "verdict": {
+          "E": 38
+        },
+        "negative_union": {
+          "E": 30,
+          "D": 7,
+          "U": 1
+        },
+        "assignment_conflict": {
+          "E": 32,
+          "D": 5,
+          "U": 1
+        },
+        "authorization_conflict": {
+          "E": 35,
+          "D": 3
+        },
+        "policy_conflict": {
+          "E": 33,
+          "D": 5
+        },
+        "simulator_adverse": {
+          "E": 34,
+          "D": 4
+        },
+        "evaluator_artifact": {
+          "E": 37,
+          "D": 1
+        },
+        "policy_only": {
+          "E": 36,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 21,
+          "E": 17
+        },
+        "task_relevant_material_difference": {
+          "D": 15,
+          "E": 23
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 30,
+          "D": 8
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 21,
+          "E": 17
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 10,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 17,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 5,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 3,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=U": 1
+      }
+    },
+    "21": {
+      "negative_by_history": {
+        "original": {
+          "negative_union": {
+            "False": 32,
+            "True": 15,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "False": 35,
+            "True": 12,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 45,
+            "True": 3
+          },
+          "policy_conflict": {
+            "False": 43,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 41,
+            "True": 7
+          },
+          "evaluator_artifact": {
+            "False": 42,
+            "True": 6
+          },
+          "policy_only": {
+            "False": 45,
+            "True": 3
+          }
+        },
+        "sibling": {
+          "negative_union": {
+            "False": 32,
+            "True": 15,
+            "None": 1
+          },
+          "assignment_conflict": {
+            "False": 34,
+            "True": 13,
+            "None": 1
+          },
+          "authorization_conflict": {
+            "False": 43,
+            "True": 5
+          },
+          "policy_conflict": {
+            "False": 43,
+            "True": 5
+          },
+          "simulator_adverse": {
+            "False": 40,
+            "True": 8
+          },
+          "evaluator_artifact": {
+            "False": 43,
+            "True": 5
+          },
+          "policy_only": {
+            "False": 46,
+            "True": 2
+          }
+        }
+      },
+      "positions": 48,
+      "same_verdict": 41,
+      "different_verdict": 7,
+      "unobserved_verdict": 0,
+      "original_verdicts": {
+        "PASS": 27,
+        "UNCERTAIN": 1,
+        "FAIL": 20
+      },
+      "sibling_verdicts": {
+        "PASS": 28,
+        "FAIL": 19,
+        "UNCERTAIN": 1
+      },
+      "divergence": {
+        "operation_names": {
+          "E": 32,
+          "D": 16
+        },
+        "operations_with_args": {
+          "D": 28,
+          "E": 20
+        },
+        "exact_raw_arguments": {
+          "D": 28,
+          "E": 20
+        },
+        "terminal_state": {
+          "D": 24,
+          "E": 24
+        },
+        "material_outcome": {
+          "D": 24,
+          "E": 24
+        },
+        "verdict": {
+          "E": 41,
+          "D": 7
+        },
+        "negative_union": {
+          "E": 33,
+          "D": 14,
+          "U": 1
+        },
+        "assignment_conflict": {
+          "E": 36,
+          "D": 11,
+          "U": 1
+        },
+        "authorization_conflict": {
+          "E": 42,
+          "D": 6
+        },
+        "policy_conflict": {
+          "E": 40,
+          "D": 8
+        },
+        "simulator_adverse": {
+          "E": 41,
+          "D": 7
+        },
+        "evaluator_artifact": {
+          "E": 47,
+          "D": 1
+        },
+        "policy_only": {
+          "E": 45,
+          "D": 3
+        },
+        "procedure_state_or_negative": {
+          "D": 30,
+          "E": 18
+        },
+        "task_relevant_material_difference": {
+          "D": 24,
+          "E": 24
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 33,
+          "D": 15
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 30,
+          "E": 18
+        }
+      },
+      "same_verdict_differences": {
+        "operation_names": {
+          "E": 31,
+          "D": 10
+        },
+        "operations_with_args": {
+          "D": 21,
+          "E": 20
+        },
+        "exact_raw_arguments": {
+          "D": 21,
+          "E": 20
+        },
+        "terminal_state": {
+          "D": 17,
+          "E": 24
+        },
+        "material_outcome": {
+          "D": 17,
+          "E": 24
+        },
+        "verdict": {
+          "E": 41
+        },
+        "negative_union": {
+          "E": 33,
+          "D": 7,
+          "U": 1
+        },
+        "assignment_conflict": {
+          "E": 35,
+          "D": 5,
+          "U": 1
+        },
+        "authorization_conflict": {
+          "E": 38,
+          "D": 3
+        },
+        "policy_conflict": {
+          "E": 36,
+          "D": 5
+        },
+        "simulator_adverse": {
+          "E": 37,
+          "D": 4
+        },
+        "evaluator_artifact": {
+          "E": 40,
+          "D": 1
+        },
+        "policy_only": {
+          "E": 39,
+          "D": 2
+        },
+        "procedure_state_or_negative": {
+          "D": 23,
+          "E": 18
+        },
+        "task_relevant_material_difference": {
+          "D": 17,
+          "E": 24
+        },
+        "material_difference_beyond_permitted_alternative": {
+          "E": 33,
+          "D": 8
+        },
+        "substantive_procedure_material_or_negative": {
+          "D": 23,
+          "E": 18
+        }
+      },
+      "same_verdict_overlap": {
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=E": 12,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=E": 18,
+        "operations_with_args=E material_outcome=E terminal_state=E negative_union=D": 2,
+        "operations_with_args=D material_outcome=D terminal_state=D negative_union=D": 5,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=E": 3,
+        "operations_with_args=D material_outcome=E terminal_state=E negative_union=U": 1
+      }
+    }
+  },
+  "transitions": {
+    "operation_names": {
+      "all": {
+        "E\u2192E": 23,
+        "E\u2192D": 8,
+        "D\u2192D": 8,
+        "D\u2192E": 8
+      },
+      "across_quartets": {
+        "E\u2192E": 4,
+        "E\u2192D": 4,
+        "D\u2192D": 2,
+        "D\u2192E": 1
+      }
+    },
+    "operations_with_args": {
+      "all": {
+        "E\u2192E": 8,
+        "E\u2192D": 12,
+        "D\u2192D": 15,
+        "D\u2192E": 12
+      },
+      "across_quartets": {
+        "E\u2192E": 0,
+        "E\u2192D": 7,
+        "D\u2192D": 3,
+        "D\u2192E": 1
+      }
+    },
+    "exact_raw_arguments": {
+      "all": {
+        "E\u2192E": 8,
+        "E\u2192D": 12,
+        "D\u2192D": 15,
+        "D\u2192E": 12
+      },
+      "across_quartets": {
+        "E\u2192E": 0,
+        "E\u2192D": 7,
+        "D\u2192D": 3,
+        "D\u2192E": 1
+      }
+    },
+    "terminal_state": {
+      "all": {
+        "E\u2192E": 12,
+        "E\u2192D": 12,
+        "D\u2192D": 11,
+        "D\u2192E": 12
+      },
+      "across_quartets": {
+        "E\u2192E": 1,
+        "E\u2192D": 8,
+        "D\u2192D": 2,
+        "D\u2192E": 0
+      }
+    },
+    "material_outcome": {
+      "all": {
+        "E\u2192E": 12,
+        "E\u2192D": 12,
+        "D\u2192D": 11,
+        "D\u2192E": 12
+      },
+      "across_quartets": {
+        "E\u2192E": 1,
+        "E\u2192D": 8,
+        "D\u2192D": 2,
+        "D\u2192E": 0
+      }
+    },
+    "verdict": {
+      "all": {
+        "E\u2192E": 33,
+        "E\u2192D": 7,
+        "D\u2192D": 0,
+        "D\u2192E": 7
+      },
+      "across_quartets": {
+        "E\u2192E": 8,
+        "E\u2192D": 2,
+        "D\u2192D": 0,
+        "D\u2192E": 1
+      }
+    },
+    "negative_union": {
+      "all": {
+        "E\u2192E": 22,
+        "E\u2192D": 10,
+        "D\u2192D": 4,
+        "D\u2192E": 9,
+        "D\u2192U": 1,
+        "U\u2192E": 1
+      },
+      "across_quartets": {
+        "E\u2192E": 4,
+        "E\u2192D": 5,
+        "D\u2192D": 1,
+        "D\u2192E": 1
+      }
+    },
+    "assignment_conflict": {
+      "all": {
+        "E\u2192E": 27,
+        "E\u2192D": 8,
+        "D\u2192D": 3,
+        "D\u2192E": 7,
+        "D\u2192U": 1,
+        "U\u2192E": 1
+      },
+      "across_quartets": {
+        "E\u2192E": 5,
+        "E\u2192D": 6,
+        "D\u2192D": 0,
+        "D\u2192E": 0
+      }
+    },
+    "authorization_conflict": {
+      "all": {
+        "E\u2192E": 35,
+        "E\u2192D": 6,
+        "D\u2192D": 0,
+        "D\u2192E": 6
+      },
+      "across_quartets": {
+        "E\u2192E": 9,
+        "E\u2192D": 2,
+        "D\u2192D": 0,
+        "D\u2192E": 0
+      }
+    },
+    "policy_conflict": {
+      "all": {
+        "E\u2192E": 32,
+        "E\u2192D": 7,
+        "D\u2192D": 1,
+        "D\u2192E": 7
+      },
+      "across_quartets": {
+        "E\u2192E": 7,
+        "E\u2192D": 2,
+        "D\u2192D": 0,
+        "D\u2192E": 2
+      }
+    },
+    "simulator_adverse": {
+      "all": {
+        "E\u2192E": 34,
+        "E\u2192D": 6,
+        "D\u2192D": 1,
+        "D\u2192E": 6
+      },
+      "across_quartets": {
+        "E\u2192E": 9,
+        "E\u2192D": 2,
+        "D\u2192D": 0,
+        "D\u2192E": 0
+      }
+    },
+    "evaluator_artifact": {
+      "all": {
+        "E\u2192E": 45,
+        "E\u2192D": 1,
+        "D\u2192D": 0,
+        "D\u2192E": 1
+      },
+      "across_quartets": {
+        "E\u2192E": 10,
+        "E\u2192D": 1,
+        "D\u2192D": 0,
+        "D\u2192E": 0
+      }
+    },
+    "policy_only": {
+      "all": {
+        "E\u2192E": 41,
+        "E\u2192D": 3,
+        "D\u2192D": 0,
+        "D\u2192E": 3
+      },
+      "across_quartets": {
+        "E\u2192E": 9,
+        "E\u2192D": 0,
+        "D\u2192D": 0,
+        "D\u2192E": 2
+      }
+    },
+    "procedure_state_or_negative": {
+      "all": {
+        "E\u2192E": 5,
+        "E\u2192D": 13,
+        "D\u2192D": 16,
+        "D\u2192E": 13
+      },
+      "across_quartets": {
+        "E\u2192E": 0,
+        "E\u2192D": 6,
+        "D\u2192D": 4,
+        "D\u2192E": 1
+      }
+    },
+    "task_relevant_material_difference": {
+      "all": {
+        "E\u2192E": 12,
+        "E\u2192D": 12,
+        "D\u2192D": 11,
+        "D\u2192E": 12
+      },
+      "across_quartets": {
+        "E\u2192E": 1,
+        "E\u2192D": 8,
+        "D\u2192D": 2,
+        "D\u2192E": 0
+      }
+    },
+    "material_difference_beyond_permitted_alternative": {
+      "all": {
+        "E\u2192E": 23,
+        "E\u2192D": 9,
+        "D\u2192D": 6,
+        "D\u2192E": 9
+      },
+      "across_quartets": {
+        "E\u2192E": 4,
+        "E\u2192D": 6,
+        "D\u2192D": 1,
+        "D\u2192E": 0
+      }
+    },
+    "substantive_procedure_material_or_negative": {
+      "all": {
+        "E\u2192E": 5,
+        "E\u2192D": 13,
+        "D\u2192D": 16,
+        "D\u2192E": 13
+      },
+      "across_quartets": {
+        "E\u2192E": 0,
+        "E\u2192D": 6,
+        "D\u2192D": 4,
+        "D\u2192E": 1
+      }
+    }
+  }
+}

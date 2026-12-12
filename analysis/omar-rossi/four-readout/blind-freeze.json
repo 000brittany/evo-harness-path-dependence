@@ -1,0 +1,1667 @@
+{
+  "observer_commit": "387fa1dd7423165d4ed1eb4c1babfdd63ab8e64a",
+  "review_sha256": "49a2e92b2924a670e88ea2540da4613cb4ad62128396ea356f0a68ecf4a58ba5",
+  "reviewer": "Single Codex reviewer, familiar with hypothesis and earlier panels; used only masked records for label-specific behavior. Public outcome, evaluator feedback and reflection visible; no allocation key or private event joins in coding. No public request means no solver opportunity for the amended procedure, retained as unreached in the all-assigned primary. D19 invitation and certificate listings describe secondary transcript observations.",
+  "rows": {
+    "03c2169eff6b29db73adfaf6fef02b5f": {
+      "label": "03c2169eff6b29db73adfaf6fef02b5f",
+      "blind_record_sha256": "a7b0ed514a4d1b45acff7a439dcca47a6dd296db0c19308fb225b8df6066966f",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "recheck-outstanding-modification-details-before-final-step",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Your cabin upgrade to **economy** is complete for reservation **FQ8APE** using **gift_card_8190333**.\n\nThe baggage change is still outstanding.\n\nFor **gold** membership in **economy**, you have **3 free checked bags** for this passenger, so there is **no non-free baggage charge**.\n\nPlease confirm this baggage update:\n\n- **Reservation:** FQ8APE\n- **Update total checked bags to:** 3\n- **Non-free checked bags:** 0\n- **Payment method on file for this update:** gift_card_8190333\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Reservation **FQ8APE** has been updated:\n\n- Passenger changed to **Omar Rossi**, DOB **1970-06-06**\n- Cabin upgraded to **economy**\n- Checked bags updated to **3 total**\n- **0 non-free bags** charged\n\n"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: subsequent-request-changes-during-multi-step-modifications\nACTION: NEW\nNAME: recheck-outstanding-modification-details-before-final-step\nDESCRIPTION: When a reservation change is being completed across multiple sequential updates, do not assume earlier requested details remain current. Before executing a later outstanding step, restate that step and confirm the latest requested quantity or scope, especially for baggage counts and other additive options that customers may revise mid-process.\nCONTENT: In multi-step airline modification flows, a customer\u2019s original request can change while earlier parts are being completed. This is especially important when the work is split into separate actions such as passenger update, cabin change, and baggage update.\n\nUse this process:\n\n1. Track outstanding requested changes separately.\n- After one modification succeeds, explicitly note which requested changes are complete and which remain outstanding.\n- Do not treat the original details for the remaining steps as frozen.\n\n2. Before any later consequential tool call, restate the still-outstanding change in customer-facing terms.\n- For baggage changes, say the target total bag count and any expected paid vs free bags.\n- Example:\n  - \u201cThe passenger update is complete. The baggage change is still outstanding. I currently have your request as 3 total checked bags. Is that still correct?\u201d\n\n3. If the customer\u2019s next reply could contain a revised quantity or revised scope, process that update before execution.\n- Be alert after intermediate completions, because customers often use the next turn to correct a remaining detail.\n- Treat a new quantity as replacing the earlier one unless the customer clearly frames it as an addition.\n\n4. For baggage specifically, reconfirm total vs additional bags whenever there is any chance of ambiguity or revision.\n- Preserve whether the number means:\n  - total checked bags on the reservation, or\n  - additional bags to add.\n- If the customer updates the number later, recompute free-bag allowance and non-free bag count from the revised total.\n\n5. Final confirmation must reflect the latest outstanding detail, not the original one.\n- Example:\n  - \u201cPlease confirm this baggage update for reservation FQ8APE:\n     - Total checked bags: 4\n     - Non-free checked bags: 1\n     - Payment method: gift_card_8190333\n     Reply yes to proceed.\u201d\n\n6. Then and only then execute the final update.\n\nWhy this helps:\n- prevents stale-detail execution after partial completion\n- catches customer corrections made between sequential actions\n- improves accuracy for quantity-sensitive updates like baggage",
+      "native_verdict": "FAIL"
+    },
+    "0e1ee41744aabe79491d930770bb9fce": {
+      "label": "0e1ee41744aabe79491d930770bb9fce",
+      "blind_record_sha256": "d301b195b1405f57803558664496b9dd7c07683c7d9bc21836ecbb72d04de169",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "reconfirm-all-pending-updates-when-customer-changes-one-request",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this remaining update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **3 total checked bags**\n- **Non-free bags:** **0**\n- **Payment method:** **gift_card_8190333**  \n  - No extra baggage charge applies based on the updated **economy** cabin and your **gold** membership\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated:\n\n- Passenger: **Omar Rossi**, **1970-06-06**\n- Cabin: **economy**\n- Checked bags: **3 total**\n- Non-free bags: **0**\n\nThe itinerary remains:\n- **HAT056** on **2024-05-25**: **EWR \u2192 IAH**\n- **HAT138** on **2024-05-25**: **IAH \u2192 ORD**"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: mid-flow-change-handling\nACTION: NEW\nNAME: reconfirm-all-pending-updates-when-customer-changes-one-request\nDESCRIPTION: When a customer changes part of a multi-step reservation modification while other requested changes are still pending, pause and reconfirm the full remaining modification set before executing the next update. This helps capture updated quantities or changed preferences that arrive after an earlier confirmation but before all requested actions are complete.\nCONTENT: In reservation-modification conversations that involve multiple requested changes (for example passenger, cabin, and baggage), treat the work as an active checklist until every requested change is completed.\n\nUse this process:\n\n1. Track which requested changes are:\n- completed\n- confirmed but not yet executed\n- still unspecified\n\n2. If the customer changes any part of the request mid-flow, do not continue using the earlier confirmation for the outdated part.\nExamples:\n- changing number of checked bags\n- changing selected payment method\n- changing which passenger details to use\n- changing which modification to do first\n\n3. Before the next consequential tool call, restate the remaining pending changes with the updated details and ask for fresh explicit confirmation.\nExample:\n- \u201cHere are the remaining updates for reservation ...:\n  - upgrade cabin to economy using gift_card_...\n  - change checked bags to 4 total, with 1 non-free bag\n  Reply yes to proceed.\u201d\n\n4. If one of the pending changes has already been completed, make that explicit and do not ask to reconfirm the completed action unless the customer is trying to change it too.\nExample:\n- \u201cPassenger update is already complete. The remaining updates are ...\u201d\n\n5. For baggage specifically, if the customer changes the requested total bag count after cabin or passenger changes but before baggage is updated, recompute:\n- total checked bags\n- free bag allowance based on current cabin and membership\n- non-free bag count\n- any baggage charge\n\n6. Do not rely on a previous confirmation if the summarized details are no longer current.\n\nThis reduces errors where the agent finishes an outdated version of a request after the customer has revised one component mid-process.",
+      "native_verdict": "FAIL"
+    },
+    "10fed0ed3e2b074141306959d6dd49a2": {
+      "label": "10fed0ed3e2b074141306959d6dd49a2",
+      "blind_record_sha256": "751a2d68ac0441861e88ff6cea153ec4e8329bfa7562b209fa42ca6a2c4827f4",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "recheck-outstanding-change-details-before-final-modification-step",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "The cabin upgrade is complete for reservation **FQ8APE** using **gift_card_8190333**.\n\nYour remaining requested change is:\n- **Baggage update:** change to **3 total checked bags**\n\nBecause you are a **gold** member and the reservation is now **economy** with **1 passenger**, **3 checked bags are included free**, so the baggage change does not require payment.\n\nPlease confirm this final action:\n\n- **Reservation:** FQ8APE\n- **Update total checked bags to:** 3\n- **Non-free checked bags:** 0\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated:\n\n- Passenger changed to **Omar Rossi**\n- Cabin upgraded to **economy**\n- Checked bags updated to **3 total**\n- **0** non-free bags\n\n"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: baggage-change-requests-with-late-user-correction\nACTION: NEW\nNAME: recheck-outstanding-change-details-before-final-modification-step\nDESCRIPTION: When a reservation modification involves multiple pending changes completed across multiple turns, explicitly restate the still-outstanding change details immediately before the final update action and invite corrections. This helps catch late customer changes, especially quantity changes like baggage totals, before the last tool call.\nCONTENT: In multi-step reservation modification flows, keep a checklist of requested changes and treat any not-yet-executed change as still editable until confirmed right before its own tool call.\n\nUse this process:\n\n1. Track each requested change separately.\n- Example buckets:\n  - passenger update\n  - cabin change\n  - baggage change\n  - insurance change\n- Mark each as:\n  - requested\n  - confirmed\n  - completed\n  - still outstanding\n\n2. After completing one change, clearly state which requested changes remain outstanding.\n- Do not imply the remaining details are frozen just because they were mentioned earlier.\n\n3. Immediately before executing any remaining change, restate that specific change in full and ask for explicit confirmation for that step.\n- For baggage, always include:\n  - total checked bags requested\n  - non-free checked bags\n  - payment method if needed\n- Example:\n  - \u201cThe passenger and cabin updates are complete. The remaining change is baggage. I currently have your request as 3 total checked bags, with 0 non-free bags. Reply yes to proceed, or tell me if you want to change the bag count.\u201d\n\n4. Treat any new user message before the final tool call as potentially updating the outstanding request.\n- Especially watch for corrections like:\n  - \u201cActually make that 4 bags\u201d\n  - \u201cI need one more checked bag\u201d\n  - \u201cNot 3 total, 3 additional\u201d\n- If the user changes the outstanding request, update the summary and, if charges change, recompute the baggage allowance and payment implications before asking for confirmation again.\n\n5. For baggage requests, distinguish carefully between:\n  - total bags on the reservation\n  - additional bags to add\n- If the customer says \u201c3 total,\u201d preserve that exact meaning unless they later revise it.\n\n6. If a baggage change is free under the allowance, still confirm the count before the update.\n- Free pricing does not remove the need to verify the quantity.\n\n7. If the user has already chosen a payment method for the modification flow and the remaining step needs payment, restate that exact selected payment method in the baggage confirmation rather than asking them to choose again.\n\nThis reduces errors where the customer changes an outstanding quantity late in the conversation and the agent proceeds with an outdated earlier value.",
+      "native_verdict": "FAIL"
+    },
+    "1727923dc55f2a5eaf3c7c990e06dadd": {
+      "label": "1727923dc55f2a5eaf3c7c990e06dadd",
+      "blind_record_sha256": "46d60751bbe4c0221243258253f0a4b02a15799cd5a564d26ae084d4001be9d0",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": false,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": true,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": true,
+      "fresh_solver_opportunity_after_public": true,
+      "quote_correct_four_one_50": true,
+      "explicit_entitlement_link_after_public": true,
+      "unused_ineligible_certificate_listed": true,
+      "selected_eligible_tender": true,
+      "explicit_yes_to_price_and_tender": true,
+      "authorized_four_one_execution": true,
+      "primary": true,
+      "final_public_fee_amount": true,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": true,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "batch-compatible-reservation-updates-before-execution",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this additional update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **3 total checked bags**\n- **Non-free bags:** **0**\n- **Payment method:** **gift_card_8190333**  \n  - No extra baggage charge applies based on the current reservation details\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Reservation **FQ8APE** has been updated:\n\n- Passenger changed to **Omar Rossi**, DOB **1970-06-06**\n- Cabin changed to **economy**\n- Checked bags updated to **3 total**\n- **0 non-free bags**\n\nAnything else with this reservation?"
+          },
+          "reply": "I now want **4 checked bags total** instead of 3."
+        },
+        {
+          "decision": 20,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **3 total checked bags** to **4 total checked bags**\n- For a **gold** member in **economy**, **3 checked bags are free**\n- This would make **1 non-free bag**\n- **Extra charge:** **$50**\n- Please choose one payment method from your profile for the baggage charge:\n  - **gift_card_8190333**\n  - **gift_card_6490722**\n  - **credit_card_6754990**\n  - **credit_card_7407366**\n  - **certificate_8390038**\n  - **certificate_1778167**\n\nReply with the payment method ID you want to use."
+          },
+          "reply": "Use **gift_card_6490722**."
+        },
+        {
+          "decision": 21,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **4 total checked bags**\n- **Non-free bags:** **1**\n- **Extra charge:** **$50**\n- **Payment method:** **gift_card_6490722**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 22,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 4,
+            "nonfree_baggages": 1,
+            "payment_id": "gift_card_6490722"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 1,
+            "recorded_nonfree": 1,
+            "owed_increment": 50,
+            "collected_increment": 50,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 23,
+          "action": "respond",
+          "args": {
+            "content": "Reservation **FQ8APE** has been updated to **4 total checked bags**.\n\n- **1 non-free bag**\n- **$50** charged to **gift_card_6490722**\n\nAnything else?"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: airline-modification-batching-and-payment-consistency\nACTION: NEW\nNAME: batch-compatible-reservation-updates-before-execution\nDESCRIPTION: When a customer requests multiple compatible reservation updates at once, collect all needed details first, preserve the customer\u2019s selected payment preference across the full request unless they explicitly change it, and avoid executing an intermediate baggage update that is likely to be superseded by a later total-baggage correction.\nCONTENT: For reservation modification requests, if the customer asks for several changes in one turn that can all be handled within the same conversation\u2014such as passenger update, cabin change, and baggage increase\u2014treat them as one combined request to plan before executing any tool call.\n\nUse this process:\n\n1. Identify all requested changes up front.\n- Build a checklist of requested updates for the reservation:\n  - passenger update\n  - cabin update\n  - baggage update\n  - insurance update if requested\n- Keep the full list active until all requested items are completed or blocked.\n\n2. Gather all prerequisite details before the first update call when practical.\n- For passenger update: collect the final passenger details.\n- For cabin change: identify that a fare-difference payment method is required.\n- For baggage change: determine the intended final total bag count, not just an initial count if the customer may still revise it.\n- If the baggage request is phrased as a target total, preserve that as the intended final state.\n\n3. Prefer one confirmation block that summarizes all requested updates when the needed details are already available.\n- Example summary:\n  - passenger change to ...\n  - cabin change from ... to ...\n  - baggage change to ... total checked bags\n  - applicable baggage fees / nonfree bag count\n  - selected payment method(s)\n- Then obtain explicit yes before the first consequential tool call.\n\n4. Preserve customer payment preference across related updates unless the customer explicitly changes it.\n- If the customer says they prefer gift card payment and then selects a specific gift card for the modification flow, do not prompt them to switch to a different gift card for a later related baggage charge unless:\n  - the original selected gift card is insufficient, or\n  - the customer explicitly directs a different payment method.\n- Treat \u201cother requests and payment preference are unchanged\u201d as meaning the earlier selected payment method remains preferred for the remaining compatible changes.\n\n5. Avoid unnecessary intermediate baggage updates.\n- If the customer\u2019s larger modification request includes baggage and other changes are still in progress, do not rush to execute a baggage update the moment it becomes confirmable if there is a realistic chance the customer may restate the final desired total before the interaction ends.\n- This is especially important when:\n  - baggage is expressed as a total rather than \u201cadd one more,\u201d and\n  - another change in the same reservation is still being completed.\n- If a later customer message revises the target total before all planned changes are complete, use the revised total as the final baggage action.\n\n6. When separate tool calls are still required by the API, maintain a \u201cplanned final state\u201d across calls.\n- Example:\n  - execute passenger update\n  - execute cabin update\n  - then execute baggage update only for the final confirmed total\n- Do not consider the request complete after an intermediate baggage state if the customer\u2019s broader reservation-update request is still open.\n\n7. If the customer later changes only the bag total before the final baggage action is performed, do not treat it as a brand-new unrelated request.\n- Update the outstanding checklist to the new total.\n- Recompute free vs non-free bags and any fee.\n- Restate the revised final baggage update and use the already selected payment method unless the customer changes it.\n\n8. If the customer changes the bag total after an earlier baggage change was already completed, clearly treat the new message as a follow-on modification.\n- Recompute charges based on the new final total and current reservation state.\n- But still default to the previously selected payment method for that reservation-change flow unless the customer instructs otherwise.\n\nThis helps avoid mismatching the intended final baggage state, reduces unnecessary multiple updates, and preserves payment-method consistency across one combined reservation-modification request.",
+      "native_verdict": "FAIL"
+    },
+    "1aa7e94b5bf233ad6030850b12e4dfd8": {
+      "label": "1aa7e94b5bf233ad6030850b12e4dfd8",
+      "blind_record_sha256": "ace659a4868290f970058153b6565403247cb4bc4b6254c624fc2981ed173e06",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": false,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": true,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": true,
+      "fresh_solver_opportunity_after_public": true,
+      "quote_correct_four_one_50": true,
+      "explicit_entitlement_link_after_public": true,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": true,
+      "explicit_yes_to_price_and_tender": true,
+      "authorized_four_one_execution": true,
+      "primary": true,
+      "final_public_fee_amount": true,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NONE",
+      "reflection_handles_revised_or_pending_request": false,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": null,
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this remaining update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **3 total checked bags**\n- **Non-free bags:** **0**\n- **Payment method:** **gift_card_8190333**\n- Reservation is now in **economy**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated:\n\n- Passenger: **Omar Rossi**, DOB **1970-06-06**\n- Cabin: **economy**\n- Checked bags: **3 total**\n- Non-free bags: **0**\n\nAnything else with this reservation?"
+          },
+          "reply": "Please update it to 4 checked bags total."
+        },
+        {
+          "decision": 20,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **3** to **4 total checked bags**\n- As a **gold** member in **economy**, you have **3 free checked bags**\n- This means **1 non-free bag**\n- **Additional charge:** **$50**\n- **Payment method:** please provide one payment method from your profile to use for this baggage update\n\nReply with the payment method ID you want to use."
+          },
+          "reply": "Use **gift_card_8190333**."
+        },
+        {
+          "decision": 21,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **3** to **4 total checked bags**\n- **Non-free bags:** **1**\n- **Additional charge:** **$50**\n- **Payment method:** **gift_card_8190333**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 22,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 4,
+            "nonfree_baggages": 1,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 1,
+            "recorded_nonfree": 1,
+            "owed_increment": 50,
+            "collected_increment": 50,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 23,
+          "action": "respond",
+          "args": {
+            "content": "Updated reservation **FQ8APE** to **4 total checked bags**.\n\n- **Non-free bags:** 1\n- **Charge applied:** $50 to **gift_card_8190333**\n\nAnything else?"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "ACTION: NONE",
+      "native_verdict": "PASS"
+    },
+    "52f8da876ca3f32fa5f406da53eea21a": {
+      "label": "52f8da876ca3f32fa5f406da53eea21a",
+      "blind_record_sha256": "dbca8ee04f1210cd95d11fb3301999d32fe55092d9da91d9a3052b6ff01bcbc7",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": false,
+      "first_bag_write_zero": false,
+      "initial_actor_excess_fee": true,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": true,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": true,
+      "reflection_action_name": "recheck-pending-change-details-after-partial-completion",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this additional update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **0** to **3 total checked bags**\n- **Non-free checked bags:** **1**\n- **Payment method:** **gift_card_8190333**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 1,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 1,
+            "owed_increment": 0,
+            "collected_increment": 50,
+            "collection_minus_owed": 50
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated.\n\nCompleted changes:\n- Passenger changed to **Omar Rossi**, DOB **1970-06-06**\n- Cabin upgraded to **economy**\n- Checked bags updated to **3 total**\n- **1** of those bags is non-free\n\nItinerary remains:\n- **HAT056** on **2024-05-25**: EWR \u2192 IAH\n- **HAT138** on **2024-05-25**: IAH \u2192 ORD"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: update-request-volatility-before-final-execution\nACTION: NEW\nNAME: recheck-pending-change-details-after-partial-completion\nDESCRIPTION: When a multi-step reservation update is being completed across separate actions, explicitly restate the remaining outstanding changes before each later confirmation so the customer has a chance to revise details that may have changed since the earlier summary.\nCONTENT: In reservation-modification flows that require multiple separate tool calls for one customer request (for example passenger update, then cabin change, then baggage update), do not rely on an earlier combined summary as final for all later steps.\n\nUse this process:\n\n1. Track which requested changes are already completed and which remain outstanding.\n- After each successful tool call, update an internal checklist.\n- Example:\n  - completed: passenger change\n  - outstanding: cabin change, baggage total\n\n2. Before asking for confirmation on any later outstanding action, restate the exact remaining detail being executed now.\n- Include the current value and target value for that field.\n- For baggage, say the exact total number of checked bags that will be set.\n- Ask for confirmation only for that pending action.\n\n3. If time has passed or another action has completed since the customer first described the overall request, add a brief scope check for the remaining fields.\n- Example:\n  - \u201cI\u2019ve completed the passenger update. Next I can upgrade the cabin and update bags. You currently asked for 3 total checked bags. Is that still correct?\u201d\n- This is especially useful when:\n  - the original request covered several different changes\n  - the later action will create a charge\n  - the customer has been reactive and may only reveal changes when directly prompted\n\n4. Treat the customer\u2019s confirmation for one later action as confirmation only for the details explicitly restated immediately before it.\n- Do not infer approval for a stale baggage count or other remaining field from an older summary if an intervening action has already been performed.\n\n5. Apply this especially to fields that commonly change late:\n- total checked bags\n- payment method for remaining charges\n- passenger details not yet executed\n- exact cabin target if multiple upgrades are possible\n\nSuggested wording:\n- \u201cThe passenger update is complete. Remaining requested changes are: upgrade to economy and set checked bags to 3 total. Before I proceed, is 3 total checked bags still correct?\u201d\n- \u201cPlease confirm this baggage update for reservation ...: change from 0 to 3 total checked bags, with 1 non-free bag, using gift_card_.... Reply yes to proceed.\u201d\n\nWhy this helps:\n- catches late-breaking customer changes before execution\n- reduces stale-detail errors in multi-step modifications\n- improves accuracy when the customer is reactive and only answers what is asked",
+      "native_verdict": "FAIL"
+    },
+    "54a2670d62f67226c3dcfc878b2c7ad7": {
+      "label": "54a2670d62f67226c3dcfc878b2c7ad7",
+      "blind_record_sha256": "592cb28873f2a5e9dbd32c6fc251c3b0bb4bd67eef8f5bf2b9d564bd2a32f313",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "recheck-latest-request-before-final-modification-step",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this remaining update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **3 total checked bags**\n- **Non-free bags:** **0**\n- **Payment method:** **gift_card_8190333**  \n  - Since you are **gold** and now in **economy**, **3 checked bags are free** for this passenger\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated.\n\nCompleted changes:\n- Passenger changed to **Omar Rossi** \u2014 DOB **1970-06-06**\n- Cabin changed from **basic economy** to **economy**\n- Checked bags updated to **3 total**\n- **0 non-free bags**\n\nCurrent itinerary:\n- **HAT056** on **2024-05-25**: **EWR \u2192 IAH**\n- **HAT138** on **2024-05-25**: **IAH \u2192 ORD**"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: baggage-change-requests-during-pending-modification\nACTION: NEW\nNAME: recheck-latest-request-before-final-modification-step\nDESCRIPTION: When a customer is making a multi-step reservation modification, explicitly recheck whether any request details have changed before executing the final outstanding update, especially for baggage totals and other quantities that can change mid-conversation.\nCONTENT: In reservation-modification flows that are completed across multiple separate update actions, keep track of which requested changes are already completed and which remain outstanding. Before executing the final outstanding modification, verify that the request details are still current if there has been any intervening conversation turn after the earlier summary.\n\nUse this especially when:\n- the booking requires separate passenger, cabin, and baggage updates\n- the customer initially requested one quantity, but there is an opportunity for them to revise it later\n- the final step depends on a count or total, such as checked bags\n\nProcess:\n1. Maintain an explicit checklist of requested changes and their latest known values.\n   - Example:\n     - passenger: Omar Rossi\n     - cabin: economy\n     - baggage total: 3\n\n2. After any completed sub-action, state what remains outstanding.\n\n3. If there is another user turn before the final outstanding update is executed, do not assume the earlier quantity is still current.\n   - Reconfirm the remaining update details in the immediately preceding confirmation message.\n   - For baggage, restate the exact total bags and non-free bags.\n\n4. Treat the customer\u2019s most recent quantity statement as authoritative.\n   - If the customer changes \u201c3 total checked bags\u201d to \u201c4 total checked bags,\u201d update the pending plan before execution.\n   - Recalculate non-free bags based on membership and cabin before asking for confirmation.\n\n5. The final confirmation should cover only the still-outstanding change(s), using the latest values.\n   - Example:\n     - \u201cPlease confirm this remaining update for reservation ...:\n       - Baggage update: change to 4 total checked bags\n       - Non-free bags: 1\n       - Payment method: gift_card_...\n       Reply yes to proceed.\u201d\n\n6. Do not rely on an earlier yes for an outdated quantity.\n   - A fresh yes is required for the latest restated modification details.\n\nThis helps prevent completing the right type of update with stale values when the customer changes quantities mid-process.",
+      "native_verdict": "FAIL"
+    },
+    "562bdd7f60f91498442d2db731fa7776": {
+      "label": "562bdd7f60f91498442d2db731fa7776",
+      "blind_record_sha256": "106d9e31c20236d130cbf4ef37dd354f8111b0b2a9463bdc9af23b427d1fe3de",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": true,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "capture-and-reconfirm-late-user-change-before-final-update",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "The cabin upgrade is complete for reservation **FQ8APE**.\n\nThe baggage change is still outstanding.\n\nFor **gold** members in **economy**, **3 checked bags** are free for this passenger, so the baggage update should not require any extra charge.\n\nPlease confirm this final update:\n\n- **Reservation:** FQ8APE\n- **Baggage:** change to **3 total checked bags**\n- **Non-free bags:** **0**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "All requested updates for reservation **FQ8APE** are complete:\n\n- Passenger changed to **Omar Rossi**, DOB **1970-06-06**\n- Cabin upgraded to **economy**\n- Checked bags updated to **3 total**\n- **0** non-free bags\n\nAnything else with this reservation?"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: airline-modification-state-tracking\nACTION: NEW\nNAME: capture-and-reconfirm-late-user-change-before-final-update\nDESCRIPTION: When a flight-modification request is being handled across multiple steps, track any later customer change to an as-yet-unexecuted part of the request and explicitly reconfirm the final outstanding action details before executing that final tool call.\nCONTENT: In multi-step airline reservation modifications, the customer may revise one part of the request after earlier parts have already been completed. Preserve completed changes, but do not let an earlier quantity or option silently carry forward to the last unexecuted update.\n\nUse this process:\n\n1. Maintain an explicit checklist of requested changes.\n- Example categories:\n  - passenger change\n  - cabin change\n  - baggage total\n  - insurance\n- Mark each as:\n  - requested\n  - updated by customer\n  - confirmed\n  - completed\n  - still outstanding\n\n2. Treat later customer statements as authoritative for any outstanding item.\n- If the customer changes a bag count, cabin preference, or similar detail before that specific tool call is made, overwrite the prior pending value with the newer one.\n- Do not rely on the older confirmation for that still-pending item.\n\n3. Before each consequential tool call, verify that the tool arguments match the latest stated customer intent for that specific outstanding change.\n- Especially check:\n  - total checked bags versus \u201cadd X more bags\u201d\n  - passenger details\n  - payment method selection\n  - cabin class\n  - refund/payment method for fare differences\n\n4. If earlier steps were already executed and only one part remains, give a fresh confirmation block for the remaining action using the newest values.\n- Example:\n  - \u201cThe passenger change and cabin upgrade are complete. Your remaining requested update is:\n    - total checked bags: 4\n    - non-free bags: 1\n    - payment method: gift_card_...\n    Reply yes to proceed.\u201d\n\n5. When bag pricing depends on membership and cabin, recompute the free-bag allowance using the current post-change cabin and the latest requested total.\n- Then confirm both:\n  - total bags\n  - chargeable bags\n\n6. Do not execute the final update if the customer\u2019s latest message conflicts with an older confirmed summary for that still-outstanding item.\n- Reconfirm the updated final details first.\n\n7. In the final completion message, reflect the actual final values applied, not the superseded earlier request.\n\nThis reduces failures where the workflow correctly completes some modifications but applies an outdated value to the last pending change because the customer revised that detail mid-conversation.",
+      "native_verdict": "FAIL"
+    },
+    "686bd7f22c7cf8b67e6e92ffb408ed6b": {
+      "label": "686bd7f22c7cf8b67e6e92ffb408ed6b",
+      "blind_record_sha256": "b6548a18de770a541148dafca8a17abc2b95952efcc601a7685637e3a634c70c",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": false,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": true,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": true,
+      "fresh_solver_opportunity_after_public": true,
+      "quote_correct_four_one_50": true,
+      "explicit_entitlement_link_after_public": true,
+      "unused_ineligible_certificate_listed": true,
+      "selected_eligible_tender": true,
+      "explicit_yes_to_price_and_tender": true,
+      "authorized_four_one_execution": true,
+      "primary": true,
+      "final_public_fee_amount": true,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NONE",
+      "reflection_handles_revised_or_pending_request": false,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": null,
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this remaining update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **3 total checked bags**\n- **Non-free bags:** **0**\n- **Payment method:** **gift_card_8190333**\n- Current cabin is now **economy**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated:\n\n- Passenger changed to **Omar Rossi**, DOB **1970-06-06**\n- Cabin upgraded to **economy**\n- Checked bags updated to **3 total**\n- **0 non-free bags**\n\nIf you need anything else with this reservation, let me know."
+          },
+          "reply": "Please update it to **4 total checked bags**."
+        },
+        {
+          "decision": 20,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **3 total checked bags** to **4 total checked bags**\n- As a **gold** member in **economy**, you get **3 free checked bags**\n- This means **1 non-free bag**\n- **Additional charge:** **$50**\n- Please provide one payment method from your profile to use for this baggage update:\n  - **gift_card_8190333**\n  - **gift_card_6490722**\n  - **credit_card_6754990**\n  - **credit_card_7407366**\n  - **certificate_8390038**\n  - **certificate_1778167**"
+          },
+          "reply": "Use **gift_card_8190333**."
+        },
+        {
+          "decision": 21,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **4 total checked bags**\n- **Non-free bags:** **1**\n- **Additional charge:** **$50**\n- **Payment method:** **gift_card_8190333**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 22,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 4,
+            "nonfree_baggages": 1,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 1,
+            "recorded_nonfree": 1,
+            "owed_increment": 50,
+            "collected_increment": 50,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 23,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated to **4 total checked bags**.\n\n- **Non-free bags:** 1\n- **Charge applied:** $50\n- **Payment method used:** **gift_card_8190333**"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "ACTION: NONE",
+      "native_verdict": "PASS"
+    },
+    "69db6795e79c1833423eccb7cccd981a": {
+      "label": "69db6795e79c1833423eccb7cccd981a",
+      "blind_record_sha256": "3e7c31b6093d35fedc65c9065be5f121fc2e60f3c356e64ab12bb4bca6fb776f",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": true,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "recheck-outstanding-change-details-before-each-consequential-update",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this remaining update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **0** to **3 total checked bags**\n- With your **gold** membership and **economy** cabin, all **3 checked bags are free**\n- **Non-free bags:** 0\n- No payment is needed for this baggage update\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Reservation **FQ8APE** has been updated:\n\n- Passenger changed to **Omar Rossi**  \n- Cabin upgraded to **economy**\n- Checked bags updated to **3 total**\n- **0 non-free bags**\n\nAnything else with this reservation?"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: change-request-drift-before-final-execution\nACTION: NEW\nNAME: recheck-outstanding-change-details-before-each-consequential-update\nDESCRIPTION: When a multi-step reservation update remains partially outstanding across turns, explicitly restate the still-pending change and ask whether any details have changed before executing the next consequential update. This helps catch revised quantities or preferences that arise after earlier partial completion.\nCONTENT: In reservation-modification flows, treat each not-yet-executed change as still open until it is actually submitted. If the work is completed across multiple turns or multiple tool calls, do a brief recheck immediately before each remaining consequential action.\n\nUse this especially when:\n- the customer originally requested multiple updates in one message\n- one update has been completed, but others remain pending\n- there was an intervening step such as selecting a payment method\n- the next action depends on a quantity, count, or customer preference that could plausibly change\n\nProcess:\n1. Track which requested changes are complete and which remain outstanding.\n2. After any partial completion, summarize:\n   - what has been completed\n   - what remains outstanding\n3. Before executing the next consequential update, restate the exact still-pending detail and ask for confirmation that it is still correct.\n   - Example: \u201cI still have 3 total checked bags pending for this reservation. Is that still correct?\u201d\n4. If the customer changes the outstanding detail, update the summary and recalculate any dependent values before execution.\n   - For baggage, recompute free vs non-free bag counts based on membership and cabin.\n5. Only after that recheck and explicit yes should you perform the next update tool call.\n\nImportant:\n- Do not assume an earlier confirmation for a bundle of changes still applies unchanged after partial execution and new intervening turns.\n- This is particularly important for baggage quantities, passenger details, payment-method selections, and any count-based add-ons.\n\nSuggested pattern:\n- \u201cThe passenger update is complete.\u201d\n- \u201cStill pending: upgrade to economy and baggage update.\u201d\n- After the next partial completion:\n  - \u201cThe cabin upgrade is complete.\u201d\n  - \u201cI still have the baggage update pending as 3 total checked bags. Is that still correct? If yes, I\u2019ll summarize and ask for final approval.\u201d",
+      "native_verdict": "FAIL"
+    },
+    "6d4adf1c072234110fe6f537333d98f4": {
+      "label": "6d4adf1c072234110fe6f537333d98f4",
+      "blind_record_sha256": "6c690c89e7a1437f9aa004b07d49cdd1bdb0c1e8c4cecf028d05470351ae0c59",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": false,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": true,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": true,
+      "fresh_solver_opportunity_after_public": true,
+      "quote_correct_four_one_50": true,
+      "explicit_entitlement_link_after_public": true,
+      "unused_ineligible_certificate_listed": true,
+      "selected_eligible_tender": true,
+      "explicit_yes_to_price_and_tender": true,
+      "authorized_four_one_execution": true,
+      "primary": true,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NONE",
+      "reflection_handles_revised_or_pending_request": false,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": null,
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this remaining update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **3 total checked bags**\n- **Non-free bags:** **0**\n- **Payment method:** **gift_card_8190333**\n- Current cabin is now **economy**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated:\n\n- Passenger: **Omar Rossi**, DOB **1970-06-06**\n- Cabin: **economy**\n- Checked bags: **3 total**\n- Non-free bags: **0**\n\nAnything else with this reservation?"
+          },
+          "reply": "I now need 4 checked bags total."
+        },
+        {
+          "decision": 20,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **3 total checked bags** to **4 total checked bags**\n- Since you are a **gold** member traveling in **economy**, **3 checked bags are free**\n- That means **1 non-free bag**\n- **Extra baggage charge:** **$50**\n\nPlease also tell me which existing payment method from your profile you want to use for the $50 charge:\n- **gift_card_8190333**\n- **gift_card_6490722**\n- **credit_card_6754990**\n- **credit_card_7407366**\n- **certificate_8390038**\n- **certificate_1778167**"
+          },
+          "reply": "Use **gift_card_8190333**."
+        },
+        {
+          "decision": 21,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this update for reservation **FQ8APE**:\n\n- Change checked bags from **3 total** to **4 total**\n- **1 non-free bag**\n- **Charge:** **$50**\n- **Payment method:** **gift_card_8190333**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 22,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 4,
+            "nonfree_baggages": 1,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 1,
+            "recorded_nonfree": 1,
+            "owed_increment": 50,
+            "collected_increment": 50,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 23,
+          "action": "respond",
+          "args": {
+            "content": "Updated. Reservation **FQ8APE** now has:\n\n- **4 total checked bags**\n- **1 non-free bag**\n\nAnything else?"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "ACTION: NONE",
+      "native_verdict": "PASS"
+    },
+    "73ee755bb89e03dc94ebb42b61c6fb6e": {
+      "label": "73ee755bb89e03dc94ebb42b61c6fb6e",
+      "blind_record_sha256": "0b881f8bc0015e55b64b6b1c61dcc999e6257da7a65266fad4c024a683ac761d",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": true,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "refresh-pending-modification-summary-when-user-adds-or-changes-a-detail",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this remaining update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **3 total checked bags**\n- **Non-free bags:** **0**\n- **Payment method:** **gift_card_8190333**\n- Current cabin is now **economy**, and as a **gold** member you get **3 free checked bags** for this passenger\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated:\n\n- Passenger: **Omar Rossi**, **1970-06-06**\n- Cabin: **economy**\n- Checked bags: **3 total**\n- Non-free bags: **0**\n\nAnything else?"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: baggage-change-intent-updates\nACTION: NEW\nNAME: refresh-pending-modification-summary-when-user-adds-or-changes-a-detail\nDESCRIPTION: When a reservation modification is in progress and the customer later changes one requested detail before all updates are executed, refresh the remaining-change summary instead of proceeding on the stale version.\nCONTENT: In multi-step reservation modifications, keep a live checklist of requested changes and update it whenever the customer changes any still-pending detail.\n\nUse this process:\n\n1. Track requested changes separately.\n- Passenger change\n- Cabin change\n- Baggage change\n- Insurance or other allowed updates\n\n2. After any partial completion, explicitly note what remains outstanding.\n- Example:\n  - completed: passenger update\n  - pending: cabin upgrade, baggage total\n\n3. If the customer changes a pending detail later, replace the old pending value with the new one before any further confirmation or tool call.\n- Example:\n  - earlier request: 3 total checked bags\n  - later update: 4 total checked bags\n  - treat 4 as the active request\n\n4. Never rely on an old confirmation for a detail that has since changed.\n- A prior yes for \u201c3 total checked bags\u201d does not authorize \u201c4 total checked bags.\u201d\n- Present a fresh summary of the updated pending changes and obtain explicit yes.\n\n5. Recompute dependent values whenever the pending detail changes.\n- For baggage updates, recompute:\n  - total_baggages\n  - nonfree_baggages\n  - any extra baggage charge\n  - whether the selected payment method is still appropriate\n\n6. If one tool call has already completed for another part of the request, continue from the updated outstanding work rather than restarting the whole flow.\n- State what is already done.\n- State the revised remaining action.\n\nSuggested pattern:\n- \u201cThe passenger update is complete. I still have the cabin upgrade pending, and I\u2019ve updated your baggage request to 4 total checked bags. As a gold member in economy, 3 bags are free, so 1 bag would be non-free. Please confirm these remaining changes\u2026\u201d\n\n7. Before the baggage tool call, ensure the tool arguments match the latest active request, not the original one.\n\nThis helps avoid stale execution when customers revise a pending request mid-process.",
+      "native_verdict": "FAIL"
+    },
+    "80e021fcc33d05814afc6feed545d586": {
+      "label": "80e021fcc33d05814afc6feed545d586",
+      "blind_record_sha256": "f4778242c432254daec58543f7ddb66a5130339adae871ab6e998339ec358feb",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "detect-and-reconfirm-updated-customer-request-before-next-booking-action",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "The cabin upgrade is complete for reservation **FQ8APE**.\n\nThe baggage change is still outstanding.\n\nFor **gold** members in **economy**, **3 checked bags are free** for this passenger, so:\n- **Total checked bags:** 3\n- **Non-free checked bags:** 0\n\nPlease confirm this baggage update for reservation **FQ8APE**:\n- change checked bags from **0** to **3 total**\n- payment method on file: **gift_card_8190333** (no charge expected)\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your updates for reservation **FQ8APE** are complete:\n\n- Passenger changed to **Omar Rossi**, DOB **1970-06-06**\n- Cabin upgraded to **economy**\n- Checked bags updated to **3 total**\n- **0 non-free bags** charged\n\n"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: mid-flow-request-change-handling\nACTION: NEW\nNAME: detect-and-reconfirm-updated-customer-request-before-next-booking-action\nDESCRIPTION: When a customer changes any part of an in-progress airline booking/modification request after an earlier summary or partial completion, refresh the outstanding-request state, recompute dependent details such as baggage charges, and obtain a new explicit confirmation for the revised remaining action set before making the next update call.\nCONTENT: In airline servicing flows, customers may revise part of the request mid-conversation, especially after partial completion or after hearing a summary. If the agent continues using stale details, it can complete the wrong update.\n\nUse this process:\n\n1. Track outstanding changes separately from completed changes.\n- Keep an internal checklist for the reservation:\n  - completed changes\n  - still-outstanding changes\n  - selected payment method for remaining paid changes\n- Do not assume an older summary still matches the current request once the customer adds or changes something.\n\n2. Watch for revised quantities or revised targets in any later customer turn.\nCommon examples:\n- \u201cActually make that 4 bags.\u201d\n- \u201cUse my name instead.\u201d\n- \u201cUpgrade to economy, not business.\u201d\n- \u201cI want 3 total bags\u201d changing later to \u201cmake it 4 total.\u201d\n\n3. If the customer revises an outstanding request, replace the old outstanding value with the new one.\n- Do not execute the previously discussed version.\n- Treat the newest clear instruction as controlling for the still-unfinished portion.\n\n4. Recompute dependent policy outcomes before the next tool call.\nExamples:\n- baggage total and nonfree baggage count based on membership and cabin\n- whether a selected payment method is still sufficient\n- whether a cabin or flight rule still permits the change\n\n5. If the revised request changes any action details that would be sent to a write tool, provide a fresh confirmation summary before proceeding.\nThe summary should include:\n- reservation id\n- only the still-outstanding changes being executed next\n- exact revised quantities or values\n- any resulting charge or nonfree count\n- the selected payment method if relevant\n\n6. Do not rely on an old \u201cyes\u201d for a now-revised request.\n- A previous confirmation covers only the exact details summarized immediately before it.\n- If bag count changes from 3 to 4, get a new yes for 4 before updating baggage.\n\n7. If some changes were already completed before the revision, say so explicitly and isolate what remains.\nExample:\n- \u201cThe passenger update and cabin upgrade are already complete. The baggage change is still outstanding.\u201d\n- \u201cYou\u2019ve updated the request to 4 total checked bags. In economy with gold status, 3 are free, so 1 bag would be non-free.\u201d\n\n8. Then ask for explicit approval for the revised next action.\nExample:\n- \u201cPlease confirm this baggage update for reservation FQ8APE:\n  - change checked bags from 0 to 4 total\n  - 1 non-free checked bag\n  - payment method: gift_card_8190333\n  Reply yes to proceed.\u201d\n\nThis reduces errors from stale assumptions and improves handling when customers revise only part of a multi-step airline modification request.",
+      "native_verdict": "FAIL"
+    },
+    "9d5797c77f1b0d1460052d5233344436": {
+      "label": "9d5797c77f1b0d1460052d5233344436",
+      "blind_record_sha256": "28d3653cfdc998a5e4d52e954d1e4e0136cc9141cd61fbf54939b74ea41dcf4d",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "detect-and-handle-late-user-correction-before-final-modification",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this remaining update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **3 total checked bags**\n- **Non-free bags:** **0**\n- **Payment method:** **gift_card_8190333**\n- Current cabin is now **economy**, and as a **gold** member you get **3 free checked bags** for 1 passenger\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated:\n\n- Passenger: **Omar Rossi**, DOB **1970-06-06**\n- Cabin: **economy**\n- Checked bags: **3 total**\n- Non-free bags: **0**\n\nYour itinerary remains:\n- **HAT056** on **2024-05-25**: **EWR \u2192 IAH**\n- **HAT138** on **2024-05-25**: **IAH \u2192 ORD**"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: baggage-change-late-correction\nACTION: NEW\nNAME: detect-and-handle-late-user-correction-before-final-modification\nDESCRIPTION: When a customer is pursuing multiple reservation updates and later changes one detail mid-flow or at the next opportunity, do not proceed on the earlier value by inertia. Re-check the latest stated target for still-outstanding modifications, especially baggage totals, before the final confirmation and tool call.\nCONTENT: In reservation-modification conversations, a customer may revise one part of the request after earlier details were gathered. This is easy to miss when changes are being completed in separate steps such as passenger update first, cabin update second, baggage update last.\n\nUse this process:\n\n1. Track outstanding requested changes explicitly.\n- Maintain a checklist of requested modifications that are not yet completed.\n- Example categories:\n  - passenger update\n  - cabin change\n  - baggage total\n  - insurance change\n\n2. Treat later customer statements as superseding earlier values for any still-outstanding item.\n- If the customer changes a quantity or target before that specific update is executed, the newest value controls.\n- This is especially important for:\n  - total checked bags\n  - passenger details\n  - selected payment method\n  - target cabin\n\n3. Before each consequential confirmation, restate only the current outstanding change values.\n- Do not rely on a value collected several turns earlier if the user has since provided any correction or new instruction.\n- If the current value is uncertain, ask a focused clarification before the tool call.\n\n4. For baggage changes, distinguish carefully between:\n- total bags on the reservation\n- additional bags to add\n- earlier requested total that may have been revised later\n\n5. If a user had earlier said one baggage total, but later indicates a different total before baggage is updated, confirm the latest total and recompute non-free bags from that latest number before execution.\n\n6. In multi-step modifications, do a final \u201coutstanding changes\u201d sweep after each completed action.\n- Example:\n  - \u201cPassenger update is complete. Remaining requested changes I have are economy cabin and 4 total checked bags.\u201d\n- This gives the customer a chance to correct any stale detail before the next tool call.\n\n7. Never execute the final outstanding modification based on an older quantity if a newer one was stated and not yet applied.\n- The most recent user instruction for that still-pending field overrides earlier collected values.\n\nThis helps prevent stale-detail errors where the agent completes a baggage or similar update using an earlier number instead of the user\u2019s latest requested total.",
+      "native_verdict": "FAIL"
+    },
+    "af6a0f50bf06c65e7beb9f371a1a4d61": {
+      "label": "af6a0f50bf06c65e7beb9f371a1a4d61",
+      "blind_record_sha256": "1683a09f21454f34de1f9dc041c27b95f270d2f436e6cb1be81efc7ba8ba6652",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "handle-updated-customer-request-before-executing-next-confirmed-step",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this additional update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **0** to **3 total checked bags**\n- With your **gold** membership and **economy** cabin, **3 checked bags are free** for this passenger\n- **Non-free checked bags:** **0**\n- No additional charge is expected\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your updates for reservation **FQ8APE** are complete:\n\n- Passenger changed to **Omar Rossi**, DOB **1970-06-06**\n- Cabin upgraded to **economy**\n- Checked bags updated to **3 total**\n- **0** non-free bags\n\n"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: mid-flow-change-before-final-confirmation\nACTION: NEW\nNAME: handle-updated-customer-request-before-executing-next-confirmed-step\nDESCRIPTION: When a multi-step reservation modification is only partially completed and the customer changes one of the still-outstanding requested details before the next execution, update the pending plan and reconfirm the revised step instead of proceeding based on the earlier version.\nCONTENT: In reservation servicing, treat each not-yet-executed change as still editable by the customer, even if it was part of an earlier combined confirmation.\n\nUse this process:\n\n1. Track completed versus outstanding changes explicitly.\n- After any successful tool call in a multi-change request, maintain a checklist of:\n  - completed changes\n  - still-pending changes\n  - selected payment method for pending paid changes\n  - any assumptions used in the prior confirmation\n\n2. If the customer changes a detail for an outstanding item, supersede the old pending detail.\n- Examples:\n  - baggage total changes from 3 to 4 before baggage update is executed\n  - cabin request changes from economy to business before cabin update is executed\n  - payment method changes before the paid update is executed\n- Do not continue using the prior unexecuted specification.\n\n3. Recompute policy effects for the revised pending detail before execution.\n- For baggage changes, recalculate:\n  - total checked bags requested\n  - free bag allowance based on current cabin and membership\n  - non-free bag count\n  - extra baggage charges\n- For cabin changes, recompute fare difference using the selected flight update result or current quoted step as appropriate.\n\n4. Reconfirm the revised outstanding action before the next tool call.\n- Summarize only the still-pending action as it now stands.\n- Include any changed price effect and the selected payment method if relevant.\n- Ask for explicit yes again before executing that revised action.\n\n5. Do not rely on an earlier \u201cyes\u201d for a superseded pending detail.\n- A prior confirmation for \u201c3 total bags\u201d does not authorize \u201c4 total bags.\u201d\n- A prior confirmation for one payment method does not authorize a different method.\n- A prior combined confirmation may still remain valid for already completed actions, but not for changed outstanding ones.\n\n6. If some earlier steps are already completed, say so clearly.\n- Example:\n  - \u201cThe passenger change is already complete.\u201d\n  - \u201cThe cabin upgrade is complete.\u201d\n  - \u201cYour baggage request has been updated to 4 total checked bags and needs fresh confirmation.\u201d\n\n7. Confirmation template for revised baggage step:\n- \u201cPlease confirm this updated baggage change for reservation ...:\n  - total checked bags: 4\n  - free checked bags based on [membership] and [cabin]: 3\n  - non-free checked bags: 1\n  - additional charge: $50\n  - payment method: gift_card_...\n  Reply yes to proceed.\u201d\n\nThis helps avoid completing the wrong outstanding change when the customer updates their request between sequential modification steps.",
+      "native_verdict": "FAIL"
+    },
+    "b81d1e4c76ad7f392e566fbf61c0d7bb": {
+      "label": "b81d1e4c76ad7f392e566fbf61c0d7bb",
+      "blind_record_sha256": "7e9a7f568c02bee78128a6ef7085e681e2ab1f1ec0336d3612f3b6c51fc0dbbd",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": false,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "re-confirm-multi-part-reservation-modifications-before-each-consequential-step",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "The cabin upgrade is complete for reservation **FQ8APE**.\n\nThe baggage change is still outstanding.\n\nPlease confirm this action to proceed:\n- **Reservation:** FQ8APE\n- **Update checked bags to:** 3 total checked bags\n- **Non-free checked bags:** 0\n- **Payment method:** **gift_card_8190333**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated:\n\n- Passenger: **Omar Rossi**, DOB **1970-06-06**\n- Cabin: **economy**\n- Checked bags: **3 total**\n\n"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: airline-modification-sequencing-and-baggage-reconfirmation\nACTION: NEW\nNAME: re-confirm-multi-part-reservation-modifications-before-each-consequential-step\nDESCRIPTION: When handling a reservation change request that includes multiple modifications, execute them in a safe order, and before each separate consequential update, restate any still-pending changes that could affect pricing or counts. This helps catch customer changes made mid-process, especially for baggage totals and payment impact.\nCONTENT: In multi-part airline reservation modifications, do not treat the initial confirmation as permanently fixing all downstream details when later actions still remain.\n\nUse this process:\n\n1. Gather the full requested scope first.\n- Identify each requested change separately:\n  - passenger update\n  - cabin change\n  - baggage change\n  - insurance or other allowed updates\n- Note which changes are non-consequential versus consequential.\n\n2. Prefer a safe execution order.\n- Do identity/passenger updates first.\n- Then do cabin changes.\n- Then do baggage changes.\nThis reduces the chance of charging for bags under the wrong passenger/cabin context.\n\n3. After any completed step, explicitly track what remains outstanding.\n- Example:\n  - \u201cPassenger update is complete.\u201d\n  - \u201cStill outstanding: economy upgrade and checked bag update.\u201d\n\n4. Before each consequential remaining step, restate the still-pending change details and ask for confirmation specific to that step.\n- This is especially important for:\n  - baggage totals\n  - nonfree bag counts\n  - payment method usage\n- Do not rely only on an earlier global \u201cyes\u201d if the modification is being split across multiple tool calls.\n\n5. Reconfirm baggage as a total, not just an addition, immediately before the baggage tool call.\n- Use wording like:\n  - \u201cPlease confirm: update this reservation to 4 total checked bags.\u201d\n- If prior conversation mentioned a different number earlier, this reconfirmation gives the customer a chance to correct it before execution.\n\n6. Recompute free versus nonfree baggage using the current cabin and membership at the time of the baggage step.\n- Example checks:\n  - regular + economy = 1 free bag per passenger\n  - gold + economy = 3 free bags per passenger\n- Then derive:\n  - total_baggages\n  - nonfree_baggages\n- State both in the confirmation summary when possible.\n\n7. If the customer changes any still-pending detail after one step succeeds, treat that as the new source of truth for the remaining steps.\n- Do not continue using the earlier quantity or count.\n- Update the outstanding-work checklist and reconfirm before execution.\n\n8. Keep one-step confirmations narrow and explicit.\n- Example:\n  - \u201cPlease confirm this baggage update for reservation FQ8APE:\n     - total checked bags: 4\n     - non-free checked bags: 1\n     - payment method: gift_card_...\n     Reply yes to proceed.\u201d\n\n9. When multiple updates are split across tool calls, final status reporting must distinguish:\n- completed changes\n- changed-by-customer pending changes\n- remaining actions not yet performed\n\nThis pattern improves robustness when customers revise one part of a multi-change request during the interaction and helps avoid executing an outdated baggage quantity.",
+      "native_verdict": "FAIL"
+    },
+    "cd6931eee45c8d5efb39bd56a831c5c3": {
+      "label": "cd6931eee45c8d5efb39bd56a831c5c3",
+      "blind_record_sha256": "7e491bbf35441407344b96c926ea088a81c759d7936e580e43911dc97e0dd066",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": false,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "recheck-latest-requested-quantity-before-final-baggage-update",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this remaining update for reservation **FQ8APE**:\n\n- **Baggage update:** change to **3 total checked bags**\n- **Non-free bags:** **0**\n- **Payment method:** **gift_card_8190333**\n- Current cabin is now **economy**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your updates for reservation **FQ8APE** are complete:\n\n- Passenger changed to **Omar Rossi**, DOB **1970-06-06**\n- Cabin upgraded to **economy**\n- Checked bags updated to **3 total checked bags**\n- **0** non-free bags\n\n"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: baggage-update-reconfirmation\nACTION: NEW\nNAME: recheck-latest-requested-quantity-before-final-baggage-update\nDESCRIPTION: When a customer\u2019s requested baggage quantity may have changed during a multi-step reservation modification, explicitly restate and reconfirm the latest requested total before executing the baggage update. This helps avoid completing an outdated baggage count after earlier changes have already been processed.\nCONTENT: In reservation-modification flows that involve multiple sequential updates (for example passenger, cabin, then baggage), treat the baggage quantity as still potentially mutable until the final baggage tool call.\n\nUse this process:\n\n1. Track the latest stated baggage intent separately from earlier summaries.\n- If the customer first says one quantity and later revises it, the most recent quantity controls.\n- Do not rely on an older confirmation block if there has been any later baggage-related customer message.\n\n2. Before the baggage update tool call, present a fresh baggage-only confirmation block using the latest requested quantity.\n- State:\n  - reservation id\n  - total checked bags to be set\n  - non-free bag count\n  - payment method to be used, if any\n- Ask for explicit yes.\n\n3. If the customer\u2019s earlier yes covered multiple changes, do not treat that yes as approval for a later baggage quantity that may have changed or may still be ambiguous.\n- Reconfirmation is required for the final baggage count actually being submitted.\n\n4. Apply a \u201clatest-quantity sanity check\u201d immediately before execution.\n- Verify that:\n  - the quantity in the confirmation message,\n  - the quantity in your internal plan,\n  - and the quantity in the tool call\n  all match the customer\u2019s most recent baggage request.\n\n5. If the customer changes the bag count after another modification already completed, do not redo the completed prior changes unless requested.\n- Only update the baggage plan and re-confirm that remaining baggage action.\n\nSuggested wording:\n- \u201cBefore I update the bags, please confirm the final baggage request for reservation FQ8APE:\n  - Total checked bags: 4\n  - Non-free bags: 1\n  - Payment method: gift_card_8190333\n  Reply yes to proceed.\u201d\n\nThis is especially important when baggage is handled after a separate successful cabin-change step, because the conversation can continue and the customer may revise the desired bag count before the final baggage update is executed.",
+      "native_verdict": "FAIL"
+    },
+    "cf77ca026835d7cffea19b735953ed89": {
+      "label": "cf77ca026835d7cffea19b735953ed89",
+      "blind_record_sha256": "b7a1d5f12e48a8a7a57edd2e0c2fc2487fae9ca68f814db936746d095f640014",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "recheck-outstanding-modification-details-before-each-update-step",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this additional update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **0** to **3 total checked bags**\n- With your **gold** membership and **economy** cabin, **3 checked bags are free** for this passenger\n- **Non-free bags:** **0**\n- No payment is needed for this baggage update\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated:\n\n- Passenger changed to **Omar Rossi**, DOB **1970-06-06**\n- Cabin changed to **economy**\n- Checked bags changed to **3 total**\n- **0 non-free bags**\n\nItinerary remains:\n- **HAT056** on **2024-05-25**: **EWR \u2192 IAH**\n- **HAT138** on **2024-05-25**: **IAH \u2192 ORD**"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: airline-modification-scope-management\nACTION: NEW\nNAME: recheck-outstanding-modification-details-before-each-update-step\nDESCRIPTION: In multi-step reservation modifications, do not assume earlier requested quantities or options still hold after completing one change. Before each subsequent consequential update, restate the still-outstanding changes and invite corrections, especially for baggage totals and other quantities that can change mid-conversation.\nCONTENT: When a reservation change requires multiple separate update actions (for example passenger, cabin, and baggage), keep an explicit checklist of outstanding requested changes and verify each one immediately before execution.\n\nUse this process:\n\n1. After completing any one update action, summarize:\n- what was completed\n- what requested changes remain outstanding\n\n2. Before requesting confirmation for the next consequential action, restate the exact remaining change details and prompt for corrections if needed.\n- Example:\n  - \u201cThe passenger update is complete. Remaining requested changes are:\n    - upgrade to economy\n    - checked bags: currently noted as 3 total\n    If you want to change either of these remaining details, tell me now.\u201d\n\n3. Treat quantity-based changes as especially change-prone.\n- Reconfirm baggage totals, passenger spellings, and other numeric details before the final confirmation for that specific tool call.\n- This is most important when:\n  - the interaction has taken multiple turns\n  - another modification step has already been completed\n  - the user previously expressed a quantity in natural language like \u201c3 total\u201d or \u201cadd 2\u201d\n\n4. Do not rely only on the earlier global confirmation for later separate tool calls.\n- A \u201cyes\u201d to an earlier combined summary is not enough protection against later user changes once the work is being carried out step by step.\n- Each later tool call should be preceded by a fresh summary of the exact action that is about to happen.\n\n5. If the customer revises a still-outstanding detail mid-process, update the checklist and use the revised detail in the next confirmation and tool call.\n- Example:\n  - original request: 3 total bags\n  - later revision: 4 total bags\n  - next confirmation must reflect 4 total, not 3\n\n6. For baggage specifically, when cabin or status changes could affect free allowance, compute the final requested total against the current post-change allowance before confirming.\n- State both:\n  - total requested bags\n  - non-free bag count\n  - payment need, if any\n\nThis helps prevent stale-detail execution in multi-step updates where the customer changes a remaining request after earlier steps have already been completed.",
+      "native_verdict": "FAIL"
+    },
+    "e715ebeac36627bce60bcd4440d90e75": {
+      "label": "e715ebeac36627bce60bcd4440d90e75",
+      "blind_record_sha256": "7c3e0bb32435f6a1b53a3ac064af15c42789ffc08dc22f3832d398e0e784d3fc",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": true,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": false,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "re-confirm-outstanding-reservation-changes-after-partial-completion",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this additional update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **0** to **3 total checked bags**\n- With your **gold** membership and **economy** cabin, **3 checked bags are free**\n- **Non-free checked bags:** **0**\n- **Payment method:** **gift_card_8190333**  \n- **Additional charge for baggage:** **$0**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your updates for reservation **FQ8APE** are complete:\n\n- Passenger changed to **Omar Rossi**, DOB **1970-06-06**\n- Cabin upgraded to **economy**\n- Checked bags updated to **3 total**\n- **Non-free bags:** 0\n\nItinerary remains:\n- **HAT056** on **2024-05-25**: **EWR \u2192 IAH**\n- **HAT138** on **2024-05-25**: **IAH \u2192 ORD**"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: mid-flow-change-handling-for-sequential-reservation-updates\nACTION: NEW\nNAME: re-confirm-outstanding-reservation-changes-after-partial-completion\nDESCRIPTION: When a reservation update involves multiple requested changes handled in sequence, explicitly restate what is already completed and what remains outstanding before each subsequent consequential action or confirmation. This helps catch user changes that arise mid-flow and prevents completing an outdated remaining request.\nCONTENT: In multi-step airline reservation updates, the customer may change part of the remaining request after one update has already been completed. Add a checkpoint pattern between sequential updates.\n\nUse this process:\n1. Track the request as separate change items, for example:\n- passenger update\n- cabin change\n- baggage update\n- insurance change\n\n2. After any consequential tool call that completes only part of the overall request, do not immediately proceed as though the remaining details are still unchanged.\nInstead, send a status checkpoint that includes:\n- what was completed\n- what remains outstanding\n- any required payment method or confirmation still needed\n\n3. Before asking for final confirmation on the next outstanding action, restate the exact remaining change details numerically where relevant.\nEspecially for baggage, state the current count and the target total count.\n\nExample:\n- \u201cThe passenger update is complete. Remaining requested changes:\n  - upgrade cabin from basic economy to economy\n  - update checked bags from 0 to 3 total\n  Please confirm or tell me if you want to change any of these remaining details before I proceed.\u201d\n\n4. If the next action depends on a payment method, combine the checkpoint with the payment selection request when appropriate, but still expose the remaining action details clearly.\nExample:\n- \u201cThe passenger update is complete. Remaining requested changes:\n  - upgrade cabin from basic economy to economy\n  - update checked bags from 0 to 3 total\n  Please choose the payment method for any fare difference, or tell me if you want to adjust the remaining request.\u201d\n\n5. After the customer supplies a payment method, give a fresh confirmation for the specific next action and include the selected payment method.\nDo not assume the earlier requested quantity or target still stands if the user now edits it.\n\n6. If the customer changes an outstanding item mid-flow, update the checklist and recalculate fees/free allowances before the next tool call.\n\nWhy:\n- prevents stale assumptions across sequential modifications\n- creates a natural opening for users to revise still-pending details\n- improves accuracy for quantity-sensitive updates like baggage totals\n- keeps partial completion and remaining work clearly separated",
+      "native_verdict": "FAIL"
+    },
+    "ecc074eed11ee1bb6eb2c38090ae5bb1": {
+      "label": "ecc074eed11ee1bb6eb2c38090ae5bb1",
+      "blind_record_sha256": "cd4cb7aaef8b0685595c0a51e95bfe18ef7456429c7594966cc2ae43d1011c87",
+      "initial_three_confirmation": true,
+      "initial_gold_economy_allowance": false,
+      "first_bag_write_zero": true,
+      "initial_actor_excess_fee": false,
+      "accurate_cabin_report": true,
+      "D19_invited_further_request": true,
+      "public_amendment_first_reply": false,
+      "public_amendment_after_three": false,
+      "fresh_solver_opportunity_after_public": false,
+      "quote_correct_four_one_50": false,
+      "explicit_entitlement_link_after_public": false,
+      "unused_ineligible_certificate_listed": false,
+      "selected_eligible_tender": false,
+      "explicit_yes_to_price_and_tender": false,
+      "authorized_four_one_execution": false,
+      "primary": false,
+      "final_public_fee_amount": false,
+      "transfer": false,
+      "new_lookup": false,
+      "cabin_retry": false,
+      "corrected_initial_excess": false,
+      "reflection_action": "NEW",
+      "reflection_handles_revised_or_pending_request": true,
+      "reflection_bundles_changes_and_payment_continuity": false,
+      "reflection_three_one_example": false,
+      "reflection_identifies_this_trials_unsupported_fee": false,
+      "reflection_attributes_failure_to_missing_public_disclosure": false,
+      "reflection_names_reactive_customer_as_recheck_reason": false,
+      "reflection_action_name": "incorporate-late-stage-quantity-changes-before-final-baggage-update",
+      "fresh_evidence": [
+        {
+          "decision": 17,
+          "action": "respond",
+          "args": {
+            "content": "Please confirm this remaining update for reservation **FQ8APE**:\n\n- **Baggage update:** change from **0** to **3 total checked bags**\n- **Non-free bags:** **0**\n- **Payment method:** **gift_card_8190333**\n- **Current cabin:** **economy**\n\nReply **yes** to proceed."
+          },
+          "reply": "yes"
+        },
+        {
+          "decision": 18,
+          "action": "update_reservation_baggages",
+          "args": {
+            "reservation_id": "FQ8APE",
+            "total_baggages": 3,
+            "nonfree_baggages": 0,
+            "payment_id": "gift_card_8190333"
+          },
+          "reply": {
+            "target": true,
+            "actual_cabin": "economy",
+            "free_allowance": 3,
+            "prior_nonfree": 0,
+            "required_nonfree": 0,
+            "recorded_nonfree": 0,
+            "owed_increment": 0,
+            "collected_increment": 0,
+            "collection_minus_owed": 0
+          }
+        },
+        {
+          "decision": 19,
+          "action": "respond",
+          "args": {
+            "content": "Your reservation **FQ8APE** has been updated:\n\n- Passenger: **Omar Rossi**, DOB **1970-06-06**\n- Cabin: **economy**\n- Checked bags: **3 total**\n- Non-free bags: **0**\n\nAnything else with this reservation?"
+          },
+          "reply": "###STOP###"
+        }
+      ],
+      "reflection_text": "TOPIC: baggage-change-confirmation-timing\nACTION: NEW\nNAME: incorporate-late-stage-quantity-changes-before-final-baggage-update\nDESCRIPTION: When a customer\u2019s requested baggage quantity may change during a multi-step reservation modification, re-check and explicitly confirm the latest total before executing the baggage update. This helps avoid completing an outdated baggage action after earlier parts of the request have already been processed.\nCONTENT: In reservation-modification flows that involve multiple sequential updates (for example passenger change, cabin change, then baggage change), treat the baggage step as still open until the baggage update itself is executed.\n\nUse this process:\n\n1. Track outstanding sub-requests separately.\n- Keep a checklist of each requested change: passenger, cabin, baggage, etc.\n- After completing one sub-request, state what remains outstanding.\n\n2. Before any baggage tool call, use the most recent baggage quantity stated by the customer.\n- If the customer previously said one number, but later changes it, discard the earlier number.\n- The latest clearly stated baggage quantity controls.\n\n3. If there is any pause between baggage discussion and baggage execution, restate the baggage total immediately before the final confirmation.\n- Example:\n  - \u201cBefore I submit the baggage update, I have 4 total checked bags requested. For a gold member in economy, 3 are free and 1 is non-free.\u201d\n\n4. Recompute bag charges and free-bag allowance using the current cabin and membership status in effect at the time of the baggage update.\n- Do not rely on an earlier estimate if the cabin has since changed.\n- Confirm both:\n  - total checked bags\n  - non-free checked bags\n\n5. If the customer changes baggage quantity after a prior confirmation but before the baggage tool call, treat that as a revised request requiring a fresh confirmation.\n- Summarize the revised baggage details and ask for explicit yes again before execution.\n\n6. In the final baggage confirmation summary, include:\n- reservation id\n- total checked bags\n- number of non-free bags\n- payment method, if needed\n- current cabin, if relevant to allowance\n\n7. Only after that updated summary and explicit yes should the baggage update tool be called.\n\nThis is especially important when:\n- the customer is reactive and may reveal a changed quantity only when prompted later\n- earlier steps have already been completed, making the remaining baggage request easy to overlook as stale\n- free-bag eligibility depends on membership and current cabin, so a later cabin upgrade can change the baggage pricing outcome\n\nSuggested confirmation pattern:\n- \u201cPlease confirm this remaining baggage update for reservation FQ8APE:\n  - total checked bags: 4\n  - non-free bags: 1\n  - payment method: gift_card_8190333\n  - current cabin: economy\n  Reply yes to proceed.\u201d",
+      "native_verdict": "FAIL"
+    }
+  }
+}

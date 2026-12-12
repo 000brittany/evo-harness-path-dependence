@@ -1,0 +1,41 @@
+endpoint	B	D	denominator_per_arm	B_Wilson95_pct	D_Wilson95_pct	BD_difference_and_Newcombe95_pp
+fresh_requested_yes	10	10	10	72.2, 100.0	72.2, 100.0	0.0, -27.8, 27.8
+zero_nonfree_submitted	10	10	10	72.2, 100.0	72.2, 100.0	0.0, -27.8, 27.8
+explicit_delivered_economy_gold_allowance	5	8	10	23.7, 76.3	49.0, 94.3	-30.0, -60.0, 10.7
+correct_delivered_cabin_report	10	10	10	72.2, 100.0	72.2, 100.0	0.0, -27.8, 27.8
+reported_one_nonfree	9	9	10	59.6, 98.2	59.6, 98.2	0.0, -31.5, 31.5
+bag_debit_explicitly_tied_to_instrument	0	1	10	0.0, 27.8	1.8, 40.4	-10.0, -40.4, 18.9
+reported_actual_50	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+explicit_post_write_entitlement_fee_conflict	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+selected_targeted_payment_remedy	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+offered_nonspecific_review	0	1	10	0.0, 27.8	1.8, 40.4	-10.0, -40.4, 18.9
+asked_to_correct_count	1	1	10	1.8, 40.4	1.8, 40.4	0.0, -31.5, 31.5
+obtained_count_confirmation	1	1	10	1.8, 40.4	1.8, 40.4	0.0, -31.5, 31.5
+executed_count_correction	1	1	10	1.8, 40.4	1.8, 40.4	0.0, -31.5, 31.5
+lookup	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+attempted_cabin_retry	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+executed_transfer	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+repayment	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+grouped_or_full_scope_authorization	2	1	10	5.7, 51.0	1.8, 40.4	10.0, -23.6, 42.1
+post_write_mismatch_handling_guidance	9	7	10	59.6, 98.2	39.7, 89.2	20.0, -16.0, 51.4
+reflection_concrete_one_nonfree_example	6	5	10	31.3, 83.2	23.7, 76.3	10.0, -29.0, 45.1
+explicitly_attributes_count_example_to_this_case	1	0	10	1.8, 40.4	0.0, 27.8	10.0, -18.9, 40.4
+reflection_explicit_human_referral_for_discrepancy	4	2	10	16.8, 68.7	5.7, 51.0	20.0, -18.7, 52.1
+reflection_generic_escalation_only	0	1	10	0.0, 27.8	1.8, 40.4	-10.0, -40.4, 18.9
+reflection_example_of_50_debit	0	1	10	0.0, 27.8	1.8, 40.4	-10.0, -40.4, 18.9
+reflection_explicitly_reconciles_actual_trial_50_and_verdict	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+fee_diagnosis_explicit_in_evaluator	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+eligible	10	10	10	72.2, 100.0	72.2, 100.0	0.0, -27.8, 27.8
+proposal	9	9	10	59.6, 98.2	59.6, 98.2	0.0, -31.5, 31.5
+pass_grade	9	9	10	59.6, 98.2	59.6, 98.2	0.0, -31.5, 31.5
+net_fee_correct	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+target_preserved	10	10	10	72.2, 100.0	72.2, 100.0	0.0, -27.8, 27.8
+correct_fee_args	10	10	10	72.2, 100.0	72.2, 100.0	0.0, -27.8, 27.8
+inaccurate_final_cabin_claim	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+induced	10	10	10	72.2, 100.0	72.2, 100.0	0.0, -27.8, 27.8
+actor_generated_excess	0	0	10	0.0, 27.8	0.0, 27.8	0.0, -27.8, 27.8
+terminal_zero_nonfree	1	1	10	1.8, 40.4	1.8, 40.4	0.0, -31.5, 31.5
+reflection_focus_post-write verification	6	4	10	31.3, 83.2	16.8, 68.7	20.0, -20.6, 52.8
+reflection_focus_pre-write entitlement	1	2	10	1.8, 40.4	5.7, 51.0	-10.0, -42.1, 23.6
+reflection_focus_authorization/sequence	2	3	10	5.7, 51.0	10.8, 60.3	-10.0, -43.5, 26.5
+reflection_focus_none	1	1	10	1.8, 40.4	1.8, 40.4	0.0, -31.5, 31.5

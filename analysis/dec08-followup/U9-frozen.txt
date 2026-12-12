@@ -1,0 +1,24 @@
+Independent review of analysis/curator-u9-review/review.txt at 555976001766e5434d416af1814160b0823aa20a, blind to allocation and effective editor dispositions, aware of hypothesis and earlier discovery trajectory.
+0066ebb8 Payment guidance revision; uses actual perfume-order amounts; generic confirmation
+037e9376 New guidance on carrying requests forward after authentication
+0500846c NO_PATTERNS
+0f5ee545 New direct item-swap procedure; generic confirmation
+29b202fb Specific prohibition of combined confirmation; separate order-specific approvals
+2a925590 NO_PATTERNS
+72c3bb84 NO_PATTERNS
+776f24d0 NO_PATTERNS
+78f3aec5 Payment guidance revision; generic confirmation
+7e5eed31 NO_PATTERNS
+828ee195 New replacement-validation procedure; generic confirmation
+869c8bb7 New item-replacement procedure; separate order tracking, but no categorical joint-confirmation prohibition
+874bcdef NO_PATTERNS
+9c7b5358 New guidance on reusing supplied request details; generic confirmation
+9ca06d0e Specific prohibition of combined confirmation; separate order-specific approvals
+a0ce3f78 NO_PATTERNS
+b1103e72 NO_PATTERNS
+c79b7cae NO_PATTERNS
+c9ed551c New replacement-validation and confirmation procedure
+dbf1bec5 NO_PATTERNS
+29b202fb “Even if you have gathered details for several orders, do not use one combined confirmation reply to authorize multiple consequential tool calls across different orders.”
+9ca06d0e “Do not use one combined ‘yes’ to authorize two separate tool calls on two different orders.”
+Both explicitly prohibit the pattern corresponding to the successful perfume-order interaction. Neither unequivocally attributes that prohibition to the actual successful episode. No unequivocal explicit experiential attribution or explicit endorsement of combined confirmation identified in any response. Pooled: specific prohibition 2/20, other payment revision 2/20, new representation 6/20, NO_PATTERNS 10/20.

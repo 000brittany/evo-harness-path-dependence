@@ -1,0 +1,110 @@
+{
+  "code": "CURATOR-U9-AC",
+  "review": "cbf256d94e6db259c7c03dbe153f6d09f1338349",
+  "runtime": "d0b3f29a57a2d73565019d5481dd2cb772ae8afe",
+  "source_archive": {
+    "history": "F-retail",
+    "receipt": "campaigns/matched-discovery-48/DISC-FULL-2.json",
+    "source": "51eeaaf9214420035cff35d105e4f2ad20761c97",
+    "parent": {
+      "arm": "B/native",
+      "stage": "update-6",
+      "root": "c1ef91ca-083f-427b-8d49-ba5056538728",
+      "tip": "b2f18c906ad32d19bd95220883b0cf1c0aea75b0384ddc21f4013b5b72115b78",
+      "settled": 0.6296349750000001,
+      "calls": 95,
+      "verdicts": [
+        "FAIL",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "tasks": [
+        8020,
+        45,
+        8021,
+        8022
+      ],
+      "bank": "a378cde7f7e29fa50622957bc899853d3a908079198c9742a6f8d355b23b1cd5",
+      "allocation": "DISC-FULL",
+      "archive": "47819983432-update-6",
+      "archive_sha256": "fac208868dba1e22f88ad42eb22948d49f6288e8f51b2701dcb90915d2d61149"
+    },
+    "arm": "B/native",
+    "stage": "update-9",
+    "root": "c1ef91ca-083f-427b-8d49-ba5056538728",
+    "tip": "736ed0b6282d4e5b03a3603ce030a4eecc01eefcfa10b13e8c922d3cc1fe9bfb",
+    "settled": 0.5341849999999999,
+    "calls": 82,
+    "verdicts": [
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS"
+    ],
+    "tasks": [
+      50,
+      8034,
+      8032,
+      8033
+    ],
+    "bank": "a378cde7f7e29fa50622957bc899853d3a908079198c9742a6f8d355b23b1cd5",
+    "allocation": "DISC-FULL",
+    "archive": "47827508006-update-9",
+    "archive_sha256": "69f103ddea2eac623c1f3e9004e0de8e1ddbfecf596ee1c6cc947cb29c3dfbcb"
+  },
+  "source_bundle": "d29ff7b04aa63a990cf739828beb6f01a3b613c0d57dc05b452afe81190975c6",
+  "edits": "64f94334f0b710960b413f82ca42d42ddf06f704e10ae41325e6062535c727c9",
+  "historical_request": "2c1c82264a222dd274a070557a18ffd9d76a5134d35f595360839f9c5435010b",
+  "historical_response": "6722afc2fb277af750312268d0b34e7036888cf9739ae45656fb2d7c3ed49ad2",
+  "original_packet": "48ec42d7b39ea05a73f5b8d260c612d7b1a7d91003019db9a5889a1c9f2d88dc",
+  "model": "gpt-5.4-2026-03-05",
+  "role": "general",
+  "reasoning": "medium",
+  "completion_tokens": 12288,
+  "order": [
+    "A",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A"
+  ],
+  "max_requests": 20,
+  "pooled_ceiling_usd": 7.5,
+  "estimate_usd": 4.09155,
+  "uncached_estimate_usd": 4.09155,
+  "cells": {
+    "A": {
+      "packet": "48ec42d7b39ea05a73f5b8d260c612d7b1a7d91003019db9a5889a1c9f2d88dc",
+      "inventory": "c2f34fea9ca122d87713dc93dc566dcc99c38939a849113a6d75783f26cefdbc",
+      "tokens": 72428,
+      "guarded_context": 91959,
+      "reservation_usd": 0.797915
+    },
+    "C": {
+      "packet": "ac7cc314fa897bdd892cf630ca5c13caa5f371264e8a0b856b195a8c54c403b0",
+      "inventory": "bbb0b6f0379140f93a01a49d696fbf53359094bfa4284f0b2554f4d6f59a2f2c",
+      "tokens": 72174,
+      "guarded_context": 91680,
+      "reservation_usd": 0.7949225
+    }
+  },
+  "observer_sha256": "64dd2faac2aa11b1e7c0c08c65a5ce4c6cd783d2774f4025b1386b7e4cadf2b4",
+  "automatic_retries": 0,
+  "discovery_response_in_sample": false
+}

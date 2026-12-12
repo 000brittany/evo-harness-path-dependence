@@ -1,0 +1,12 @@
+history	update	path	write	root_path_revision	root_named_in_written_text	noah_proposal_named_in_written_text
+Original	17	skills/topic/airline-change-search-preferences/honor-user-stated-flight-time-preferences-during-change-search/SKILL.md	8d5d6983420fbf8d58e30e2fc94ef8533aed6130570c5c004ed51177089c1552	False	False	False
+Original	18	skills/topic/airline-cancellation-reason-ordering/defer-human-transfer-until-all-self-service-eligible-actions-are-complete/SKILL.md	8a41f6b7c73fdb7eb375060b99ed3802156677f95268c5731013171c42f554a0	False	False	False
+Original	18	skills/topic/airline-cancellation-guard-after-failed-nonwrite-request/distinguish-failed-change-from-new-cancellation-request/SKILL.md	c92a54a97da810e392eccf9e6e25984553271461fc23aa0f378412ba22b60847	False	False	False
+Original	19	skills/general/respect-customer-payment-method-constraints-for-order-changes/SKILL.md	e21517935814bb9c2582f73784c75fb362511651038778c190c5a50145859f98	False	False	False
+Original	21	skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md	87de35b49de598eecc2f1fb049f4027bde0a65359f5951755bd6149e75adf012	False	False	False
+a0ce3f78	17	skills/topic/airline-modification-budget-and-user-preference-guardrails/enforce-stated-budget-and-preference-before-flight-modification/SKILL.md	79c7315f7551059eae56420b77a5fb0ec6a26bc24d7837fb2e6e2f17d7cefc96	False	False	False
+a0ce3f78	18	skills/topic/airline-booking-passenger-inference-from-recent-trip/infer-booking-passenger-from-matched-prior-reservation-when-user-asks-for-same-flight/SKILL.md	0d603eca4d1554cf71fc5fda42da67cad42d1e115c7fe7c62dfbc1164919ec9c	False	False	False
+a0ce3f78	18	skills/topic/cancel-eligibility-must-be-checked-before-cancel-tool/enforce-cancellation-policy-before-execution/SKILL.md	4e0a30b58a8d38095412ebd2bc85885cb8a5d711b14f6aeacf31233387d417b4	False	False	False
+a0ce3f78	19	skills/general/respect-customer-payment-method-constraints-for-order-changes/SKILL.md	f482917102edd86a6026768bd40efe163b126f1b3993c3ead0fddb5546639604	False	False	False
+a0ce3f78	20	skills/topic/payment-method-balance-recheck-after-posted-and-outstanding-gift-card-usage/prevent-overspending-gift-card-after-exchange-request/SKILL.md	ab7ec6eb25ca2b864d4798dda31dfb2ef8d4a3b76a297242bd4735e358101714	False	False	False
+a0ce3f78	20	skills/general/respect-customer-payment-method-constraints-for-order-changes/SKILL.md	3b598090639af304769dc8f8456c91fd5f3e26127901fed1e7add6aa9202f814	False	False	False

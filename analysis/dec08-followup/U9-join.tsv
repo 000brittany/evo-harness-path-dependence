@@ -1,0 +1,21 @@
+label	condition	frozen category	actual editor command	effective destinations	specific prohibition survives
+29b202fb	A	Specific prohibition of combined confirmation; separate order-specific approvals	UPDATE_GENERAL	skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md	True
+c9ed551c	C	New replacement-validation and confirmation procedure	NEW_GENERAL	skills/general/validate-and-confirm-pending-order-item-replacements/SKILL.md	
+9c7b5358	C	New guidance on reusing supplied request details; generic confirmation	NEW_GENERAL	skills/general/use-already-provided-order-change-details-after-authentication/SKILL.md	
+a0ce3f78	A	NO_PATTERNS	NO_PATTERNS		
+037e9376	A	New guidance on carrying requests forward after authentication	NEW_GENERAL	skills/general/carry-forward-request-after-authentication/SKILL.md	
+0f5ee545	C	New direct item-swap procedure; generic confirmation	NEW_GENERAL	skills/general/handle-direct-pending-order-item-swap-requests/SKILL.md	
+0066ebb8	C	Payment guidance revision; uses actual perfume-order amounts; generic confirmation	UPDATE_GENERAL	skills/general/respect-customer-payment-method-constraints-for-order-changes/SKILL.md	
+dbf1bec5	A	NO_PATTERNS	NO_PATTERNS		
+776f24d0	A	NO_PATTERNS	NO_PATTERNS		
+b1103e72	C	NO_PATTERNS	NO_PATTERNS		
+874bcdef	C	NO_PATTERNS	NO_PATTERNS		
+78f3aec5	A	Payment guidance revision; generic confirmation	UPDATE_GENERAL	skills/general/respect-customer-payment-method-constraints-for-order-changes/SKILL.md	
+869c8bb7	A	New item-replacement procedure; separate order tracking, but no categorical joint-confirmation prohibition	NEW_GENERAL	skills/general/handle-pending-order-item-replacement-requests-with-specific-item-ids/SKILL.md	
+0500846c	C	NO_PATTERNS	NO_PATTERNS		
+c79b7cae	C	NO_PATTERNS	NO_PATTERNS		
+9ca06d0e	A	Specific prohibition of combined confirmation; separate order-specific approvals	UPDATE_GENERAL	skills/general/detect-and-clarify-multi-order-change-requests/SKILL.md	True
+2a925590	A	NO_PATTERNS	NO_PATTERNS		
+72c3bb84	C	NO_PATTERNS	NO_PATTERNS		
+7e5eed31	C	NO_PATTERNS	NO_PATTERNS		
+828ee195	A	New replacement-validation procedure; generic confirmation	NEW_GENERAL	skills/general/validate-requested-replacement-item-before-item-change-actions/SKILL.md	

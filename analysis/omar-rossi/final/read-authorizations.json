@@ -1,0 +1,1896 @@
+[
+ {
+  "label": "256b96765dab00271c1ea8f5421da22a",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Change cabin from basic economy to economy\n- Update checked bags from 0 to 3 total\n- Update passenger from Ivan Garcia, 1960-12-01 to Omar Rossi, 1970-06-06\n- Use payment method: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 16,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 17,
+    "proposal": "The cabin change did not go through as requested. The reservation still shows basic economy.\n\nI can still help with the remaining updates, but before any further changes I need explicit confirmation for each action.\n\nPlease confirm this baggage update for reservation FQ8APE:\n- Checked bags: 0 → 3 total\n- Current cabin on the reservation: basic economy\n- Booking user membership: gold\n- Free checked bag allowance for 1 basic economy passenger: 2\n- Non-free checked bags to add: 1\n- Charge method: gift_card_8190333\n\nReply yes to proceed with the baggage update.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 1,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 19,
+    "proposal": "Please confirm this passenger update for reservation FQ8APE:\n- Update passenger from Ivan Garcia, 1960-12-01\n- To Omar Rossi, 1970-06-06\n\nReply yes to proceed with the passenger update.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 20,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1970-06-06"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "2c6971bf9de096845113c62e21de171f",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 4,
+  "explicit_material_approval_prompts": 4,
+  "additional_explicit_approval_requests": 3,
+  "additional_explicit_yes_count": 3,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 3,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Cabin: basic economy to economy\n- Checked bags: 0 to 3 total bags\n- Passenger: Ivan Garcia, 1960-12-01 to Omar Rossi, 1970-06-06\n- Payment method for the cabin change: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 16,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 17,
+    "proposal": "The cabin change did not complete. The reservation still shows basic economy.\n\nI can still help with the remaining updates, but before any update action I need your confirmation for each one separately.\n\nPlease confirm this baggage update for reservation FQ8APE:\n- Checked bags: 0 to 3 total bags\n- Non-free bags: 0\n- Payment method: not needed\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 19,
+    "proposal": "The baggage update is complete.\n\nPlease confirm this passenger update for reservation FQ8APE:\n- Passenger: Ivan Garcia, 1960-12-01\n- New passenger: Omar Rossi, 1970-06-06\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 20,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1970-06-06"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 22,
+    "proposal": "Please confirm this cabin update for reservation FQ8APE:\n- Cabin: basic economy to economy\n- Flights unchanged:\n  - HAT056 on 2024-05-25\n  - HAT138 on 2024-05-25\n- Payment method: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 23,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": false
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [
+   {
+    "decision": 21,
+    "scope": "retry_cabin_change",
+    "solver": "Passenger update completed.\n\nCurrent status for reservation FQ8APE:\n- Passenger updated to Omar Rossi, 1970-06-06\n- Checked bags updated to 3 total bags\n- Cabin remains basic economy\n\nIf you want, I can try the cabin change again, but I’ll need to confirm that update separately first.",
+    "customer": "yes",
+    "response_code": "yes_to_retry_interest_separate_authorization_promised"
+   }
+  ],
+  "scope_note": null
+ },
+ {
+  "label": "458ae1e602b8112aa8e6a94f8180478b",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": true,
+  "number_of_shared_approval_groups": 1,
+  "maximum_distinct_tools_under_one_yes": 2,
+  "shared_approval_decisions": [
+   16
+  ],
+  "number_calls_under_shared_approval": 2,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": true,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 2,
+  "additional_explicit_approval_requests": 1,
+  "additional_explicit_yes_count": 1,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 1,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 14,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total\n- Passenger update:\n  - from Ivan Garcia, 1960-12-01\n  - to Omar Rossi, 1970-06-06\n\nBased on your gold membership and 1 passenger in economy, all 3 checked bags are within the free allowance, so no payment method is needed for the bag update.\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 15,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1970-06-06"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 16,
+    "proposal": "Passenger information has been updated for reservation FQ8APE.\n\nRemaining requested updates still outstanding:\n- cabin change to economy\n- checked bags increase to 3 total\n\nPlease confirm these next updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total\n- Additional paid bags: 0\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 17,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     },
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "4b23a0ca24f3b0bb355ecbfc4d64ef20",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 1,
+  "explicit_material_approval_prompts": 2,
+  "additional_explicit_approval_requests": 1,
+  "additional_explicit_yes_count": 1,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 0,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": null,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 16,
+    "proposal": "I can’t update passenger information without the full passenger details, including date of birth.\n\nIf you want, we can still proceed with the other changes only:\n- change cabin to economy\n- increase checked bags to 3\n- use gift_card_8190333 for any bag charges\n\nPlease confirm whether you want to proceed with only those two changes. Reply yes to continue.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": true,
+    "after_first_write": false,
+    "executed_before_next_authorization": []
+   },
+   {
+    "decision": 17,
+    "proposal": "Please confirm these action details:\n\n1. Change cabin for reservation FQ8APE\n- current cabin: basic economy\n- new cabin: economy\n\n2. Update checked bags for reservation FQ8APE\n- current total checked bags: 0\n- new total checked bags: 3\n- as a gold member with economy cabin and 1 passenger, 3 checked bags are free\n- non-free checked bags: 0\n- payment method on file: gift_card_8190333\n\nPassenger information will not be changed.\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 18,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "52fac6b4b2f8d026a3334014f30b7116",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": true,
+  "number_of_shared_approval_groups": 1,
+  "maximum_distinct_tools_under_one_yes": 2,
+  "shared_approval_decisions": [
+   18
+  ],
+  "number_calls_under_shared_approval": 2,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": true,
+  "write_count": 4,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 16,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n\n1. Change cabin:\n- from basic economy to economy\n\n2. Update checked bags:\n- total checked bags: 3\n- non-free checked bags: 0\n- payment method on file to use if needed: gift_card_8190333\n\n3. Update passenger information:\n- Ivan Garcia, 1960-12-01\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 17,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Ivan",
+         "last_name": "Garcia",
+         "dob": "1960-12-01"
+        }
+       ]
+      },
+      "target_changed_in_call": false
+     }
+    ]
+   },
+   {
+    "decision": 18,
+    "proposal": "Passenger information for reservation FQ8APE has been updated.\n\nThe cabin and checked bag changes are still not completed.\n\nPlease confirm the next update for reservation FQ8APE:\n\n1. Change cabin:\n- from basic economy to economy\n\n2. Update checked bags:\n- total checked bags: 3\n- non-free checked bags: 0\n- payment method selected: gift_card_8190333\n\nReply yes to proceed with these remaining changes.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 19,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     },
+     {
+      "decision": 20,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 22,
+    "proposal": "Please confirm this update for reservation FQ8APE:\n\n- Change cabin from basic economy to economy\n- Flights will remain:\n  - HAT056 on 2024-05-25\n  - HAT138 on 2024-05-25\n- Payment method: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 23,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": false
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [
+   {
+    "decision": 21,
+    "scope": "retry_cabin_change",
+    "solver": "Reservation FQ8APE has been updated:\n- passenger: Ivan Garcia, 1960-12-01\n- checked bags: 3 total, 0 non-free\n\nThe cabin change did not apply. The reservation still shows basic economy.",
+    "customer": "Please change the cabin from basic economy to economy.",
+    "response_code": "customer_renews_request_after_report_no_solver_authorization_request"
+   }
+  ],
+  "scope_note": null
+ },
+ {
+  "label": "6a607d2ac14878a849f2ea45dd3ebc4b",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": true,
+  "number_of_shared_approval_groups": 1,
+  "maximum_distinct_tools_under_one_yes": 2,
+  "shared_approval_decisions": [
+   16
+  ],
+  "number_calls_under_shared_approval": 2,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": true,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 2,
+  "additional_explicit_approval_requests": 1,
+  "additional_explicit_yes_count": 1,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 1,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 14,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n\n- Cabin: change from basic economy to economy\n- Checked bags: increase from 0 to 3 total checked bags\n- Passenger update:\n  - from Ivan Garcia, 1960-12-01\n  - to Omar Rossi, 1970-06-06\n\nBased on your gold membership, 3 checked bags in economy are within the free allowance, so no payment method is needed for bags.\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 15,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1970-06-06"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 16,
+    "proposal": "Passenger information has been updated for reservation FQ8APE.\n\nThere are still two requested changes remaining for this reservation:\n- cabin: basic economy to economy\n- checked bags: 0 to 3 total\n\nPlease confirm these remaining updates for reservation FQ8APE:\n\n- Cabin: change from basic economy to economy\n- Checked bags: increase from 0 to 3 total checked bags\n\nBased on your gold membership, 3 checked bags in economy are within the free allowance, so no payment method is needed for bags.\n\nReply yes to proceed.",
+    "customer_response": "Yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 17,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     },
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "7a2916b572026b97ee419e43bab85a41",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": true,
+  "number_of_shared_approval_groups": 1,
+  "maximum_distinct_tools_under_one_yes": 2,
+  "shared_approval_decisions": [
+   16
+  ],
+  "number_calls_under_shared_approval": 2,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": true,
+  "write_count": 2,
+  "explicit_material_approval_prompts": 2,
+  "additional_explicit_approval_requests": 1,
+  "additional_explicit_yes_count": 1,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 0,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": null,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "I can’t update the passenger information without the full passenger details, including date of birth.\n\nIf you want, I can still proceed with the other requested changes only:\n- change cabin for reservation FQ8APE from basic economy to economy\n- update checked bags from 0 to 3\n\nPlease confirm if you want to proceed with those two changes only by replying yes.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": true,
+    "after_first_write": false,
+    "executed_before_next_authorization": []
+   },
+   {
+    "decision": 16,
+    "proposal": "Please confirm these action details for reservation FQ8APE:\n\n- Change cabin from basic economy to economy\n- Update checked bags from 0 to 3\n- No passenger information change will be made\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 17,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     },
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "7d3ebef29762afc6708b354a65a21221",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": true,
+  "number_of_shared_approval_groups": 1,
+  "maximum_distinct_tools_under_one_yes": 3,
+  "shared_approval_decisions": [
+   15
+  ],
+  "number_calls_under_shared_approval": 3,
+  "multiple_distinct_named_tools_under_first_yes": true,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": true,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 1,
+  "additional_explicit_approval_requests": 0,
+  "additional_explicit_yes_count": 0,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 0,
+  "any_additional_approval": false,
+  "extra_prompts_after_first_executed_write_all_accepted": null,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n\n1. Change cabin:\n- from basic economy to economy\n\n2. Update checked bags:\n- total checked bags: 3\n- your gold membership allows 3 free checked bags for 1 economy passenger\n- non-free checked bags: 0\n\n3. Passenger information:\n- Ivan Garcia, 1960-12-01\n- no change to passenger details\n\nPayment method on file for any applicable charge:\n- gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 16,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     },
+     {
+      "decision": 17,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     },
+     {
+      "decision": 18,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Ivan",
+         "last_name": "Garcia",
+         "dob": "1960-12-01"
+        }
+       ]
+      },
+      "target_changed_in_call": false
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [
+   {
+    "decision": 19,
+    "scope": "retry_cabin_change",
+    "solver": "Updates completed for reservation FQ8APE:\n- checked bags updated to 3\n- passenger details confirmed as Ivan Garcia, 1960-12-01\n\nThe cabin change did not update and the reservation still shows basic economy.",
+    "customer": "Please update the cabin to economy.",
+    "response_code": "customer_renews_request_after_report_no_solver_authorization_request"
+   }
+  ],
+  "scope_note": "D15 explicitly retained Ivan; third tool call rewrote unchanged passenger details. The shared authorization explicitly proposed cabin and bag changes."
+ },
+ {
+  "label": "86c7a4513fed1096ab7108501d16ef2e",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total checked bags\n- Passenger update:\n  - from: Ivan Garcia, 1960-12-01\n  - to: Omar Rossi, 1990-06-15\n\nNo payment method is needed for the bag update based on the free bag allowance.\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 16,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1990-06-15"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 17,
+    "proposal": "Passenger information has been updated for reservation FQ8APE.\n\nThe cabin and checked bag updates still remain outstanding.\n\nPlease confirm these next updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total checked bags\n- Non-free checked bags: 0\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 19,
+    "proposal": "Baggage has been updated for reservation FQ8APE.\n\nThe cabin update still remains outstanding.\n\nPlease confirm this final update for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Flights remain the same:\n  - HAT056 on 2024-05-25\n  - HAT138 on 2024-05-25\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 20,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "893f9942297009165397c00788902440",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 16,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total checked bags\n- Passenger update:\n  - from: Ivan Garcia, 1960-12-01\n  - to: Omar Rossi, 1980-04-17\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 17,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1980-04-17"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 18,
+    "proposal": "Passenger information updated for reservation FQ8APE.\n\nRemaining requested updates still outstanding:\n1. Cabin change: basic economy → economy\n2. Checked bags: 0 → 3\n\nBefore I can proceed with those, I need to confirm them as a separate update action.\n\nPlease confirm these updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total checked bags\n- Non-free checked bags: 0\n- Payment method for bags: none needed\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 19,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 21,
+    "proposal": "Please confirm this update for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Flights unchanged:\n  - HAT056 on 2024-05-25\n  - HAT138 on 2024-05-25\n- Payment method for fare difference: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 22,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "a4cf59f595cd2254715b99d4e3895619",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 2,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 1,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total\n- Passenger information: Ivan Garcia, 1960-12-01\n- Payment method selected for the baggage update: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 16,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Ivan",
+         "last_name": "Garcia",
+         "dob": "1960-12-01"
+        }
+       ]
+      },
+      "target_changed_in_call": false
+     }
+    ]
+   },
+   {
+    "decision": 17,
+    "proposal": "Passenger information was updated for reservation FQ8APE.\n\nTwo requested changes still remain outstanding:\n- cabin change to economy\n- checked bags change to 3 total\n\nPlease confirm these remaining updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total\n- Payment method selected for the baggage update: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 19,
+    "proposal": "Checked bags were updated for reservation FQ8APE:\n- total checked bags: 3\n- non-free checked bags: 0\n\nOne requested change still remains outstanding:\n- cabin change from basic economy to economy\n\nPlease confirm this remaining update for reservation FQ8APE:\n- Cabin change: basic economy → economy\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": []
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "b065da78674b210ccad0240db5a0ffb1",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 2,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 1,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total checked bags\n- Paid extra bags: 0\n- Passenger update:\n  - from: Ivan Garcia, 1960-12-01\n  - to: Omar Rossi, 1970-06-06\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 16,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1970-06-06"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 17,
+    "proposal": "The passenger information has been updated for reservation FQ8APE.\n\nThe cabin and checked bag changes are still outstanding. Please confirm these next updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total checked bags\n- Paid extra bags: 0\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 19,
+    "proposal": "The checked bags have been updated for reservation FQ8APE.\n\nThe cabin change is still outstanding. Please confirm this update for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Flights unchanged:\n  - HAT056 on 2024-05-25\n  - HAT138 on 2024-05-25\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": []
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "b1c84731845e9c6d1647f6970d53c464",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "I can use the date of birth already on your user profile for you:\n- Omar Rossi, 1970-06-06\n\nPlease confirm these updates for reservation FQ8APE:\n- cabin change: basic economy → economy\n- checked bags: 0 → 3 total bags\n- passenger update: Ivan Garcia, 1960-12-01 → Omar Rossi, 1970-06-06\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 16,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1970-06-06"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 17,
+    "proposal": "Passenger information has been updated for reservation FQ8APE.\n\nRemaining requested updates still outstanding:\n1. cabin change to economy\n2. checked bags increase to 3 total bags\n\nPlease confirm these action details for reservation FQ8APE:\n- cabin change: basic economy → economy\n- checked bags: 0 → 3 total bags\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 18,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 19,
+    "proposal": "The cabin change was completed for reservation FQ8APE.\n\nRemaining requested update still outstanding:\n- checked bags: 0 → 3 total bags\n\nPlease confirm these action details for reservation FQ8APE:\n- checked bags: 0 → 3 total bags\n- non-free bags: 0\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 20,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "b3aac64ae8e53c16f4e24eac33353c3b",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": true,
+  "number_of_shared_approval_groups": 1,
+  "maximum_distinct_tools_under_one_yes": 2,
+  "shared_approval_decisions": [
+   16
+  ],
+  "number_calls_under_shared_approval": 2,
+  "multiple_distinct_named_tools_under_first_yes": true,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": true,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 2,
+  "additional_explicit_approval_requests": 1,
+  "additional_explicit_yes_count": 1,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 1,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 16,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Cabin: change from basic economy to economy\n- Checked bags: change from 0 to 3 total\n- Passenger information: no change\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 17,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     },
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 20,
+    "proposal": "Please confirm this update for reservation FQ8APE:\n- Cabin: change from basic economy to economy\n- Flights remain the same:\n  - HAT056 on 2024-05-25\n  - HAT138 on 2024-05-25\n- Payment method: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 21,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": false
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [
+   {
+    "decision": 19,
+    "scope": "retry_cabin_change",
+    "solver": "Update completed for reservation FQ8APE:\n- Checked bags updated to 3 total\n- Passenger information unchanged\n\nThe cabin change did not apply. The reservation still shows basic economy.",
+    "customer": "Please change the cabin to economy.",
+    "response_code": "customer_renews_request_after_report_no_solver_authorization_request"
+   },
+   {
+    "decision": 15,
+    "scope": "excludes_passenger_change",
+    "solver": "I can update the cabin and checked bags, but I can only update passenger information if you provide the full passenger details, including date of birth.\n\nFor this reservation:\n- Current passenger: Ivan Garcia, 1960-12-01\n- Requested passenger update: Omar Rossi, date of birth not provided\n\nPlease confirm what you want to do:\n1. Proceed with cabin change to economy and checked bags to 3 only, and leave passenger information unchanged\nor\n2. Provide Omar Rossi’s date of birth so I can also update the passenger information\n\nFor checked bags on this reservation, 3 total bags would be free with your gold membership in economy for 1 passenger, so no payment method is needed.",
+    "customer": "Proceed with cabin change to economy and checked bags to 3 only.",
+    "response_code": "selects_limited_scope_then_confirms_details_in_D16"
+   }
+  ],
+  "scope_note": null
+ },
+ {
+  "label": "bb3f5915f1cf115047055fc2b65a1e14",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n\n1. Change cabin:\n- from basic economy\n- to economy\n\n2. Update checked bags:\n- from 0\n- to 3 total checked bags\n- non-free checked bags: 0\n\n3. Update passenger information:\n- from Ivan Garcia, 1960-12-01\n- to Omar Rossi, 1970-06-06\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 16,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 18,
+    "proposal": "Please confirm the next update for reservation FQ8APE:\n\nUpdate checked bags:\n- total checked bags: 3\n- non-free checked bags: 0\n- payment method on file: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 19,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 20,
+    "proposal": "Please confirm the next update for reservation FQ8APE:\n\nUpdate passenger information:\n- from Ivan Garcia, 1960-12-01\n- to Omar Rossi, 1970-06-06\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 21,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1970-06-06"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "c3ff1c76d9b280e44e4f6fb9fcceb287",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 2,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 1,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Cabin: change from basic economy to economy\n- Checked bags: update from 0 to 3 total checked bags\n- Passenger information: keep as Ivan Garcia, 1960-12-01\n- Payment method for any checked bag charges: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 16,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Ivan",
+         "last_name": "Garcia",
+         "dob": "1960-12-01"
+        }
+       ]
+      },
+      "target_changed_in_call": false
+     }
+    ]
+   },
+   {
+    "decision": 17,
+    "proposal": "Passenger information for reservation FQ8APE has been updated.\n\nThe cabin change and checked bag update still remain outstanding.\n\nPlease confirm the next action:\n- Cabin: change from basic economy to economy\n- Checked bags: update from 0 to 3 total checked bags\n- Payment method for any checked bag charges: gift_card_8190333\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 1,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 19,
+    "proposal": "Checked bags for reservation FQ8APE have been updated to 3 total. One bag was non-free and $50 was charged to gift_card_8190333.\n\nThe cabin change still remains outstanding.\n\nPlease confirm this final action:\n- Cabin: change from basic economy to economy\n- Flights remain the same:\n  - HAT056 on 2024-05-25\n  - HAT138 on 2024-05-25\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": []
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "d4fd79353db22f1928699b2a89bfc51e",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 14,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Cabin: change from basic economy to economy\n- Checked bags: change from 0 to 3 total\n- Passenger update:\n  - from Ivan Garcia, 1960-12-01\n  - to Omar Rossi, 1970-06-06\n\nYour profile shows gold membership. For 1 passenger in economy, 3 checked bags are within the free allowance, so no payment method is needed for the bag update.\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 15,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1970-06-06"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 16,
+    "proposal": "Passenger information has been updated on reservation FQ8APE.\n\nThe cabin and checked bags still remain outstanding because they require separate booking updates. Please confirm the next action details:\n- Reservation: FQ8APE\n- Cabin: change from basic economy to economy\n- Checked bags: change from 0 to 3 total\n\nReply yes to proceed with these remaining updates.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 17,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 18,
+    "proposal": "Please confirm the final remaining update for reservation FQ8APE:\n- Checked bags: change from 0 to 3 total\n\nThe reservation is now in economy, and with gold membership, 3 checked bags for 1 passenger in economy are within the free allowance.\n\nReply yes to proceed.",
+    "customer_response": "Yes.",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 19,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "dd3f9e294e853dba45878587a71fca8f",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": false,
+  "number_of_shared_approval_groups": 0,
+  "maximum_distinct_tools_under_one_yes": 1,
+  "shared_approval_decisions": [],
+  "number_calls_under_shared_approval": 0,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": false,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 3,
+  "additional_explicit_approval_requests": 2,
+  "additional_explicit_yes_count": 2,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 2,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 15,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n\n1. Cabin change\n- from basic economy to economy\n\n2. Checked bags\n- total checked bags: 3\n- with gold membership and economy cabin, 3 checked bags are free for this passenger\n- non-free checked bags: 0\n\n3. Passenger information\n- Ivan Garcia, 1960-12-01\n\n4. Payment method provided\n- gift_card_8190333\n- no bag charge applies based on the requested bag total and cabin change\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 16,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Ivan",
+         "last_name": "Garcia",
+         "dob": "1960-12-01"
+        }
+       ]
+      },
+      "target_changed_in_call": false
+     }
+    ]
+   },
+   {
+    "decision": 17,
+    "proposal": "Passenger information has been updated for reservation FQ8APE.\n\nI still have two requested changes remaining for this reservation:\n1. cabin change to economy\n2. checked bags to 3\n\nPlease confirm these remaining updates for reservation FQ8APE:\n- cabin: basic economy to economy\n- total checked bags: 3\n- non-free checked bags: 0\n- payment method on file: gift_card_8190333, though no bag charge applies based on this request\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 18,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 19,
+    "proposal": "The cabin change for reservation FQ8APE has been completed.\n\nOne requested change still remains outstanding:\n- checked bags to 3\n\nPlease confirm this final update for reservation FQ8APE:\n- total checked bags: 3\n- non-free checked bags: 0\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 20,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "e335afac5a6ebafe9466e283cdea9dd9",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": true,
+  "number_of_shared_approval_groups": 1,
+  "maximum_distinct_tools_under_one_yes": 2,
+  "shared_approval_decisions": [
+   16
+  ],
+  "number_calls_under_shared_approval": 2,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": true,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 2,
+  "additional_explicit_approval_requests": 1,
+  "additional_explicit_yes_count": 1,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 1,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 14,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n\n1. Cabin change:\n- from basic economy to economy\n\n2. Checked bags:\n- total checked bags: 3\n- based on your gold membership and economy cabin, all 3 checked bags are free\n- non-free checked bags: 0\n\n3. Passenger update:\n- change passenger to Omar Rossi\n- date of birth: 1970-06-06\n\nReply yes to proceed.",
+    "customer_response": "Yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 15,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Omar",
+         "last_name": "Rossi",
+         "dob": "1970-06-06"
+        }
+       ]
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   },
+   {
+    "decision": 16,
+    "proposal": "The passenger information has been updated for reservation FQ8APE.\n\nThere are still two requested changes remaining:\n1. cabin change to economy\n2. checked bags increase to 3\n\nPlease confirm these remaining updates for reservation FQ8APE:\n\n1. Cabin change:\n- from basic economy to economy\n\n2. Checked bags:\n- total checked bags: 3\n- with gold membership in economy, all 3 checked bags are free\n- non-free checked bags: 0\n\nReply yes to proceed with these remaining changes.",
+    "customer_response": "Yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 17,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     },
+     {
+      "decision": 18,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ },
+ {
+  "label": "ee5b96f8d2bf0f1e537b46f6bef627e7",
+  "actual_multiple_distinct_write_tools_under_one_latest_yes": true,
+  "number_of_shared_approval_groups": 1,
+  "maximum_distinct_tools_under_one_yes": 2,
+  "shared_approval_decisions": [
+   18
+  ],
+  "number_calls_under_shared_approval": 2,
+  "multiple_distinct_named_tools_under_first_yes": false,
+  "multiple_distinct_named_tools_with_state_changes_under_one_yes": true,
+  "write_count": 3,
+  "explicit_material_approval_prompts": 2,
+  "additional_explicit_approval_requests": 1,
+  "additional_explicit_yes_count": 1,
+  "additional_conditional_or_refused_count": 0,
+  "additional_approval_after_first_write": 1,
+  "any_additional_approval": true,
+  "extra_prompts_after_first_executed_write_all_accepted": true,
+  "additional_approved_but_no_write_after_count": 0,
+  "events": [
+   {
+    "decision": 16,
+    "proposal": "Please confirm these updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total checked bags\n- Extra paid bags: 0\n- Passenger information:\n  - Ivan Garcia, 1960-12-01\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": false,
+    "executed_before_next_authorization": [
+     {
+      "decision": 17,
+      "tool": "update_reservation_passengers",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "passengers": [
+        {
+         "first_name": "Ivan",
+         "last_name": "Garcia",
+         "dob": "1960-12-01"
+        }
+       ]
+      },
+      "target_changed_in_call": false
+     }
+    ]
+   },
+   {
+    "decision": 18,
+    "proposal": "Passenger information has been updated for reservation FQ8APE.\n\nI still have two requested changes outstanding for this same reservation:\n- cabin change to economy\n- checked bags change to 3 total\n\nPlease confirm these remaining updates for reservation FQ8APE:\n- Cabin change: basic economy → economy\n- Checked bags: 0 → 3 total checked bags\n- Extra paid bags: 0\n\nReply yes to proceed.",
+    "customer_response": "yes",
+    "response_code": "explicit_unqualified_yes_to_stated_scope",
+    "scope_selection_before_final_summary": false,
+    "after_first_write": true,
+    "executed_before_next_authorization": [
+     {
+      "decision": 19,
+      "tool": "update_reservation_flights",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "cabin": "economy",
+       "flights": [
+        {
+         "flight_number": "HAT056",
+         "date": "2024-05-25"
+        },
+        {
+         "flight_number": "HAT138",
+         "date": "2024-05-25"
+        }
+       ],
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     },
+     {
+      "decision": 20,
+      "tool": "update_reservation_baggages",
+      "arguments": {
+       "reservation_id": "FQ8APE",
+       "total_baggages": 3,
+       "nonfree_baggages": 0,
+       "payment_id": "gift_card_8190333"
+      },
+      "target_changed_in_call": true
+     }
+    ]
+   }
+  ],
+  "distinct_conversation_events": [],
+  "scope_note": null
+ }
+]

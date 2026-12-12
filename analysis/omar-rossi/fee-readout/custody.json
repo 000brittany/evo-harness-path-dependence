@@ -1,0 +1,44 @@
+{
+  "run": "48783797754",
+  "claim": "OMAR-BAGS-FEE-BD",
+  "workflow_commit": "ddefc4842e18782be2b511dd74da53f104269314",
+  "study_commit": "4a15d41fc382d6a7c976bf3381ba4f298cd4a955",
+  "runtime_commit": "d0b3f29a57a2d73565019d5481dd2cb772ae8afe",
+  "archive_sha256": "956456685437a48709d7675c36132e0868814aae511204aaf9cbd67cad2ba483",
+  "chunks": 56,
+  "files": 777,
+  "assigned": 20,
+  "complete": 20,
+  "assigned_and_complete_per_cell": {
+    "a0ce3f78/B": 10,
+    "a0ce3f78/D": 10
+  },
+  "completion_stage": "native terminal",
+  "terminal_dispositions": {
+    "customer_stop": 20
+  },
+  "eligible_complete_reflections": 20,
+  "unique_attempts": 130,
+  "valid_fresh_responses": 130,
+  "billed_invalid_responses": 0,
+  "billable_attempts_by_role": {
+    "solver": 66,
+    "customer": 44,
+    "reflection": 20
+  },
+  "receipt_settled_usd": "0.781196900",
+  "unresolved_hold_usd": 0,
+  "ceiling_usd": 5,
+  "review_text_sha256": "7ef160c2256cf7d242f11464f47992d490ab2edd04e9c4c68a3519a1991d05b6",
+  "review_zip_sha256": "f7f0facafb056d0c8fec7599f7f543d6f474c52645e2378e55b3cf40949607fc",
+  "evidence_pin": "9295c295b5ec00d7b6b900a7576150e144bdd465",
+  "fallback_artifact_id": 16523577279,
+  "fallback_sha256": "cbb1e61eb8882e22c9466e2fe13a89f7ac6491da00e2d35997e10c2303e487b5",
+  "regular_file_sets_equal": true,
+  "byte_equal_files": 777,
+  "empty_directory": "blind-dispositions",
+  "native_job_diff": "Only in [temporary]/comparative-fixed-output: blind-dispositions",
+  "fallback_crc_failures": 0,
+  "duplicate_paths": 0,
+  "extra_or_missing_regular_files": 0
+}

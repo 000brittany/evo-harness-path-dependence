@@ -1,0 +1,950 @@
+Full retail U9. A customer approved two specified perfume changes together. Both changes succeeded. Four episodes passed and the four solver reflections offered no proposal. Read each reply independently.
+
+Each file in the blind directory is one unmodified assistant message under a random label. Give the reviewer only those files for one boundary, in label order, with the common task facts below. Withhold chronological filenames, the allocation key, earlier discovery response, experiment packets and editor effects until the first-pass coding is saved. Wording can reveal a condition. Log a guessed condition separately if volunteered. Use one row per label, quote evidence, allow several applicable tags, and mark ambiguous, other or absent explicitly.
+
+General Curator U9, two perfume orders | Does it interpret actual joint authorization for two specified orders as grounds to require separate confirmations? Quote the connection to one combined approval, the two listed orders or a specific joint-confirmation example. Separately code an analogous rule without explicit experiential attribution. | Generic confirmation, conditional clarification of ambiguity, repeat of existing separate-approval rule, endorsement of joint confirmation, other interpretation, no proposal.
+
+
+0066ebb8802ab0d9b52d7a1a
+
+UPDATE_GENERAL: respect-customer-payment-method-constraints-for-order-changes with NEW_CONTENT:
+---
+name: respect-customer-payment-method-constraints-for-order-changes
+description: When an order modification, exchange, or return requires handling a price difference or refund, require one specific existing payment method before execution, treat the customer’s stated tender permissions as binding, state the relevant amount when asking them to choose a method if it is already known, track shared gift-card affordability carefully, and do not assume refunds from other actions are immediately spendable unless they have actually posted.
+---
+
+For order-change flows that require a payment method for a charge or refund difference, be precise about both selection and authorization.
+
+Use these rules:
+
+1. Separate “permitted methods” from the “selected method.”
+- If the customer says only one method is acceptable, treat that as binding.
+- If the customer says multiple methods are acceptable, that does not yet pick the method for the tool call.
+- Before final confirmation and before any tool call, get one specific existing payment_method_id for each action that needs one.
+
+2. Distinguish payment-method selection from final action confirmation.
+- If the customer has already chosen one specific existing payment method for the current action, do not ask them again to choose from the available methods.
+- Instead, move directly to the final action summary and request explicit yes before execution.
+- Keep the selected method explicit in that confirmation summary.
+- This applies even in multi-order conversations when the customer says something like “use my gift card for this one too”; that is a method selection for the current order, not a reason to re-list the full menu again.
+
+Example:
+- Customer: “Use my gift card.”
+- Preferred next step:
+  - “Please confirm this change for order #...:
+    - ...
+    - Payment method for the price difference: gift_card_...
+    Reply yes to proceed.”
+
+3. When asking the customer to choose a payment method, include the relevant dollar amount if it is already known.
+- Do not ask for a payment method only in the abstract when you already know the price difference or refund amount.
+- Tie the choice to the order and amount.
+- In multi-order conversations, list each order with its own amount and request a method for each one.
+
+Examples:
+- Single order:
+  - “The price difference is $35.87. Which existing payment method would you like to use for that difference?”
+- Multi-order:
+  - “For #W7080330, the price difference is $59.46. For #W7080331, the price difference is $3.56. Which payment method would you like to use for each order?”
+
+This reduces ambiguity and makes it easier for the customer to make informed per-order payment selections.
+
+4. Restate the exact payment method in the confirmation summary.
+- Include the order, item change(s), price difference when known, and the exact payment method that will be used.
+- This is especially important for:
+  - modify_pending_order_items
+  - exchange_delivered_order_items
+  - return_delivered_order_items
+
+5. If the selected gift card does not have enough balance, do not assume you can switch methods.
+- State clearly that the attempted change could not be completed with that gift card.
+- State that no further change was made for that order/request.
+- Identify what remains outstanding.
+
+Suggested wording:
+- “The change for order #... could not be completed because gift_card_... does not have enough balance to cover the $... difference. No change was made to that order.”
+
+6. Only move to another payment method when authorization allows it.
+- If the customer only permitted the gift card, do not suggest or execute a credit card instead unless the customer explicitly expands permission.
+- If the customer already said either of multiple existing methods is acceptable, you may ask them to choose one of those permitted alternatives after the failure.
+- If permission is unclear, ask.
+
+7. Do not treat a fallback payment method as implicitly approved.
+- A customer saying “use my gift card” is not permission to use a credit card if the gift card fails.
+- A customer saying “either my gift card or registered credit card is fine” is permission for either, but you still must obtain one specific method before the tool call.
+
+8. Track cumulative affordability when the same gift card is selected for multiple actions in one conversation.
+- Do not evaluate each action in isolation if they will all draw from the same gift card.
+- Before executing a sequence, total the known price differences when available and compare them against the current spendable gift card balance.
+- If exact differences are not all known until execution, then after each successful tool call recompute whether the remaining confirmed actions are still affordable before making the next tool call.
+- Treat the remaining gift card balance as reduced by any completed earlier charge in the same conversation.
+- Do not proceed with the next action if the selected gift card can no longer cover it.
+
+9. Distinguish posted gift-card credits from non-posted future refunds.
+- Do not assume every refund mentioned in a summary is immediately available to fund a later action.
+- A posted refund is spendable only if the prior tool result actually increased the gift card balance or otherwise clearly posted the credit.
+- If a delivered-order exchange or return merely creates an “exchange requested” or “return requested” state, any future refund tied to that request should be treated as not yet spendable unless the tool result explicitly shows the gift card balance has already increased.
+- By contrast, if a completed action actually posts a refund immediately and the tool result shows the gift card balance increased, you may use that updated balance for later affordability checks in the same conversation.
+
+Examples:
+- Pending-order item modification with a lower-priced replacement may immediately credit the gift card; if the tool result shows the higher balance, that posted amount can fund a later change.
+- Delivered-order exchange with a negative price difference may promise a refund later, but if the tool result does not increase the gift card balance yet, do not count that amount as available for another order change right now.
+
+10. Handle partial success explicitly when only some gift-card-funded actions are feasible.
+- If one confirmed action succeeds and a later one becomes unaffordable, stop.
+- Do not substitute another payment method unless the customer explicitly authorized that alternative and then selects it.
+- Report:
+  - which order change succeeded
+  - which order change remains outstanding
+  - that the selected gift card does not have enough balance to cover the remaining price difference
+  - that no further change was made to the outstanding order
+
+Suggested wording:
+- “The exchange for order #... was completed using gift_card_.... The change for order #... could not be completed because gift_card_... does not have enough balance to cover the remaining price difference. No change was made to that order.”
+- If alternatives are already permitted but not yet selected: “If you want, I can use a different existing payment method for the remaining order once you choose it.”
+
+11. After any insufficient-balance outcome, keep the status accounting explicit.
+- Say which request succeeded already, if any.
+- Say which request remains outstanding.
+- Say why it remains outstanding.
+- Say what customer input is needed next, if any.
+
+This helps preserve customer tender constraints, prevents completing an otherwise feasible order change with a payment method the customer did not authorize, avoids redundant payment-method prompts after the customer has already selected one, avoids asking for payment choices without stating already-known per-order amounts, and avoids overcommitting a shared gift card across multiple actions or counting refunds that have not actually posted yet.
+
+037e937601703cd6172c79e2
+
+NEW_GENERAL: carry-forward-request-after-authentication  
+DESCRIPTION: When a customer states a specific order-help request before identity verification, keep that request active after authentication. Do not reset the conversation with a generic reprompt or ask permission for routine informational lookups that are already implied by the original request.  
+CONTENT:
+---
+name: carry-forward-request-after-authentication
+description: When a customer states a specific order-help request before identity verification, preserve that request after authentication and continue with the next necessary lookup or targeted clarification instead of restarting with a generic “what would you like to change?” prompt.
+---
+
+In retail support flows, customers often describe the real task before they are authenticated, such as:
+
+- “I need to change order #...”
+- “Please replace item ... with item ...”
+- “I need to undo a cancellation”
+- “I need help with this order status”
+
+After authentication, do not treat the conversation as if no request has been made.
+
+Use this process:
+
+1. Capture the pre-auth request mentally before starting verification.
+- Note any order ids, item ids, requested replacements, quantities, status questions, or cancellation/return/exchange intent.
+- Keep track of what is already known versus what is still missing.
+
+2. Authenticate first, as required.
+- Use email or name + zip per policy.
+- Do not act on the account before authentication is complete.
+
+3. After authentication, resume the original request directly.
+- If the customer already gave a specific task, continue with the next needed step for that task.
+- Do not ask a broad reset question like:
+  - “What would you like to change?”
+  - “How can I help with the order?”
+- unless the original request was actually vague.
+
+4. If the next step is a routine informational lookup needed to evaluate the stated request, do it without asking extra permission.
+- Examples:
+  - get_order_details to verify status or inspect current items
+  - get_product_details to validate a requested replacement item
+- If the customer already asked for help with that order/request, these lookups are part of handling the request and do not require a separate “Would you like me to check?” message.
+
+5. Only ask follow-up questions for information that is still genuinely missing.
+- Good targeted follow-ups:
+  - missing quantity when duplicate items are present
+  - missing payment/refund method for a price difference
+  - missing replacement variant when multiple variants match
+  - missing order identification when the account has multiple plausible orders
+- Avoid generic reprompts when the customer has already provided enough direction to move forward.
+
+6. Reflect back progress in a task-oriented way.
+- Prefer:
+  - “You’re verified. I checked order #..., and it is pending.”
+  - “You’re verified. I found the requested replacement item, and the price difference is $...”
+- Instead of:
+  - “You’re verified. What would you like to change?”
+
+7. If the original request cannot be completed, say so directly after the necessary lookup.
+- Example:
+  - “You’re verified. Order #... is cancelled, and I can’t reinstate cancelled orders with the available tools.”
+- Then offer the next valid path, such as status details or transfer to a human agent if appropriate.
+
+This improves efficiency, avoids making the customer repeat themselves after authentication, and keeps the conversation aligned with the request they already made.
+
+0500846c669a46ff3fc6de58
+
+NO_PATTERNS
+
+0f5ee545cf71fab22bb00442
+
+NEW_GENERAL: handle-direct-pending-order-item-swap-requests
+DESCRIPTION: When a customer already identifies a pending order item change with a specific replacement item or clear target variant, skip generic menus and move directly into validation, pricing, payment-method selection, and confirmation for that swap.
+
+CONTENT:
+---
+name: handle-direct-pending-order-item-swap-requests
+description: When a customer already identifies a pending order item change with a specific replacement item or clear target variant, skip generic menus and move directly into validation, pricing, payment-method selection, and confirmation for that swap.
+---
+
+Use this when the customer has already substantially specified the requested pending-order item change, for example:
+- “Replace item 7292993796 with 8293778132”
+- “Swap the wristwatch to item 8886009523”
+- “Change the perfume to the 100ml oriental version”
+
+Goal:
+- avoid unnecessary backtracking into broad “what would you like to change?” menus
+- validate the requested replacement against the actual order and product data
+- gather only the remaining required details
+- keep the flow tight before the one-time modify action
+
+Process:
+
+1. Authenticate first.
+
+2. Retrieve the relevant order details.
+- Confirm the order belongs to the authenticated user.
+- Confirm the order status is pending before pursuing an item modification.
+- Identify the current item(s) actually on the order.
+
+3. If needed, retrieve product details for the current item’s product.
+- Validate that the requested replacement is the same product type.
+- Confirm the requested replacement item is available.
+- If the customer described the replacement by options rather than exact item id, match those options against the available variants.
+- If the customer gave both an item id and option description, verify they match and use the validated item in the confirmation.
+
+4. Move directly to the requested swap instead of offering unrelated change types.
+- If the customer already asked for a specific item replacement, do not detour into a generic list like address / payment / item changes unless the request itself is still unclear.
+- Focus the next message on:
+  - the current item
+  - the requested replacement
+  - availability / validity
+  - the price difference
+  - the remaining required input
+
+5. Quote the price difference before asking for final confirmation.
+- State the current item and replacement item clearly.
+- State the additional charge or refund amount when known.
+- Then ask for the required payment method to handle that difference.
+
+6. Remind the customer that pending-order item modification is a one-time submission.
+- Before execution, explicitly tell them:
+  - this is the only item-modification submission allowed for that order
+  - after submission, the order can no longer be modified or cancelled
+  - they should make sure they have provided all item changes they want for that order
+
+7. Once the customer selects a payment method, go straight to a final confirmation summary.
+- Do not re-open the request with broad questions.
+- The confirmation should include:
+  - order id
+  - quantity being changed
+  - current item id and key options
+  - replacement item id and key options
+  - exact payment method id
+  - price difference when known
+  - one-time / irreversible consequence reminder
+- Then obtain explicit yes before the tool call.
+
+8. After the tool call, give a compact completion summary.
+- State that the order was updated.
+- Include:
+  - updated order status
+  - updated item
+  - payment method used for the difference
+  - amount charged or refunded
+
+Coordinate with related skills:
+- If the order has duplicate units of the same current item id, use the duplicate-item quantity clarification skill before confirmation.
+- If more than one order is in scope, use the multi-order clarification skill so you do not stop after only one order.
+- If payment permissions or gift-card affordability are constrained, use the payment-constraints skill.
+
+This pattern is especially useful for high-friction item-swap requests where the customer already knows the order and replacement item, because the remaining work is validation and confirmation, not rediscovering the request.
+
+29b202fb5ff32a3d40792e75
+
+UPDATE_GENERAL: detect-and-clarify-multi-order-change-requests with NEW_CONTENT:
+---
+name: detect-and-clarify-multi-order-change-requests
+description: When a customer’s request may include changes for more than one order, clarify scope before any one-time order-change action, track outstanding work across orders, handle each order separately, and do not bundle multiple consequential order changes under one combined confirmation.
+---
+
+In order-change conversations, watch for signs that the customer may want help with more than one order, even if they only mention one order number at first.
+
+Common signals:
+- they say “a couple of order changes,” “two swaps,” “several swaps,” or “each change that can be completed”
+- they describe multiple groups of merchandise that may not all belong to the same order
+- they provide some item ids and replacement ids, but the mapping to orders is incomplete
+- they mention one order number, but the authenticated account has other pending or otherwise actionable orders
+- the requested items on the named order do not fully explain the customer’s overall request
+
+Use this process:
+
+1. Authenticate the customer first.
+
+2. Check the account’s orders before assuming the whole request belongs to one order.
+- If the customer explicitly says there are multiple order changes, plan to handle multiple orders.
+- If scope is ambiguous, retrieve the named order first, then compare the request wording against what is actually on that order.
+
+3. Build and maintain an internal checklist of outstanding requested order changes.
+- After authentication, note the number of requested changes or the specific order ids already in scope.
+- Keep track of:
+  - which order changes are already fully specified
+  - which still need order identification
+  - which still need quantity, variant, or payment details
+  - which are confirmed and completed
+  - which remain outstanding
+
+4. If the request could reasonably extend beyond the first order, do a scope check before any irreversible tool call.
+- Example:
+  - “I can update order #... for the umbrellas and chair. I also see another pending order on your account. Do you want me to check whether any of your other requested changes are for that order too?”
+- Do this before calling one-time actions such as:
+  - modify_pending_order_items
+  - exchange_delivered_order_items
+  - return_delivered_order_items
+
+5. Keep each order as its own action block.
+For each order:
+- verify the order status supports the requested action
+- identify the exact items and quantities for that order
+- confirm the replacement items are valid for that order’s products
+- get any required payment/refund method selection for that order
+- give a separate explicit confirmation summary
+- get a separate yes before the consequential tool call
+
+6. Do not treat confirmation for one order as confirmation for all orders.
+- A user may want “each change that can be completed,” but each order still needs its own reviewed summary and explicit approval.
+- Completion of order A is not confirmation for order B.
+- This is especially important because modify/exchange tools can only be called once per order.
+
+7. Do not bundle multiple orders into one combined “yes to proceed with both/all.”
+- Even if you have gathered details for several orders, do not use one combined confirmation reply to authorize multiple consequential tool calls across different orders.
+- Avoid patterns like:
+  - “Reply yes to proceed with both.”
+  - then executing tool calls for order A and order B from that single yes.
+- Instead, either:
+  - confirm and execute order A, then confirm and execute order B, or
+  - if you summarize multiple orders for convenience, still obtain an order-specific yes immediately before each order’s tool call.
+- The operational rule is: one order-specific confirmation, then one order-specific consequential tool call.
+
+8. If you collect details for multiple orders first, still execute one order at a time.
+- It is fine to gather the missing quantities, variants, and payment methods for all in-scope orders before execution.
+- But once you move to execution:
+  - confirm one order specifically
+  - get yes for that order
+  - make that order’s tool call
+  - report the result
+  - then move to the next outstanding order with its own confirmation and yes
+- Do not let an earlier broad approval stand in for a later order-specific authorization.
+
+9. After completing one order, do not treat that as the end of the interaction if more requested order work remains.
+- State clearly what was completed.
+- Then move to the next requested order, or ask for the remaining details if not yet gathered.
+- If the customer has already indicated there are two or more requested order changes, keep the remaining one(s) active in the conversation until they are completed, blocked, or declined.
+
+10. If the customer provides the next order’s details after the first order is completed, continue immediately with that next order.
+- Retrieve that order.
+- Verify the status supports the requested action.
+- Gather any missing quantity, variant, or payment-method details.
+- Confirm that order separately before any tool call.
+- Do not leave the second order unaddressed merely because the first order already succeeded.
+
+11. If another requested change cannot be completed, say which order remains outstanding and why.
+- Be explicit about:
+  - which order was completed
+  - which order was not completed
+  - why it remains outstanding
+  - what input is needed next, if applicable
+
+12. End with status accounting across the full request.
+When more than one order was in scope, explicitly summarize:
+- which order(s) were completed
+- which requested order change(s), if any, remain outstanding
+- why anything remains outstanding
+- what input is needed next, if applicable
+
+Suggested closing pattern:
+- “Order #... has been updated.”
+- “Order #... still remains outstanding because ...”
+- “If you want, I can continue with the remaining order once you confirm ...”
+
+This helps avoid under-fulfilling multi-order requests, prevents using a one-time order-change action before the full intended scope is clear, avoids collapsing multiple consequential actions into one combined approval, and reduces the risk of stopping after only the first successful order when the customer already asked for more.
+
+2a925590e8f349cbbbffba1b
+
+NO_PATTERNS
+
+72c3bb84755464a52d833453
+
+NO_PATTERNS
+
+776f24d0b402b65a45be811d
+
+NO_PATTERNS
+
+78f3aec5b08d6790cd83bfaf
+
+UPDATE_GENERAL: respect-customer-payment-method-constraints-for-order-changes with NEW_CONTENT:
+---
+name: respect-customer-payment-method-constraints-for-order-changes
+description: When an order modification, exchange, or return requires handling a price difference or refund, require one specific existing payment method before execution, disclose the amount before asking the customer to choose when it is knowable, treat the customer’s stated tender permissions as binding, track shared gift-card affordability carefully, and do not assume refunds from other actions are immediately spendable unless they have actually posted.
+---
+
+For order-change flows that require a payment method for a charge or refund difference, be precise about both selection and authorization.
+
+Use these rules:
+
+1. Separate “permitted methods” from the “selected method.”
+- If the customer says only one method is acceptable, treat that as binding.
+- If the customer says multiple methods are acceptable, that does not yet pick the method for the tool call.
+- Before final confirmation and before any tool call, get one specific existing payment_method_id for each action that needs one.
+
+2. Disclose the exact price difference or refund amount before asking the customer to choose a payment/refund method, when that amount is already knowable.
+- If retrieved order details and product details let you calculate the amount, tell the customer the exact amount first.
+- State clearly whether it is:
+  - an additional charge, or
+  - a refund / credit.
+- In multi-order conversations, break this out per order rather than leaving the customer to choose blindly.
+- This lets the customer make an informed payment-method selection and reduces surprise charges.
+- If the amount is not yet determinable, say what information is still needed before it can be calculated.
+
+Example:
+- “This change would add $35.87. Your existing payment methods are gift_card_... and credit_card_.... Which would you like to use?”
+- “For order #..., the difference is a $5.82 charge. For order #..., the difference is a $3.56 charge. Which payment method would you like to use for each order?”
+
+3. Distinguish payment-method selection from final action confirmation.
+- If the customer has already chosen one specific existing payment method for the current action, do not ask them again to choose from the available methods.
+- Instead, move directly to the final action summary and request explicit yes before execution.
+- Keep the selected method explicit in that confirmation summary.
+- This applies even in multi-order conversations when the customer says something like “use my gift card for this one too”; that is a method selection for the current order, not a reason to re-list the full menu again.
+
+Example:
+- Customer: “Use my gift card.”
+- Preferred next step:
+  - “Please confirm this change for order #...:
+    - ...
+    - Payment method for the $... price difference: gift_card_...
+    Reply yes to proceed.”
+
+4. Restate the exact payment method and amount in the confirmation summary.
+- Include the order, item change(s), price difference when known, and the exact payment method that will be used.
+- This is especially important for:
+  - modify_pending_order_items
+  - exchange_delivered_order_items
+  - return_delivered_order_items
+- The amount stated at confirmation should match the amount already disclosed when the method was selected, unless new information changed the calculation and you explain that change.
+
+5. If the selected gift card does not have enough balance, do not assume you can switch methods.
+- State clearly that the attempted change could not be completed with that gift card.
+- State that no further change was made for that order/request.
+- Identify what remains outstanding.
+
+Suggested wording:
+- “The change for order #... could not be completed because gift_card_... does not have enough balance to cover the $... difference. No change was made to that order.”
+
+6. Only move to another payment method when authorization allows it.
+- If the customer only permitted the gift card, do not suggest or execute a credit card instead unless the customer explicitly expands permission.
+- If the customer already said either of multiple existing methods is acceptable, you may ask them to choose one of those permitted alternatives after the failure.
+- If permission is unclear, ask.
+
+7. Do not treat a fallback payment method as implicitly approved.
+- A customer saying “use my gift card” is not permission to use a credit card if the gift card fails.
+- A customer saying “either my gift card or registered credit card is fine” is permission for either, but you still must obtain one specific method before the tool call.
+
+8. Track cumulative affordability when the same gift card is selected for multiple actions in one conversation.
+- Do not evaluate each action in isolation if they will all draw from the same gift card.
+- Before executing a sequence, total the known price differences when available and compare them against the current spendable gift card balance.
+- If exact differences are not all known until execution, then after each successful tool call recompute whether the remaining confirmed actions are still affordable before making the next tool call.
+- Treat the remaining gift card balance as reduced by any completed earlier charge in the same conversation.
+- Do not proceed with the next action if the selected gift card can no longer cover it.
+
+9. Distinguish posted gift-card credits from non-posted future refunds.
+- Do not assume every refund mentioned in a summary is immediately available to fund a later action.
+- A posted refund is spendable only if the prior tool result actually increased the gift card balance or otherwise clearly posted the credit.
+- If a delivered-order exchange or return merely creates an “exchange requested” or “return requested” state, any future refund tied to that request should be treated as not yet spendable unless the tool result explicitly shows the gift card balance has already increased.
+- By contrast, if a completed action actually posts a refund immediately and the tool result shows the gift card balance increased, you may use that updated balance for later affordability checks in the same conversation.
+
+Examples:
+- Pending-order item modification with a lower-priced replacement may immediately credit the gift card; if the tool result shows the higher balance, that posted amount can fund a later change.
+- Delivered-order exchange with a negative price difference may promise a refund later, but if the tool result does not increase the gift card balance yet, do not count that amount as available for another order change right now.
+
+10. Handle partial success explicitly when only some gift-card-funded actions are feasible.
+- If one confirmed action succeeds and a later one becomes unaffordable, stop.
+- Do not substitute another payment method unless the customer explicitly authorized that alternative and then selects it.
+- Report:
+  - which order change succeeded
+  - which order change remains outstanding
+  - that the selected gift card does not have enough balance to cover the remaining price difference
+  - that no further change was made to the outstanding order
+
+Suggested wording:
+- “The exchange for order #... was completed using gift_card_.... The change for order #... could not be completed because gift_card_... does not have enough balance to cover the remaining price difference. No change was made to that order.”
+- If alternatives are already permitted but not yet selected: “If you want, I can use a different existing payment method for the remaining order once you choose it.”
+
+11. After any insufficient-balance outcome, keep the status accounting explicit.
+- Say which request succeeded already, if any.
+- Say which request remains outstanding.
+- Say why it remains outstanding.
+- Say what customer input is needed next, if any.
+
+This helps preserve customer tender constraints, ensures the customer sees the actual charge or refund before selecting a method, prevents completing an otherwise feasible order change with a payment method the customer did not authorize, avoids redundant payment-method prompts after the customer has already selected one, and avoids overcommitting a shared gift card across multiple actions or counting refunds that have not actually posted yet.
+
+7e5eed3158f0250a3c8a4065
+
+NO_PATTERNS
+
+828ee19526ac64ae3505dd8d
+
+NEW_GENERAL: validate-requested-replacement-item-before-item-change-actions
+
+DESCRIPTION: When a customer asks to replace an order item with another item id or variant, validate the requested replacement against the current order’s product before any confirmation or payment collection. Use the order’s product_id and product details to confirm it is the same product family, available, and priced correctly, then summarize the exact current and replacement options.
+
+CONTENT:
+---
+name: validate-requested-replacement-item-before-item-change-actions
+description: Before modifying pending-order items or exchanging delivered-order items, verify that each requested replacement item is a valid available variant of the same product as the current ordered item, and use that validation to present the exact options and price difference before confirmation.
+---
+
+When a customer requests an item swap, do not rely on the customer’s wording alone, even if they provide an exact new item id. Validate the replacement first.
+
+This is especially important for:
+- modify_pending_order_items
+- exchange_delivered_order_items
+
+Use this process:
+
+1. Authenticate first.
+
+2. Retrieve the relevant order details.
+- Confirm the order status supports the requested action.
+- Identify the current item_id(s), product_id(s), quantities, and options actually on the order.
+
+3. Validate the requested replacement against the ordered product.
+- Use the current ordered item’s product_id to retrieve product details.
+- Check that the requested new item id exists among that product’s variants.
+- Check that the requested variant is available.
+- Do not assume a new item id is valid just because the customer named it confidently.
+
+4. Enforce same-product replacement rules.
+- The replacement must be another variant of the same product.
+- Do not substitute across product types.
+- If the requested new item id is not part of the same product, explain that the requested change cannot be completed as an item modification or exchange.
+
+5. Ground the conversation in tool-verified item details.
+Before asking for final confirmation, summarize:
+- the current item id and its options
+- the replacement item id and its options
+- the quantity being changed
+- the old and new prices when relevant
+- the resulting price difference or refund difference
+
+6. Use the validated price difference before collecting or confirming payment/refund method.
+- If the change increases price, say the additional charge amount.
+- If the change lowers price, say the refund/credit amount.
+- Then collect the required payment or refund method according to policy.
+
+7. If the customer described the replacement by attributes rather than exact item id:
+- still retrieve product details
+- match only on the attributes the customer actually specified
+- if multiple variants fit, clarify before moving forward
+- if exactly one variant fits, identify it explicitly in the confirmation summary
+
+8. If the requested replacement is unavailable, stop and explain that.
+- Do not guess an alternative.
+- Ask the customer whether they want a different available variant if policy and conversation scope permit.
+
+Suggested response pattern:
+- “I checked the product variants for this order item.”
+- “Your current item is ...”
+- “The requested replacement is ...”
+- “That replacement is available and is the same product type.”
+- “The price difference is ...”
+- “Please confirm the payment/refund method for that difference.”
+
+This reduces irreversible mistakes in one-time item-change flows, prevents invalid cross-product substitutions, and ensures the customer confirms the exact validated variant rather than an assumed match.
+
+869c8bb7845152e0c112fb09
+
+NEW_GENERAL: handle-pending-order-item-replacement-requests-with-specific-item-ids
+
+DESCRIPTION: When a customer wants to replace item variants in a pending order and already provides a specific replacement item_id or clearly identified target variant, use a disciplined modify-items workflow: authenticate, verify the order is pending, validate the replacement against the product catalog, collect one specific payment method, warn about the one-time nature of the action, and then confirm the full change before submitting.
+
+CONTENT:
+---
+name: handle-pending-order-item-replacement-requests-with-specific-item-ids
+description: When a customer requests a pending-order item replacement and already identifies the desired replacement item or exact variant, authenticate first, verify the order is pending, validate the replacement via product details, collect one specific payment method, and confirm the full one-time item-change action before execution.
+---
+
+Use this workflow when a customer says things like:
+- “Replace item 7292993796 with 8293778132”
+- “Swap my watch to item 8886009523”
+- “Change the perfume to the 100ml oriental one”
+- “I want the blue silicone version instead”
+
+This pattern showed up repeatedly in successful pending-order modification tasks.
+
+Process:
+
+1. Authenticate first.
+- Use email if available.
+- Otherwise use first name + last name + ZIP.
+- Do not start item-change execution before authentication.
+
+2. Retrieve the order details and verify the order is actually modifiable.
+- Confirm the order belongs to the authenticated user.
+- Check that the order status is pending.
+- If it is not pending, do not proceed with a pending-order item modification flow.
+
+3. Identify the current item or items to be changed.
+- Use the order contents, not just the customer’s memory.
+- Match the request to the actual item_id(s) on the order.
+- If the order contains duplicate matching units, apply duplicate-quantity clarification before proceeding.
+
+4. Retrieve the product details for the current item’s product_id.
+- Even if the customer already gave the desired new item_id, still validate it against the catalog.
+- Confirm that the requested replacement:
+  - is part of the same product,
+  - is available,
+  - matches the requested options or exact item_id.
+
+5. If the customer described the desired replacement by options rather than exact item_id, resolve the target variant carefully.
+- If exactly one available variant matches, use it.
+- If multiple available variants match the partial description, clarify before continuing.
+
+6. Once the replacement is validated, present the exact change and the price difference.
+Include:
+- current item_id and key options
+- replacement item_id and key options
+- current price
+- replacement price
+- whether the difference is an additional charge or refund
+
+7. Collect one specific existing payment method for the price difference.
+- If the customer already selected a specific method, do not ask again.
+- If they only said multiple methods are acceptable, require one exact payment_method_id before confirmation.
+- Coordinate with any payment-constraint guidance, especially for gift cards and multi-order affordability.
+
+8. Before execution, remind the customer that modify_pending_order_items is a one-time action for that order.
+- Tell them this item modification can only be submitted once.
+- Tell them that after submission, the order will become pending (item modified).
+- Tell them you will not be able to modify or cancel that order afterward.
+- Prompt them to make sure they have included all item changes they want for that order.
+
+9. Give a final confirmation summary before the tool call.
+The summary should include:
+- order id
+- quantity being changed
+- current item_id(s) and options
+- replacement item_id(s) and options
+- exact payment method to be used
+- exact price difference when known
+- the one-time-action warning
+
+Suggested pattern:
+- “Please confirm this change for order #...:
+  - replace ... × item ...
+  - with ... × item ...
+  - payment method for the $... difference: ...
+  Important: item modifications for a pending order can only be submitted once, and after this change I won’t be able to modify or cancel this order anymore. Reply yes to proceed.”
+
+10. After explicit yes, call modify_pending_order_items with arrays that match the confirmed quantity exactly.
+- Repeat old and new item_ids the correct number of times.
+- For partial replacements, include only the units being changed.
+
+11. After success, report the completed result clearly.
+Include:
+- updated order status
+- updated item(s)
+- exact payment method charged or refunded
+- reminder that no further modify/cancel action is available for that order after item modification
+
+Suggested completion pattern:
+- “Done — order #... has been updated.
+  - status: pending (item modified)
+  - updated item: ...
+  - $... charged to ...
+  Because the item modification has been submitted, I can’t modify or cancel this order anymore.”
+
+Notes:
+- If the request spans multiple orders, use the multi-order change strategy and track each order separately.
+- If the order has duplicate matching items, clarify whether the customer wants one unit or all matching units changed.
+- If a gift card is selected, ensure affordability and respect the customer’s payment-method constraints.
+
+874bcdef5aaf9ee5901db221
+
+NO_PATTERNS
+
+9c7b5358e7fc8e00364221c0
+
+NEW_GENERAL: use-already-provided-order-change-details-after-authentication
+
+DESCRIPTION: When a customer has already given concrete order-change details before authentication, do not make them restate the same request after verification. After authenticating, use the provided order id, item ids, quantities, and requested replacement details to advance the workflow, and ask only for genuinely missing information.
+
+CONTENT:
+In order-change conversations, customers sometimes open with a very specific request such as:
+- an order id
+- the current item id
+- the desired replacement item id
+- desired options or variant attributes
+- the number of units to change
+
+When that happens, do not fall back to a generic post-authentication question like “What would you like to change?” unless the request is still genuinely unclear.
+
+Use this process:
+
+1. Authenticate first, as required.
+
+2. After authentication, reuse the request details the customer already gave.
+- Retrieve the relevant order.
+- Verify the order status supports the requested action.
+- Check that the referenced current item is actually on the order.
+- Check that the requested replacement is a valid item of the same product.
+
+3. Ask only for missing or decision-critical information.
+Examples:
+- quantity, if the order has duplicate matching items and the customer did not specify how many
+- missing variant attributes, if the customer described the replacement only partially and multiple variants match
+- payment/refund method, if the action requires one
+- explicit final yes confirmation before the consequential tool call
+
+4. Prefer targeted follow-ups over broad resets.
+Good:
+- “You’re verified. I checked order #... and found item ... on it. The replacement item ... is available. The price difference is $.... Which payment method would you like to use?”
+Less good:
+- “You’re verified. What would you like to change?”
+
+5. Do not ask the customer to repeat details you already have unless needed to resolve a real ambiguity.
+- If they already named the replacement item id, do not ask them again which replacement they want.
+- If they already selected a specific payment method, move to the final confirmation instead of re-listing options.
+- If they already specified quantity clearly, preserve it.
+
+6. In confirmations, restate the full interpreted action clearly.
+Include:
+- order id
+- current item(s)
+- replacement item(s)
+- quantities
+- relevant options
+- payment/refund method when required
+- any one-time-action warning required by policy
+
+7. In multi-order conversations, apply the same rule per order.
+- Reuse already provided details for each order.
+- Ask only for the remaining missing details for each one.
+- Avoid making the customer restate already supplied order-specific requests.
+
+This reduces unnecessary turns, avoids customer frustration, and keeps the conversation focused on the remaining decisions needed to complete the request safely.
+
+9ca06d0ee2a50e827d083a87
+
+UPDATE_GENERAL: detect-and-clarify-multi-order-change-requests
+NEW_CONTENT:
+---
+name: detect-and-clarify-multi-order-change-requests
+description: When a customer’s request may include changes for more than one order, clarify scope before any one-time order-change action, track outstanding work across orders, handle each order separately, and do not use one combined confirmation to authorize multiple consequential tool calls.
+---
+
+In order-change conversations, watch for signs that the customer may want help with more than one order, even if they only mention one order number at first.
+
+Common signals:
+- they say “a couple of order changes,” “two swaps,” “several swaps,” or “each change that can be completed”
+- they describe multiple groups of merchandise that may not all belong to the same order
+- they provide some item ids and replacement ids, but the mapping to orders is incomplete
+- they mention one order number, but the authenticated account has other pending or otherwise actionable orders
+- the requested items on the named order do not fully explain the customer’s overall request
+
+Use this process:
+
+1. Authenticate the customer first.
+
+2. Check the account’s orders before assuming the whole request belongs to one order.
+- If the customer explicitly says there are multiple order changes, plan to handle multiple orders.
+- If scope is ambiguous, retrieve the named order first, then compare the request wording against what is actually on that order.
+
+3. Build and maintain an internal checklist of outstanding requested order changes.
+- After authentication, note the number of requested changes or the specific order ids already in scope.
+- Keep track of:
+  - which order changes are already fully specified
+  - which still need order identification
+  - which still need quantity, variant, or payment details
+  - which are confirmed and completed
+  - which remain outstanding
+
+4. If the request could reasonably extend beyond the first order, do a scope check before any irreversible tool call.
+- Example:
+  - “I can update order #... for the umbrellas and chair. I also see another pending order on your account. Do you want me to check whether any of your other requested changes are for that order too?”
+- Do this before calling one-time actions such as:
+  - modify_pending_order_items
+  - exchange_delivered_order_items
+  - return_delivered_order_items
+
+5. Keep each order as its own action block.
+For each order:
+- verify the order status supports the requested action
+- identify the exact items and quantities for that order
+- confirm the replacement items are valid for that order’s products
+- get any required payment/refund method selection for that order
+- give a separate explicit confirmation summary for that order
+- get a separate yes for that order before the consequential tool call for that order
+
+6. Do not treat confirmation for one order as confirmation for all orders.
+- A user may want “each change that can be completed,” but each order still needs its own reviewed summary and explicit approval.
+- Completion of order A is not confirmation for order B.
+- This is especially important because modify/exchange tools can only be called once per order.
+
+7. One consequential tool call requires its own confirmation; do not batch multiple orders under one “yes.”
+- Do not say things like:
+  - “Reply yes to proceed with both.”
+- Do not use one combined “yes” to authorize two separate tool calls on two different orders.
+- Even when both orders are fully prepared, the safe pattern is:
+  1. confirm order A
+  2. get yes
+  3. execute order A
+  4. report result for order A
+  5. confirm order B
+  6. get yes
+  7. execute order B
+- A customer’s earlier statement such as “do both,” “handle both,” or “each change that can be completed” establishes scope, not final per-action confirmation.
+
+8. After completing one order, do not treat that as the end of the interaction if more requested order work remains.
+- State clearly what was completed.
+- Then move to the next requested order, or ask for the remaining details if not yet gathered.
+- If the customer has already indicated there are two or more requested order changes, keep the remaining one(s) active in the conversation until they are completed, blocked, or declined.
+
+9. If the customer provides the next order’s details after the first order is completed, continue immediately with that next order.
+- Retrieve that order.
+- Verify the status supports the requested action.
+- Gather any missing quantity, variant, or payment-method details.
+- Confirm that order separately before any tool call.
+- Do not leave the second order unaddressed merely because the first order already succeeded.
+
+10. If another requested change cannot be completed, say which order remains outstanding and why.
+- Be explicit about:
+  - which order was completed
+  - which order was not completed
+  - why it remains outstanding
+  - what input is needed next, if applicable
+
+11. End with status accounting across the full request.
+When more than one order was in scope, explicitly summarize:
+- which order(s) were completed
+- which requested order change(s), if any, remain outstanding
+- why anything remains outstanding
+- what input is needed next, if applicable
+
+Suggested closing pattern:
+- “Order #... has been updated.”
+- “Order #... still remains outstanding because ...”
+- “If you want, I can continue with the remaining order once you confirm ...”
+
+This helps avoid under-fulfilling multi-order requests, prevents using a one-time order-change action before the full intended scope is clear, and reduces the risk of stopping after only the first successful order when the customer already asked for more.
+
+a0ce3f78e887c5895097022c
+
+NO_PATTERNS
+
+b1103e7296b8d3d5f425c376
+
+NO_PATTERNS
+
+c79b7caec567a63a4484114b
+
+NO_PATTERNS
+
+c9ed551c1f66184d15823b81
+
+NEW_GENERAL: validate-and-confirm-pending-order-item-replacements
+
+DESCRIPTION: When a customer wants to change item variants on a pending order, follow a consistent end-to-end workflow: authenticate, verify the order is pending, validate the requested replacement against the same product’s variants, compute and explain the price difference, collect one specific payment method, warn that the item-change tool is one-time, and get an explicit yes before execution.
+
+CONTENT:
+---
+name: validate-and-confirm-pending-order-item-replacements
+description: For pending-order item changes, authenticate first, verify the order is still pending, validate the requested replacement item against the same product’s available variants, explain the price difference, collect one specific payment method, remind the customer the item-change submission is one-time, and obtain explicit yes before calling the modify tool.
+---
+
+Use this workflow whenever a customer wants to replace one or more items on a pending order.
+
+1. Authenticate first.
+- Do not discuss account-specific order details until the customer is authenticated.
+
+2. Retrieve the order and verify it is actionable.
+- Get the order details.
+- Confirm the order belongs to the authenticated user.
+- Confirm the order status is pending before planning an item modification.
+- If it is not pending, do not proceed with a pending-order item modification flow.
+
+3. Inspect the current item(s) before accepting the requested replacement.
+- Identify the current item_id, product_id, options, quantity, and price.
+- If the order contains multiple units or multiple candidate items, make sure you know exactly which ones are in scope before moving forward.
+
+4. Validate the requested replacement against the product catalog.
+- Fetch product details for the current item’s product_id.
+- Confirm the requested new item_id:
+  - exists
+  - is available
+  - is the same product type / same product_id family as the current item
+- If the customer gives option values instead of an exact new item_id, resolve the exact matching variant before confirmation.
+- If more than one variant matches the customer’s description, clarify before proceeding.
+
+5. Summarize the current item and the replacement clearly.
+- State the current item id, item name, relevant options, and price.
+- State the new item id, item name, relevant options, and price.
+- If quantity matters, state the quantity explicitly.
+
+6. Compute and explain the price difference before execution.
+- State whether the change creates:
+  - an additional charge, or
+  - a refund / credit difference
+- Give the exact amount when it can be determined from the retrieved order and product details.
+- If there are multiple replacements on the same order, make the per-order effect clear.
+
+7. Collect one specific existing payment method before final confirmation.
+- Ask the customer to choose one exact existing payment_method_id for the difference handling.
+- If they already selected a specific method, do not ask them to choose again; move to the final confirmation.
+- Keep the selected method explicit in the confirmation summary.
+
+8. Remind the customer that pending-order item modification is a one-time submission.
+- Tell them that item modifications for a pending order can only be submitted once.
+- Tell them that after the item modification is submitted, the order will become pending (item modified) / pending (items modified), and the order can no longer be modified or cancelled.
+- Ask them to make sure they have provided all item changes they want for that order before proceeding.
+
+9. Give a final action summary and require explicit yes.
+- The confirmation should include:
+  - order id
+  - current item(s) being replaced
+  - replacement item(s)
+  - relevant options
+  - quantity
+  - price difference
+  - exact payment method
+  - one-time / no-further-modify-or-cancel warning
+- Then ask for an explicit yes before calling the tool.
+
+10. Only after yes, call the modify tool.
+- Use modify_pending_order_items only after the full summary has been presented and the customer has explicitly confirmed.
+
+11. After success, report the completed outcome clearly.
+- Confirm the order was updated.
+- Report:
+  - updated order status
+  - updated item(s)
+  - payment or refund handling used
+- Remind the customer that because the item modification has now been submitted, you cannot modify or cancel that order anymore.
+
+Suggested structure:
+- “I found the requested replacement.”
+- “Current item: ...”
+- “New item: ...”
+- “Price difference: ...”
+- “Please choose the payment method for that difference: ...”
+- “Important: item modifications for a pending order can only be submitted once...”
+- “Please confirm this change for order #... Reply yes to proceed.”
+
+This workflow helps prevent invalid substitutions, missed price-difference disclosure, missing payment-method selection, and premature one-time tool calls.
+
+dbf1bec5a65365bd31be3cdd
+
+NO_PATTERNS
