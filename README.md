@@ -2,6 +2,10 @@
 
 Research materials for the AIAF hackathon submission · December 2026 · **aiaf-v1**
 
+**[Watch the updated project video on Vimeo](https://vimeo.com/1254806359/819a52bb41)**
+
+Includes a post-hackathon experiment asking whether solvers told Omar about the $50 fee before adding a fourth bag.
+
 Can a self-improving system reach the same benchmark verdict through different procedures, with different consequences for the customer? We followed two histories of a customer-service system through retail, airline and a return to retail. We then changed access to particular historical representations at selected decisions.
 
 A simulated customer interacts with a solver that can inspect and change a database. An evaluator grades the episode. The solver reflects, a Topic Reviewer considers proposals and a General Curator reviews batches of four episodes. Effective edits change the skill files available later. We distinguish the words an actor generates, the actions it takes, the resulting state and what the system learns.
